@@ -94,7 +94,7 @@ const fx=document.querySelector('.bgfx');fx.innerHTML='<i></i><b></b>';
 const em=document.querySelector('h1 em'),tx=em.textContent;em.textContent='';let k=0;setTimeout(function t(){em.textContent=tx.slice(0,++k);if(k<tx.length)setTimeout(t,45)},500);
 
 // Booking: 3-5 open slots per week (random), Mon-Fri, Viet Nam office hours, same picks for everyone in a given week.
-const W3F_KEY='';            // Web3Forms access key (sends the booking to CD's inbox)
+const W3F_KEY='b2be1b98-a325-4089-91e9-6a8b10a3a4a6';            // Web3Forms access key (sends the booking to CD's inbox)
 const MAILTO='ad@cdsecuritylab.com';
 const HOURS=[9,10,11,14,15,16], WEEKS=4, VN=7;
 function rng(a){return function(){a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
