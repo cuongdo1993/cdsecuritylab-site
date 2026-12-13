@@ -107,9 +107,9 @@ const fW=new Intl.DateTimeFormat(undefined,{timeZone:'UTC',day:'numeric',month:'
 const OFF=[];   // holidays to block, e.g. '2027-01-01' (CD: keep holidays open)
 const fDay=new Intl.DateTimeFormat(undefined,{timeZone:'UTC',weekday:'short',day:'numeric',month:'short'});
 function choose(d,b){document.querySelectorAll('.slot.on').forEach(x=>x.classList.remove('on'));b.classList.add('on');
-  sel={local:fD.format(d)+', '+fT.format(d)+' ('+Intl.DateTimeFormat().resolvedOptions().timeZone+')',vn:fV.format(d)+' Viet Nam time',iso:d.toISOString()};
+  sel={local:fD.format(d)+', '+fT.format(d)+' ('+tzLabel(d)+')',vn:fV.format(d)+' Viet Nam time',iso:d.toISOString()};
   document.getElementById('pick').textContent=sel.local;const f=document.getElementById('bf');f.classList.add('show');f.scrollIntoView({behavior:'smooth',block:'nearest'})}
-const fVt=new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Ho_Chi_Minh',hour:'2-digit',minute:'2-digit'});let shown=0;
+const fVt=new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Ho_Chi_Minh',hour:'2-digit',minute:'2-digit'});function tzLabel(d){try{const p=new Intl.DateTimeFormat('en-US',{timeZoneName:'shortOffset'}).formatToParts(d).find(x=>x.type==='timeZoneName');let z=p?p.value:'';if(Math.abs(d.getTimezoneOffset()+420)<1)z+=', Viet Nam time';return z}catch(_){return 'your time'}}let shown=0;
 for(let w=0;shown<WEEKS&&w<WEEKS+2;w++){
   const mon=mon0+w*7*864e5;
   if(mon+5*864e5-VN*3600e3<=now.getTime())continue;
