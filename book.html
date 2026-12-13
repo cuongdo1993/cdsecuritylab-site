@@ -133,11 +133,11 @@ document.getElementById('bf').addEventListener('submit',async e=>{e.preventDefau
   const subject='New 30-min call booking: '+sel.vn+' - '+v('company');
   const body='Time (Viet Nam): '+sel.vn+'\nTime (client): '+sel.local+'\nUTC: '+sel.iso+'\n\nName: '+v('name')+'\nCompany: '+v('company')+'\nEmail: '+v('email')+'\n\nTopic:\n'+v('message');
   if(!W3F_KEY){location.href='mailto:'+MAILTO+'?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);return}
-  let last=0;try{last=+localStorage.getItem('cdslBooked')||0}catch(_){}if(Date.now()-last<600e3){msg.textContent='You have just booked a call. Please email '+MAILTO+' to change it.';return}const sb=document.getElementById('sb');sb.disabled=true;msg.textContent='Sending...';
+  let hist=[];try{hist=[].concat(JSON.parse(localStorage.getItem('cdslBooked')||'[]')).filter(t=>Date.now()-t<600e3)}catch(_){hist=[]}if(hist.length>=2){msg.textContent='You have just booked a call. Please email '+MAILTO+' to change it.';return}const sb=document.getElementById('sb');sb.disabled=true;msg.textContent='Sending...';
   try{const r=await fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},
       body:JSON.stringify({access_key:W3F_KEY,subject:subject,from_name:'cdsecuritylab.com booking',replyto:v('email'),botcheck:f.elements.botcheck.checked,
         'Time (Viet Nam)':sel.vn,'Time (client)':sel.local,'UTC':sel.iso,Name:v('name'),Company:v('company'),Email:v('email'),Topic:v('message')})});
     const j=await r.json();if(!j.success)throw 0;
-    const em=v('email');f.innerHTML='<h3>Booked. Thank you!</h3><p></p>';f.querySelector('p').textContent=sel.local+'. I will send a Microsoft Teams invite to '+em+' within one business day.';try{localStorage.setItem('cdslBooked',Date.now())}catch(_){}}
+    const em=v('email');f.innerHTML='<h3>Booked. Thank you!</h3><p></p>';f.querySelector('p').textContent=sel.local+'. I will send a Microsoft Teams invite to '+em+' within one business day.';try{const h=JSON.parse(localStorage.getItem('cdslBooked')||'[]');const k=(Array.isArray(h)?h:[]).filter(t=>Date.now()-t<600e3);k.push(Date.now());localStorage.setItem('cdslBooked',JSON.stringify(k))}catch(_){}}
   catch(_){sb.disabled=false;msg.innerHTML='Something went wrong. Please email <a href="mailto:'+MAILTO+'" style="color:var(--ok)">'+MAILTO+'</a>.'}});
 </script></body></html>
