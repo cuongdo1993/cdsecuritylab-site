@@ -93,7 +93,7 @@ document.querySelectorAll('.card').forEach(c=>c.addEventListener('pointermove',e
 const fx=document.querySelector('.bgfx');fx.innerHTML='<i></i><b></b>';
 const em=document.querySelector('h1 em'),tx=em.textContent;em.textContent='';let k=0;setTimeout(function t(){em.textContent=tx.slice(0,++k);if(k<tx.length)setTimeout(t,45)},500);
 
-// Booking: 3-5 open slots per week (random), Mon-Fri, Viet Nam office hours, same picks for everyone in a given week.
+// Booking: 5-7 open slots per week (random), Mon-Fri, Viet Nam office hours, same picks for everyone in a given week.
 const W3F_KEY='b2be1b98-a325-4089-91e9-6a8b10a3a4a6';            // Web3Forms access key (sends the booking to CD's inbox)
 const MAILTO='ad@cdsecuritylab.com';
 const HOURS=[9,10,11,14,15,16], WEEKS=4, VN=7;
@@ -113,7 +113,7 @@ const fVt=new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Ho_Chi_Minh',hour:'2-d
 for(let w=0;shown<WEEKS&&w<WEEKS+2;w++){
   const mon=mon0+w*7*864e5;
   if(mon+5*864e5-VN*3600e3<=now.getTime())continue;
-  const r=rng(Math.floor(mon/864e5)*2654435761%4294967296);const nOpen=3+Math.floor(r()*3);
+  const r=rng(Math.floor(mon/864e5)*2654435761%4294967296);const nOpen=5+Math.floor(r()*3);
   const all=[];for(let d=0;d<5;d++){const ds=new Date(mon+d*864e5).toISOString().slice(0,10);if(OFF.includes(ds))continue;for(const h of HOURS)all.push(mon+d*864e5+(h-VN)*3600e3)}
   for(let i=all.length-1;i>0;i--){const j=Math.floor(r()*(i+1));[all[i],all[j]]=[all[j],all[i]]}
   const pick=all.slice(0,nOpen).filter(t=>t>=minT).sort((a,b)=>a-b);
