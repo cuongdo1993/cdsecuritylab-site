@@ -75,12 +75,12 @@ nav a{font-size:13.500px}.btn{font-size:14.500px}.card h3{font-size:17px;letter-
 <span class="lt"><b>SECURITY</b><i>LAB</i></span></a><nav><a href="index.html#services">Services</a><a href="technical">Technical</a><a class="btn sm" href="index.html#contact">Get in touch</a></nav></div></header><main id="top"><div class="bgfx" aria-hidden="true"></div><div class="wrap hero"><div class="htext"><span class="tag">Book a call</span><h1>Book a <em>30-minute call</em></h1><p class="lead">Pick a time below. Times are shown in your local time zone.<br>Online call on Microsoft Teams.</p></div></div>
 <section><div class="wrap bk"><div id="weeks"></div>
 <form class="bf card" id="bf"><p>Selected: <span class="pick" id="pick"></span></p>
-<div class="row"><div><label for="n">Name</label><input id="n" name="name" required maxlength="80" autocomplete="name"></div><div><label for="c">Company</label><input id="c" name="company" required maxlength="100" autocomplete="organization"></div></div>
-<label for="e">Work email</label><input id="e" name="email" type="email" required maxlength="120" autocomplete="email">
-<label for="p">WhatsApp, phone or LinkedIn (optional, in case my invite lands in junk)</label><input id="p" name="phone" maxlength="120" autocomplete="tel"><label for="t">What would you like to talk about? (optional)</label><textarea id="t" name="message" maxlength="1000"></textarea>
+<div class="row"><div><label for="n">Name <span style="color:var(--ok)">*</span></label><input id="n" name="name" required maxlength="80" autocomplete="name"></div><div><label for="c">Company <span style="color:var(--ok)">*</span></label><input id="c" name="company" required maxlength="100" autocomplete="organization"></div></div>
+<label for="e">Work email <span style="color:var(--ok)">*</span></label><input id="e" name="email" type="email" required maxlength="120" autocomplete="email">
+<label for="p">WhatsApp, phone or LinkedIn</label><input id="p" name="phone" maxlength="120" autocomplete="tel"><label for="t">What would you like to talk about?</label><textarea id="t" name="message" maxlength="1000"></textarea>
 <input class="hp" type="checkbox" name="botcheck" tabindex="-1" autocomplete="off">
-<div class="cta" style="margin-top:16px"><button class="btn" type="submit" id="sb">Confirm booking</button></div><p class="msg" id="msg"></p></form>
-<p class="none" style="margin-top:28px">None of these times work? Email <a href="mailto:ad@cdsecuritylab.com?subject=Call%20request" style="color:var(--ok)">ad@cdsecuritylab.com</a> and suggest a time.</p>
+<p style="font-size:13px;color:var(--muted);margin:12px 0 0"><span style="color:var(--ok)">*</span> Required</p><div class="cta" style="margin-top:16px"><button class="btn" type="submit" id="sb">Confirm booking</button></div><p class="msg" id="msg"></p></form>
+<p class="none" style="margin-top:28px">None of these times work? Email <a href="mailto:ad@cdsecuritylab.com?subject=Call%20request" style="color:var(--ok)">ad@cdsecuritylab.com</a> or WhatsApp me at <a href="https://wa.me/84931316605" target="_blank" rel="noopener" style="color:var(--ok)">+849 3131 6605</a> and suggest a time.</p>
 </div></section></main><footer><div class="wrap fo"><a class="logo" href="#top" aria-label="CD Security Lab">
 <svg viewBox="0 0 40 46" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#68BBFF"/><stop offset="1" stop-color="#2372FF"/></linearGradient></defs>
 <path d="M0 0H40V28.500Q40 46 20 46Q0 46 0 28.500Z" fill="url(#lg)"/><text x="20" y="25" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-weight="800" font-size="19" fill="#fff">CD</text><rect x="8.800" y="31" width="22.400" height="4" fill="#3DFF9A"/></svg>
@@ -93,7 +93,7 @@ document.querySelectorAll('.card').forEach(c=>c.addEventListener('pointermove',e
 const fx=document.querySelector('.bgfx');fx.innerHTML='<i></i><b></b>';
 const em=document.querySelector('h1 em'),tx=em.textContent;em.textContent='';let k=0;setTimeout(function t(){em.textContent=tx.slice(0,++k);if(k<tx.length)setTimeout(t,45)},500);
 
-// Booking: 3-5 open slots per week (random), Mon-Fri, Viet Nam office hours, same picks for everyone in a given week.
+// Booking: 5-7 open slots per week (random), Mon-Fri, Viet Nam office hours, same picks for everyone in a given week.
 const W3F_KEY='b2be1b98-a325-4089-91e9-6a8b10a3a4a6';            // Web3Forms access key (sends the booking to CD's inbox)
 const MAILTO='ad@cdsecuritylab.com';
 const HOURS=[9,10,11,14,15,16], WEEKS=4, VN=7;
@@ -107,13 +107,13 @@ const fW=new Intl.DateTimeFormat(undefined,{timeZone:'UTC',day:'numeric',month:'
 const OFF=[];   // holidays to block, e.g. '2027-01-01' (CD: keep holidays open)
 const fDay=new Intl.DateTimeFormat(undefined,{timeZone:'UTC',weekday:'short',day:'numeric',month:'short'});
 function choose(d,b){document.querySelectorAll('.slot.on').forEach(x=>x.classList.remove('on'));b.classList.add('on');
-  sel={local:fD.format(d)+', '+fT.format(d)+' ('+Intl.DateTimeFormat().resolvedOptions().timeZone+')',vn:fV.format(d)+' Viet Nam time',iso:d.toISOString()};
+  sel={local:fD.format(d)+', '+fT.format(d)+' ('+tzLabel(d)+')',vn:fV.format(d)+' Viet Nam time',iso:d.toISOString()};
   document.getElementById('pick').textContent=sel.local;const f=document.getElementById('bf');f.classList.add('show');f.scrollIntoView({behavior:'smooth',block:'nearest'})}
-const fVt=new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Ho_Chi_Minh',hour:'2-digit',minute:'2-digit'});let shown=0;
+const fVt=new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Ho_Chi_Minh',hour:'2-digit',minute:'2-digit'});function tzLabel(d){try{const p=new Intl.DateTimeFormat('en-US',{timeZoneName:'shortOffset'}).formatToParts(d).find(x=>x.type==='timeZoneName');let z=p?p.value:'';if(Math.abs(d.getTimezoneOffset()+420)<1)z+=', Viet Nam time';return z}catch(_){return 'your time'}}let shown=0;
 for(let w=0;shown<WEEKS&&w<WEEKS+2;w++){
   const mon=mon0+w*7*864e5;
   if(mon+5*864e5-VN*3600e3<=now.getTime())continue;
-  const r=rng(Math.floor(mon/864e5)*2654435761%4294967296);const nOpen=3+Math.floor(r()*3);
+  const r=rng(Math.floor(mon/864e5)*2654435761%4294967296);const nOpen=5+Math.floor(r()*3);
   const all=[];for(let d=0;d<5;d++){const ds=new Date(mon+d*864e5).toISOString().slice(0,10);if(OFF.includes(ds))continue;for(const h of HOURS)all.push(mon+d*864e5+(h-VN)*3600e3)}
   for(let i=all.length-1;i>0;i--){const j=Math.floor(r()*(i+1));[all[i],all[j]]=[all[j],all[i]]}
   const pick=all.slice(0,nOpen).filter(t=>t>=minT).sort((a,b)=>a-b);
