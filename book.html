@@ -1,6 +1,6 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Book a 30-minute call | CD Security Lab</title>
-<meta name="description" content="Book a free 30-minute call about Microsoft 365 security and data protection for your clients."><meta name="robots" content="noindex">
+<meta name="description" content="Book a free 30-minute call about Microsoft 365 security and data protection for your clients."><meta name="robots" content="noindex"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src https://api.web3forms.com; form-action 'self' mailto:; base-uri 'self'"><meta name="referrer" content="strict-origin-when-cross-origin">
 <link rel="canonical" href="https://cdsecuritylab.com/book"><link rel="icon" type="image/png" href="avatar.png"><link rel="apple-touch-icon" href="avatar.png">
 <meta property="og:type" content="website"><meta property="og:url" content="https://cdsecuritylab.com/book"><meta property="og:site_name" content="CD Security Lab"><meta property="og:title" content="Book a 30-minute call | CD Security Lab"><meta property="og:description" content="Pick a time that suits you. 30 minutes, online."><meta property="og:image" content="https://cdsecuritylab.com/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -75,9 +75,9 @@ nav a{font-size:13.500px}.btn{font-size:14.500px}.card h3{font-size:17px;letter-
 <span class="lt"><b>SECURITY</b><i>LAB</i></span></a><nav><a href="index.html#services">Services</a><a href="technical">Technical</a><a class="btn sm" href="index.html#contact">Get in touch</a></nav></div></header><main id="top"><div class="bgfx" aria-hidden="true"></div><div class="wrap hero"><div class="htext"><span class="tag">Book a call</span><h1>Book a <em>30-minute call</em></h1><p class="lead">Pick a time below. Times are shown in your local time zone.<br>Online call on Microsoft Teams.</p></div></div>
 <section><div class="wrap bk"><div id="weeks"></div>
 <form class="bf card" id="bf"><p>Selected: <span class="pick" id="pick"></span></p>
-<div class="row"><div><label for="n">Name</label><input id="n" name="name" required></div><div><label for="c">Company</label><input id="c" name="company" required></div></div>
-<label for="e">Work email</label><input id="e" name="email" type="email" required>
-<label for="t">What would you like to talk about? (optional)</label><textarea id="t" name="message"></textarea>
+<div class="row"><div><label for="n">Name</label><input id="n" name="name" required maxlength="80" autocomplete="name"></div><div><label for="c">Company</label><input id="c" name="company" required maxlength="100" autocomplete="organization"></div></div>
+<label for="e">Work email</label><input id="e" name="email" type="email" required maxlength="120" autocomplete="email">
+<label for="t">What would you like to talk about? (optional)</label><textarea id="t" name="message" maxlength="1000"></textarea>
 <input class="hp" type="checkbox" name="botcheck" tabindex="-1" autocomplete="off">
 <div class="cta" style="margin-top:16px"><button class="btn" type="submit" id="sb">Confirm booking</button></div><p class="msg" id="msg"></p></form>
 <p class="none" style="margin-top:28px">None of these times work? Email <a href="mailto:ad@cdsecuritylab.com?subject=Call%20request" style="color:var(--ok)">ad@cdsecuritylab.com</a> and suggest a time.</p>
@@ -133,11 +133,11 @@ document.getElementById('bf').addEventListener('submit',async e=>{e.preventDefau
   const subject='New 30-min call booking: '+sel.vn+' - '+v('company');
   const body='Time (Viet Nam): '+sel.vn+'\nTime (client): '+sel.local+'\nUTC: '+sel.iso+'\n\nName: '+v('name')+'\nCompany: '+v('company')+'\nEmail: '+v('email')+'\n\nTopic:\n'+v('message');
   if(!W3F_KEY){location.href='mailto:'+MAILTO+'?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);return}
-  const sb=document.getElementById('sb');sb.disabled=true;msg.textContent='Sending...';
+  let last=0;try{last=+localStorage.getItem('cdslBooked')||0}catch(_){}if(Date.now()-last<600e3){msg.textContent='You have just booked a call. Please email '+MAILTO+' to change it.';return}const sb=document.getElementById('sb');sb.disabled=true;msg.textContent='Sending...';
   try{const r=await fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},
       body:JSON.stringify({access_key:W3F_KEY,subject:subject,from_name:'cdsecuritylab.com booking',replyto:v('email'),botcheck:f.elements.botcheck.checked,
         'Time (Viet Nam)':sel.vn,'Time (client)':sel.local,'UTC':sel.iso,Name:v('name'),Company:v('company'),Email:v('email'),Topic:v('message')})});
     const j=await r.json();if(!j.success)throw 0;
-    f.innerHTML='<h3>Booked. Thank you!</h3><p>'+sel.local+'.<br>I will send a Microsoft Teams invite to '+v('email').replace(/</g,'')+' within one business day.</p>'}
+    const em=v('email');f.innerHTML='<h3>Booked. Thank you!</h3><p></p>';f.querySelector('p').textContent=sel.local+'. I will send a Microsoft Teams invite to '+em+' within one business day.';try{localStorage.setItem('cdslBooked',Date.now())}catch(_){}}
   catch(_){sb.disabled=false;msg.innerHTML='Something went wrong. Please email <a href="mailto:'+MAILTO+'" style="color:var(--ok)">'+MAILTO+'</a>.'}});
 </script></body></html>
