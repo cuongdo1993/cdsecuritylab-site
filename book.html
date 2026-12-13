@@ -104,7 +104,7 @@ const fD=new Intl.DateTimeFormat(undefined,{weekday:'short',day:'numeric',month:
 const fT=new Intl.DateTimeFormat(undefined,{hour:'2-digit',minute:'2-digit'});
 const fV=new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Ho_Chi_Minh',weekday:'short',day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'});
 const fW=new Intl.DateTimeFormat(undefined,{timeZone:'UTC',day:'numeric',month:'short'});const box=document.getElementById('weeks');let sel=null;
-const OFF=['2026-12-24','2026-12-25','2026-12-31','2027-01-01','2027-02-04','2027-02-05','2027-02-08','2027-02-09','2027-02-10','2027-02-11','2027-02-12','2027-04-30','2027-05-01'];
+const OFF=[];   // holidays to block, e.g. '2027-01-01' (CD: keep holidays open)
 const fDay=new Intl.DateTimeFormat(undefined,{timeZone:'UTC',weekday:'short',day:'numeric',month:'short'});
 function choose(d,b){document.querySelectorAll('.slot.on').forEach(x=>x.classList.remove('on'));b.classList.add('on');
   sel={local:fD.format(d)+', '+fT.format(d)+' ('+Intl.DateTimeFormat().resolvedOptions().timeZone+')',vn:fV.format(d)+' Viet Nam time',iso:d.toISOString()};
