@@ -77,7 +77,7 @@ nav a{font-size:13.500px}.btn{font-size:14.500px}.card h3{font-size:17px;letter-
 <form class="bf card" id="bf"><p>Selected: <span class="pick" id="pick"></span></p>
 <div class="row"><div><label for="n">Name</label><input id="n" name="name" required maxlength="80" autocomplete="name"></div><div><label for="c">Company</label><input id="c" name="company" required maxlength="100" autocomplete="organization"></div></div>
 <label for="e">Work email</label><input id="e" name="email" type="email" required maxlength="120" autocomplete="email">
-<label for="t">What would you like to talk about? (optional)</label><textarea id="t" name="message" maxlength="1000"></textarea>
+<label for="p">WhatsApp, phone or LinkedIn (optional, in case my invite lands in junk)</label><input id="p" name="phone" maxlength="120" autocomplete="tel"><label for="t">What would you like to talk about? (optional)</label><textarea id="t" name="message" maxlength="1000"></textarea>
 <input class="hp" type="checkbox" name="botcheck" tabindex="-1" autocomplete="off">
 <div class="cta" style="margin-top:16px"><button class="btn" type="submit" id="sb">Confirm booking</button></div><p class="msg" id="msg"></p></form>
 <p class="none" style="margin-top:28px">None of these times work? Email <a href="mailto:ad@cdsecuritylab.com?subject=Call%20request" style="color:var(--ok)">ad@cdsecuritylab.com</a> and suggest a time.</p>
@@ -131,13 +131,13 @@ for(let w=0;shown<WEEKS&&w<WEEKS+2;w++){
 document.getElementById('bf').addEventListener('submit',async e=>{e.preventDefault();if(!sel)return;
   const f=e.target,msg=document.getElementById('msg'),v=n=>f.elements[n].value.trim();
   const subject='New 30-min call booking: '+sel.vn+' - '+v('company');
-  const body='Time (Viet Nam): '+sel.vn+'\nTime (client): '+sel.local+'\nUTC: '+sel.iso+'\n\nName: '+v('name')+'\nCompany: '+v('company')+'\nEmail: '+v('email')+'\n\nTopic:\n'+v('message');
+  const body='Time (Viet Nam): '+sel.vn+'\nTime (client): '+sel.local+'\nUTC: '+sel.iso+'\n\nName: '+v('name')+'\nCompany: '+v('company')+'\nEmail: '+v('email')+'\nWhatsApp/phone/LinkedIn: '+v('phone')+'\n\nTopic:\n'+v('message');
   if(!W3F_KEY){location.href='mailto:'+MAILTO+'?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);return}
   let hist=[];try{hist=[].concat(JSON.parse(localStorage.getItem('cdslBooked')||'[]')).filter(t=>Date.now()-t<600e3)}catch(_){hist=[]}if(hist.length>=2){msg.textContent='You have just booked a call. Please email '+MAILTO+' to change it.';return}const sb=document.getElementById('sb');sb.disabled=true;msg.textContent='Sending...';
   try{const r=await fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},
       body:JSON.stringify({access_key:W3F_KEY,subject:subject,from_name:'cdsecuritylab.com booking',replyto:v('email'),botcheck:f.elements.botcheck.checked,
-        'Time (Viet Nam)':sel.vn,'Time (client)':sel.local,'UTC':sel.iso,Name:v('name'),Company:v('company'),Email:v('email'),Topic:v('message')})});
+        'Time (Viet Nam)':sel.vn,'Time (client)':sel.local,'UTC':sel.iso,Name:v('name'),Company:v('company'),Email:v('email'),'WhatsApp/phone/LinkedIn':v('phone'),Topic:v('message')})});
     const j=await r.json();if(!j.success)throw 0;
-    const em=v('email');f.innerHTML='<h3>Booked. Thank you!</h3><p></p>';f.querySelector('p').textContent=sel.local+'. I will send a Microsoft Teams invite to '+em+' within one business day.';try{const h=JSON.parse(localStorage.getItem('cdslBooked')||'[]');const k=(Array.isArray(h)?h:[]).filter(t=>Date.now()-t<600e3);k.push(Date.now());localStorage.setItem('cdslBooked',JSON.stringify(k))}catch(_){}}
+    const em=v('email');f.innerHTML='<h3>Booked. Thank you!</h3><p></p>';f.querySelector('p').textContent=sel.local+'. I will send a Microsoft Teams invite to '+em+' (from cuong@cdsecuritylab.com) within one business day. If you do not see it, please check your junk folder.';try{const h=JSON.parse(localStorage.getItem('cdslBooked')||'[]');const k=(Array.isArray(h)?h:[]).filter(t=>Date.now()-t<600e3);k.push(Date.now());localStorage.setItem('cdslBooked',JSON.stringify(k))}catch(_){}}
   catch(_){sb.disabled=false;msg.innerHTML='Something went wrong. Please email <a href="mailto:'+MAILTO+'" style="color:var(--ok)">'+MAILTO+'</a>.'}});
 </script></body></html>
