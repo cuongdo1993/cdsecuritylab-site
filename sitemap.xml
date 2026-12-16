@@ -1,8 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://cdsecuritylab.com/</loc><lastmod>2026-11-28</lastmod></url>
-  <url><loc>https://cdsecuritylab.com/data-protection.html</loc><lastmod>2026-11-28</lastmod></url>
-  <url><loc>https://cdsecuritylab.com/technical</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://cdsecuritylab.com/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://cdsecuritylab.com/m365-security-assessment</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://cdsecuritylab.com/purview-data-protection</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://cdsecuritylab.com/copilot-readiness</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://cdsecuritylab.com/entra-identity-security</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://cdsecuritylab.com/sentinel-threat-detection</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://cdsecuritylab.com/technical</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://cdsecuritylab.com/data-protection.html</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://cdsecuritylab.com/blog/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://cdsecuritylab.com/blog/m365-security-assessment-guide</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://cdsecuritylab.com/M365-Health-Check-Lab-Case-Study.pdf</loc></url>
   <url><loc>https://cdsecuritylab.com/Sample-Azure-Security-Health-Check-Report.pdf</loc></url>
 </urlset>
