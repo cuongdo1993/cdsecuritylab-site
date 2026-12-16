@@ -1,0 +1,21 @@
+# CD Security Lab
+
+> White-label Microsoft 365 and Azure security services for managed service providers (MSPs), delivered under the MSP's own brand by Cuong Do (Asher), an AZ-500 certified security engineer based in Ho Chi Minh City, Vietnam. Serving MSPs in Thailand, Malaysia, Australia and the US.
+
+Work starts read-only (Global Reader), reports carry the MSP's name and logo, and the client is never contacted unless the MSP asks.
+
+## Services
+
+- [Microsoft 365 Security Assessment](https://cdsecuritylab.com/m365-security-assessment): tenant checked against CISA SCuBA and the CIS Benchmark; report and 30-day fix plan in 3 working days.
+- [Microsoft Purview and DLP](https://cdsecuritylab.com/purview-data-protection): data protection readiness (for example PDPA), sensitivity labels, DLP and retention.
+- [Microsoft 365 Copilot Readiness](https://cdsecuritylab.com/copilot-readiness): find and fix oversharing before Copilot is switched on.
+- [Entra ID and Conditional Access Hardening](https://cdsecuritylab.com/entra-identity-security): Conditional Access, MFA and PIM, rolled out in report-only mode first.
+- [Microsoft Sentinel and Defender Threat Detection](https://cdsecuritylab.com/sentinel-threat-detection): connectors, KQL detections mapped to MITRE ATT&CK, Logic Apps playbooks.
+
+## More
+
+- [Technical details](https://cdsecuritylab.com/technical): baselines, tools, access model and sample reports.
+- [How client data is protected](https://cdsecuritylab.com/data-protection.html)
+- [Guide: how to run a Microsoft 365 security assessment for a client](https://cdsecuritylab.com/blog/m365-security-assessment-guide)
+- [Sample Microsoft 365 Health Check report (PDF)](https://cdsecuritylab.com/M365-Health-Check-Lab-Case-Study.pdf)
+- Contact: ad@cdsecuritylab.com
