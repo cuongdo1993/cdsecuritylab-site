@@ -1,0 +1,360 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AZ-500 practice, week 1: 4 questions | CD Security Lab</title>
+<meta name="description" content="Four exam-style questions I wrote this week (PIM, Key Vault, storage, NSG), answers hidden,...">
+<link rel="canonical" href="https://cdsecuritylab.com/blog/az-500-practice-week-1-4-questions"><link rel="icon" type="image/png" href="/avatar.png"><link rel="apple-touch-icon" href="/avatar.png">
+<meta property="og:type" content="article"><meta property="og:url" content="https://cdsecuritylab.com/blog/az-500-practice-week-1-4-questions"><meta property="og:site_name" content="CD Security Lab"><meta property="og:title" content="AZ-500 practice, week 1: 4 questions | CD Security Lab"><meta property="og:description" content="Four exam-style questions I wrote this week (PIM, Key Vault, storage, NSG), answers hidden,..."><meta property="og:image" content="https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2Faz-500%2Fweekly-01%2Fimages%2Fdevto-cover.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=JetBrains+Mono:wght@500;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "AZ-500 practice, week 1: 4 questions", "description": "Four exam-style questions I wrote this week (PIM, Key Vault, storage, NSG), answers hidden,...", "datePublished": "2026-10-18", "dateModified": "2026-11-12", "url": "https://cdsecuritylab.com/blog/az-500-practice-week-1-4-questions", "mainEntityOfPage": "https://cdsecuritylab.com/blog/az-500-practice-week-1-4-questions", "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2Faz-500%2Fweekly-01%2Fimages%2Fdevto-cover.png", "keywords": "azure, security, certification, cloud", "author": {"@id": "https://cdsecuritylab.com/#cuong-do", "@type": "Person", "name": "Cuong Do", "url": "https://cdsecuritylab.com/"}, "publisher": {"@id": "https://cdsecuritylab.com/#organization"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://cdsecuritylab.com/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://cdsecuritylab.com/blog/"}, {"@type": "ListItem", "position": 3, "name": "AZ-500 practice, week 1: 4 questions", "item": "https://cdsecuritylab.com/blog/az-500-practice-week-1-4-questions"}]}]}</script>
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 var(--font);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:var(--acc2);text-decoration:none}
+.wrap{max-width:1100px;margin:0 auto;padding:0 22px;position:relative}
+header{position:sticky;top:0;z-index:20;background:var(--navbg);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:66px}
+.logo{display:flex;align-items:center;gap:11px}.logo svg{width:30px;height:35px}
+.lt{display:flex;flex-direction:column;line-height:1}.lt b{font:800 15px/1 Inter,Arial,sans-serif;letter-spacing:2px;color:var(--logo1)}.lt i{font:700 12px/1 Inter,Arial,sans-serif;font-style:normal;letter-spacing:3px;color:var(--logo2);margin-top:4px}
+nav a{color:var(--muted);margin-left:24px;font-size:15px;transition:color .2s}nav a:hover{color:var(--text)}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--acc);color:var(--btnt);padding:13px 22px;border-radius:var(--r2);font-weight:600;border:1px solid transparent;transition:transform .2s,box-shadow .2s,background .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:var(--glow)}
+.btn.ghost{background:transparent;border-color:var(--line2);color:var(--text)}.btn.sm{padding:9px 16px;font-size:14px;color:var(--btnt)}.btn.ghost.sm{color:var(--text)}a.card{display:block;color:inherit;text-decoration:none}.card.cs{border-color:var(--ok);cursor:pointer}.card.cs:hover{box-shadow:0 0 0 1px var(--ok),0 0 30px rgba(61,255,154,.18)}.btn.ghost.sm.cs{color:var(--ok);border-color:var(--ok)}.btn.ghost.sm.cs:hover{background:var(--ok);color:#06110a;box-shadow:none}
+main{position:relative}.bgfx{position:absolute;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+.hero{padding:88px 22px 40px;position:relative;z-index:1}
+.tag{display:inline-block;font-size:13px;color:var(--acc2);border:1px solid var(--line2);border-radius:999px;padding:5px 13px;margin-bottom:20px}
+h1{font:var(--hw) clamp(34px,5.200vw,58px)/1.080 var(--hfont);margin:0 0 20px;letter-spacing:-1px}h1 em{font-style:normal;color:var(--acc2)}
+.lead{font-size:19px;color:var(--muted);max-width:660px;margin:0 0 30px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:28px 0 70px;position:relative;z-index:1}
+.fact{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:18px}.fact b{display:block;font:700 22px/1.3 var(--hfont)}.fact>span{color:var(--muted);font-size:14px}
+section{padding:76px 0;position:relative;z-index:1}
+.eyebrow{font-size:13px;letter-spacing:2px;text-transform:uppercase;color:var(--acc2);margin:0 0 8px;font-weight:700}
+h2{font:var(--hw) clamp(27px,3.400vw,38px)/1.150 var(--hfont);margin:0 0 10px;letter-spacing:-.5px}
+.sub{color:var(--muted);max-width:660px;margin:0 0 34px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.grid.two{grid-template-columns:repeat(2,1fr)}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:26px;position:relative;transition:transform .25s,border-color .25s,box-shadow .25s;overflow:hidden}
+.card:hover{transform:translateY(-4px);border-color:var(--acc)}
+.card:before,.card:after{pointer-events:none}.card>*{position:relative;z-index:1}
+.card h3{font:700 19px/1.3 var(--hfont);margin:0 0 8px}.card p:last-child{margin:0}.card .btn{margin-top:8px}.card p{margin:0 0 12px;color:var(--muted)}.card ul{margin:0;padding-left:18px;color:var(--muted)}.card li{margin:4px 0}
+.meta{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.5px;color:var(--ok);margin-bottom:12px;text-transform:uppercase}
+.num{display:block;font:800 34px/1 var(--hfont);color:var(--acc2);margin-bottom:14px}
+.about{display:grid;grid-template-columns:1.4fr 1fr;gap:30px;align-items:start}.about p{color:var(--muted);margin:0 0 14px}.about p.eyebrow{color:var(--acc2)}.me{width:112px;height:112px;border-radius:50%;object-fit:cover;border:2px solid var(--line2);display:block;margin:0 0 18px}.me.big{width:132px;height:132px;margin:0 auto 20px}
+.contact{text-align:center}.cbox{background:var(--panel);border:1px solid var(--line);border-radius:calc(var(--r) + 8px);padding:54px 24px}.contact .sub{margin:0 auto 26px}.contact .cta{justify-content:center}
+.soc{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}.soc a{display:inline-flex;align-items:center;gap:8px;color:var(--muted);border:1px solid var(--line2);border-radius:999px;padding:8px 14px;font-size:14px;transition:all .2s}
+.soc a:hover{color:var(--text);border-color:var(--acc);transform:translateY(-2px)}.soc svg{width:18px;height:18px}
+.soc.mini a{padding:9px}.soc.mini span{display:none}.soc.big{justify-content:center;margin-top:28px}
+footer{border-top:1px solid var(--line);padding:26px 0;color:var(--muted);font-size:14px;position:relative;z-index:1}.fo{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}.fo .soc{margin:0}
+.rv{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}*{animation:none!important}}
+@media(max-width:860px){.facts{grid-template-columns:repeat(2,1fr)}.grid,.grid.two,.about{grid-template-columns:1fr}nav a:not(.btn){display:none}.hero{padding-top:54px}}
+
+:root{--bg:#060a16;--panel:rgba(255,255,255,.045);--line:rgba(255,255,255,.09);--line2:rgba(255,255,255,.18);--text:#eaf1ff;--muted:#9fb0cf;--acc:#2372FF;--acc2:#68BBFF;--ok:#3DFF9A;--btnt:#fff;--navbg:rgba(6,10,22,.7);--r:18px;--r2:12px;--font:Inter,system-ui,sans-serif;--hfont:"JetBrains Mono",ui-monospace,Menlo,monospace;--hw:800;--glow:0 10px 40px rgba(35,114,255,.45);--logo1:#68BBFF;--logo2:#cfd8e6}
+.bgfx:before,.bgfx:after{content:"";position:absolute;width:720px;height:720px;border-radius:50%;filter:blur(110px);opacity:.5;animation:fl 16s ease-in-out infinite alternate}
+.bgfx:before{background:#2372FF;top:-260px;left:-120px}.bgfx:after{background:#19c8a0;top:-180px;right:-220px;animation-delay:-8s;opacity:.2}
+@keyframes fl{to{transform:translate(90px,70px) scale(1.150)}}
+.hero{text-align:center}.htext{max-width:880px;margin:0 auto}.lead{margin-left:auto;margin-right:auto}.hero .cta,.hero .soc{justify-content:center}
+h1 em{background:linear-gradient(90deg,#68BBFF,#3DFF9A);-webkit-background-clip:text;background-clip:text;color:transparent}
+.card,.fact,.cbox{backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.card:before{content:"";position:absolute;inset:0;background:radial-gradient(360px circle at var(--mx,50%) var(--my,0),rgba(104,187,255,.160),transparent 60%);opacity:0;transition:opacity .3s}.card:hover:before{opacity:1}
+.cbox{background:linear-gradient(135deg,rgba(35,114,255,.25),rgba(61,255,154,.08))}
+
+h1{font-size:clamp(30px,4.400vw,50px);letter-spacing:-1.500px;line-height:1.150}h2{letter-spacing:-1px}
+h1 em:after{content:"";display:inline-block;width:.550em;height:.950em;margin-left:6px;vertical-align:-.080em;background:#3DFF9A;animation:bl 1s steps(1) infinite}@keyframes bl{50%{opacity:0}}
+.tag,.eyebrow,.meta,.btn,nav a,.soc a,.fact span{font-family:var(--hfont)}.tag:before{content:"> ";color:#3DFF9A}.eyebrow:before{content:"// ";opacity:.6}
+nav a{font-size:13.500px}.btn{font-size:14.500px}.card h3{font-size:17px;letter-spacing:-.3px}
+.bgfx i{position:absolute;inset:0;background-image:linear-gradient(rgba(104,187,255,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(104,187,255,.07) 1px,transparent 1px);background-size:48px 48px;-webkit-mask-image:radial-gradient(ellipse at 50% 0,#000 10%,transparent 65%);mask-image:radial-gradient(ellipse at 50% 0,#000 10%,transparent 65%);height:900px}
+.bgfx b{position:absolute;left:0;right:0;top:0;height:2px;background:linear-gradient(90deg,transparent,#68BBFF,#3DFF9A,transparent);opacity:.7;animation:scan 7s linear infinite}@keyframes scan{from{transform:translateY(60px)}to{transform:translateY(760px);opacity:0}}
+.card:after{content:"";position:absolute;left:0;top:0;height:2px;width:0;background:linear-gradient(90deg,#68BBFF,#3DFF9A);transition:width .45s}.card:hover:after{width:100%}
+.btn:not(.ghost){position:relative;overflow:hidden}.btn:not(.ghost):after{content:"";position:absolute;top:0;bottom:0;width:40px;left:-60px;background:rgba(255,255,255,.35);transform:skewX(-20deg);animation:sh 3.500s ease-in-out infinite}@keyframes sh{0%,60%{left:-60px}100%{left:120%}}
+
+.org{color:var(--acc2)!important;font-size:14px;margin:0 0 10px!important}
+.chips{display:flex;flex-wrap:wrap;gap:9px}.chips span{border:1px solid var(--line2);border-radius:999px;padding:7px 13px;font-size:13.5px;color:var(--text);background:var(--panel);font-family:var(--hfont)}
+.certs{list-style:none;margin:0;padding:0}.certs li{display:flex;flex-direction:column;gap:2px;padding:12px 0;border-bottom:1px solid var(--line)}.certs li:last-child{border-bottom:0}.certs b{color:var(--text);font-weight:600}.certs b a{color:var(--text)}.certs b a:hover{color:var(--acc2)}.certs .vf{font-size:12.5px;font-weight:600;color:var(--ok);margin-left:8px;white-space:nowrap;font-family:var(--hfont)}.certs span{color:var(--muted);font-size:14px}
+.dpl{list-style:none;padding:0;margin:10px 0 0}.dpl li{margin:0 0 12px;color:var(--muted);line-height:1.55}.dpl li b{color:var(--text);font-weight:600}</style><style>.prose{max-width:760px}.prose h2{margin-top:44px}.prose h3{font:700 19px/1.3 var(--hfont);margin:28px 0 8px}.prose p,.prose li{color:var(--muted)}.prose li{margin:6px 0}.prose b,.prose strong{color:var(--text)}.prose code,.prose pre{font-family:var(--hfont);font-size:14px;background:var(--panel);border:1px solid var(--line);border-radius:8px}.prose code{padding:1px 6px}.prose pre{padding:14px 16px;overflow-x:auto;color:var(--text)}.prose pre code{border:0;padding:0;background:none}.prose a{color:var(--ok)}
+.crumbs{font-size:13px;color:var(--muted);margin:0 0 14px;font-family:var(--hfont)}.crumbs a{color:var(--muted)}.crumbs a:hover{color:var(--text)}
+.faq{margin-top:20px;display:grid;grid-template-columns:1fr 1fr;gap:10px 14px;align-items:start}@media(max-width:760px){.faq{grid-template-columns:1fr}}.faq details{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:0 18px}.faq summary{cursor:pointer;list-style:none;padding:13px 0;font-size:15px;font-family:var(--hfont);font-weight:600;color:var(--text);display:flex;justify-content:space-between;gap:16px;align-items:center}.faq summary::-webkit-details-marker{display:none}.faq summary:after{content:"+";font-size:22px;line-height:1;color:var(--acc)}.faq details[open] summary:after{transform:rotate(45deg)}.faq details p{margin:0 0 14px;color:var(--muted);font-size:15px}
+.rel a{display:block}.facts .fact b{font-size:19px}section.tight{padding:40px 0}</style><style>.prose img{max-width:100%;height:auto;border-radius:8px;margin:8px 0}.prose blockquote{margin:18px 0;padding:4px 18px;border-left:3px solid var(--acc)}.prose table{border-collapse:collapse;width:100%;font-size:15px;display:block;overflow-x:auto}.prose th,.prose td{border:1px solid var(--line);padding:6px 10px;text-align:left;color:var(--muted)}.postlist{list-style:none;padding:0;margin:0;display:grid;gap:10px}.postlist a{display:flex;justify-content:space-between;gap:16px;padding:12px 16px;background:var(--panel);border:1px solid var(--line);border-radius:var(--r);color:var(--text)}.postlist a:hover{border-color:var(--acc)}.postlist span{color:var(--muted);font-size:13px;white-space:nowrap;font-family:var(--hfont)}.tags{margin-top:6px}.tags span{display:inline-block;font-size:12px;color:var(--muted);margin-right:10px;font-family:var(--hfont)}</style></head><body><header><div class="wrap nav"><a class="logo" href="/" aria-label="CD Security Lab">
+<svg viewBox="0 0 40 46" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#68BBFF"/><stop offset="1" stop-color="#2372FF"/></linearGradient></defs>
+<path d="M0 0H40V28.500Q40 46 20 46Q0 46 0 28.500Z" fill="url(#lg)"/><text x="20" y="25" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-weight="800" font-size="19" fill="#fff">CD</text><rect x="8.800" y="31" width="22.400" height="4" fill="#3DFF9A"/></svg>
+<span class="lt"><b>SECURITY</b><i>LAB</i></span></a><nav><a href="/#services">Services</a><a href="/technical">Technical</a><a href="/blog/">Blog</a><a class="btn sm" href="/book">Get in touch</a></nav></div></header><main id="top"><div class="bgfx" aria-hidden="true"></div><div class="wrap hero" style="text-align:left"><div class="htext" style="margin:0;max-width:760px"><p class="crumbs"><a href="/">Home</a> / <a href="/blog/">Blog</a> / <span>AZ-500 practice, week 1: 4 questions</span></p><h1>AZ-500 practice, week 1: 4 questions</h1><p class="lead" style="margin-left:0">Four exam-style questions I wrote this week (PIM, Key Vault, storage, NSG), answers hidden,...</p><p class="crumbs">By Cuong Do (Asher), AZ-500 certified · <time datetime="2026-10-18">18 October 2026</time> · 7 min read</p><div class="tags"><span>#azure</span><span>#security</span><span>#certification</span><span>#cloud</span></div></div></div><section style="padding-top:10px"><div class="wrap prose"><p>Four exam-style questions I wrote this week (PIM, Key Vault, storage, NSG), answers hidden, explanations in plain words.</p>
+
+<p><strong>How to use these:</strong> read the question, pick your answer <em>before</em> you open <strong>Answer</strong>, and write it down (or in the comments). Then check the "why not the others" part even if you got it right: that is where the exam traps live. Every scenario, name and number is made up by me; only the question formats follow the real exam.</p>
+
+<h2>
+  
+  
+  Table of contents
+</h2>
+
+<ul>
+<li><a href="#q001-admin-role-only-on-request-max-4-hours-with-approval">Q001: Admin role only on request, max 4 hours, with approval</a></li>
+<li><a href="#q002-a-vm-reads-a-key-vault-secret-without-keeping-a-secret">Q002: A VM reads a Key Vault secret without keeping a secret</a></li>
+<li><a href="#q003-stop-anonymous-blob-reads-now-and-later">Q003: Stop anonymous blob reads, now and later</a></li>
+<li><a href="#q004-nsg-rules-with-application-security-groups">Q004: NSG rules with application security groups</a></li>
+<li><a href="#cheat-sheet">Cheat sheet</a></li>
+<li><a href="#coming-next">Coming next</a></li>
+</ul>
+
+<h2>
+  
+  
+  Q001: Admin role only on request, max 4 hours, with approval
+</h2>
+
+<p><em>Identity and access · Single choice · <a href="https://gitlab.com/cuongdo.hcm/azure-security-weekly/-/blob/main/az-500/1-identity-access/q001-pim-eligible-approval.md" target="_blank" rel="noopener">standalone page</a></em></p>
+
+<p>Your helpdesk lead, Mai, sometimes needs the <strong>User Administrator</strong> role to fix accounts. Your security team says: "Fine, but only when she asks for it, for at most 4 hours, and someone has to say yes first."</p>
+
+<p>What should you configure?</p>
+
+<ul>
+<li>A. A permanent active assignment of User Administrator, plus a Conditional Access policy that requires MFA</li>
+<li>B. A Privileged Identity Management (PIM) <strong>eligible</strong> assignment of User Administrator, with role settings: activation maximum duration 4 hours and require approval to activate</li>
+<li>C. An access review on the User Administrator role that runs every 4 hours</li>
+<li>D. An administrative unit that contains Mai's account</li>
+</ul>
+
+<p><b>Answer</b></p>
+
+<p><strong>B.</strong> "Eligible" means Mai does not hold the role until she activates it. In the PIM role settings, the activation maximum duration can be anything from 1 to 24 hours (so 4 is fine), and "Require approval to activate" makes at least one approver say yes first.</p>
+
+<p>Why not the others:</p>
+
+<ul>
+<li>
+<strong>A</strong> gives her the role 24/7. MFA proves it is really Mai, it does not make the role go away after 4 hours.</li>
+<li>
+<strong>C</strong> checks <em>who has</em> access, after the fact. An access review every 4 hours would mostly annoy the reviewers.</li>
+<li>
+<strong>D</strong> limits <em>which users</em> she can manage, not <em>when</em> she can manage them.</li>
+</ul>
+
+<p>Source: <a href="https://learn.microsoft.com/en-us/entra/id-governance/privileged-identity-management/pim-how-to-change-default-settings" target="_blank" rel="noopener">Configure Microsoft Entra role settings in Privileged Identity Management</a></p>
+
+
+<hr>
+
+<h2>
+  
+  
+  Q002: A VM reads a Key Vault secret without keeping a secret
+</h2>
+
+<p><em>Identity and access · Yes/No series ("Does this meet the goal?") · <a href="https://gitlab.com/cuongdo.hcm/azure-security-weekly/-/blob/main/az-500/1-identity-access/q002-key-vault-managed-identity.md" target="_blank" rel="noopener">standalone page</a></em></p>
+
+<blockquote>
+<p>Yes/No series: same scenario, a different solution each time. Some scenarios have several right solutions, some have none.</p>
+</blockquote>
+
+<p>An app on the Azure VM <code>vm-lab-01</code> must read a database password stored in the key vault <code>kv-lab-01</code>. The vault uses the <strong>Azure RBAC</strong> permission model. Goal: no password, key or certificate is stored in the app code or on the VM.</p>
+
+<p><strong>Solution:</strong> You enable a system-assigned managed identity on <code>vm-lab-01</code> and assign it the <strong>Key Vault Secrets User</strong> role on <code>kv-lab-01</code>.</p>
+
+<p>Does this meet the goal?</p>
+
+<ul>
+<li>A. Yes</li>
+<li>B. No</li>
+</ul>
+
+<p><b>Answer</b></p>
+
+<p><strong>A. Yes.</strong> The VM gets its own identity in Microsoft Entra ID, so the app asks Azure for a token instead of keeping a secret in a config file. Key Vault Secrets User can read secret contents, and it works here because the vault uses the Azure RBAC permission model.</p>
+
+<p>Other solutions you might see in the same series:</p>
+
+<ul>
+<li>"Store a client secret for an app registration in <code>appsettings.json</code>" → <strong>No</strong>. That is a secret sitting on the VM, the exact thing the goal forbids.</li>
+<li>"Assign the managed identity <strong>Key Vault Reader</strong>" → <strong>No</strong>. Reader sees the vault and the <em>names</em> of its secrets (metadata), but it cannot read the secret values. Close, but no password for you.</li>
+</ul>
+
+<p>Source: <a href="https://learn.microsoft.com/en-us/azure/key-vault/general/rbac-guide" target="_blank" rel="noopener">Provide access to Key Vault keys, certificates, and secrets with Azure role-based access control</a></p>
+
+
+<hr>
+
+<h2>
+  
+  
+  Q003: Stop anonymous blob reads, now and later
+</h2>
+
+<p><em>Compute, storage and databases · Hot area · <a href="https://gitlab.com/cuongdo.hcm/azure-security-weekly/-/blob/main/az-500/3-compute-storage-databases/q003-block-anonymous-blob-access.md" target="_blank" rel="noopener">standalone page</a></em></p>
+
+<p>Someone set one container in the storage account <code>stlabdata01</code> to "Container (anonymous read access)". Your boss wants <strong>no anonymous reads in any container of this account, now and later</strong>, even if someone changes a container setting again next week.</p>
+
+<p>Pick the right value for each line:</p>
+
+<table>
+<thead>
+<tr>
+<th>Where</th>
+<th>Setting</th>
+<th>Your choice</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Storage account <code>stlabdata01</code> › Settings › Configuration</td>
+<td>Allow Blob anonymous access</td>
+<td>▢ Enabled ▢ Disabled</td>
+</tr>
+<tr>
+<td>Each container</td>
+<td>Anonymous access level</td>
+<td>▢ Must be changed to Private one by one ▢ Nothing more to do</td>
+</tr>
+</tbody>
+</table>
+
+<p><b>Answer</b></p>
+
+<p><strong>Disabled</strong> / <strong>Nothing more to do.</strong> The account setting (property <code>AllowBlobPublicAccess</code>) overrides the container settings: once it is off, containers that were set to anonymous access are no longer reachable anonymously. Flipping containers to Private one by one is nice tidying, but it is not what stops the leak, and the next person can flip a container right back.</p>
+
+<p>Why not the other values: <strong>Enabled</strong> leaves every container in charge of its own fate. <strong>Changing containers one by one</strong> only fixes today, not "later".</p>
+
+<p>Bonus: to do this for every storage account at once, use the built-in Azure Policy <strong>"Storage account public access should be disallowed"</strong> (Audit or Deny). One gotcha: a static website's <code>$web</code> container stays public no matter what, because that is its job.</p>
+
+<p>Sources: <a href="https://learn.microsoft.com/en-us/azure/storage/blobs/anonymous-read-access-prevent" target="_blank" rel="noopener">Remediate anonymous read access to blob data</a> · <a href="https://learn.microsoft.com/en-us/azure/storage/common/policy-reference" target="_blank" rel="noopener">Azure Policy built-in definitions for Azure Storage</a></p>
+
+
+<hr>
+
+<h2>
+  
+  
+  Q004: NSG rules with application security groups
+</h2>
+
+<p><em>Networking · Drag and drop · <a href="https://gitlab.com/cuongdo.hcm/azure-security-weekly/-/blob/main/az-500/2-networking/q004-nsg-application-security-groups.md" target="_blank" rel="noopener">standalone page</a></em></p>
+
+<p>The virtual network <code>vnet-shop</code> has one subnet with the network security group <code>nsg-shop</code> attached. The VMs <code>web01</code> and <code>web02</code> are in the application security group <code>asg-web</code>. The VMs <code>api01</code> and <code>api02</code> are in <code>asg-api</code>. Everything is in the same virtual network.</p>
+
+<p>You need to meet these rules:</p>
+
+<ol>
+<li>People on the internet can reach the web VMs on <strong>HTTPS</strong>.</li>
+<li>Only the web VMs can reach the API VMs, on <strong>TCP 8443</strong>.</li>
+<li>
+<strong>Nothing else</strong> inside the virtual network can reach the API VMs. (Yes, that includes the test VM someone "temporarily" created in March.)</li>
+</ol>
+
+<p>Drag the right value into each numbered box. Each value can be used once, more than once, or not at all.</p>
+
+<p><strong>Values:</strong> <code>Internet</code> · <code>VirtualNetwork</code> · <code>AzureLoadBalancer</code> · <code>asg-web</code> · <code>asg-api</code> · <code>443</code> · <code>8443</code> · <code>3389</code></p>
+
+<p><strong>Inbound rules on <code>nsg-shop</code>:</strong></p>
+
+<table>
+<thead>
+<tr>
+<th>Priority</th>
+<th>Name</th>
+<th>Source</th>
+<th>Destination</th>
+<th>Port</th>
+<th>Action</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>100</td>
+<td>allow-https-web</td>
+<td><strong>[1]</strong></td>
+<td><strong>[2]</strong></td>
+<td>443</td>
+<td>Allow</td>
+</tr>
+<tr>
+<td>200</td>
+<td>allow-web-to-api</td>
+<td><strong>[3]</strong></td>
+<td><strong>[4]</strong></td>
+<td><strong>[5]</strong></td>
+<td>Allow</td>
+</tr>
+<tr>
+<td>300</td>
+<td>deny-vnet-to-api</td>
+<td><strong>[6]</strong></td>
+<td>asg-api</td>
+<td>Any</td>
+<td>Deny</td>
+</tr>
+</tbody>
+</table>
+
+<p><b>Answer</b></p>
+
+<p><strong>[1] Internet · [2] asg-web · [3] asg-web · [4] asg-api · [5] 8443 · [6] VirtualNetwork</strong></p>
+
+<p>Application security groups let you write rules against "the web VMs" instead of a list of IP addresses, and they work as both source and destination. Rule 300 is the one people forget: the default rule <code>AllowVNetInBound</code> (priority 65000) lets every machine in the virtual network talk to every other one. You cannot delete default rules, but a custom rule with a lower number wins. Rules are checked from the lowest number up and stop at the first match, so the web VMs still get in through rule 200 before rule 300 says no to everyone else.</p>
+
+<p>Why not the other values:</p>
+
+<ul>
+<li>
+<strong>AzureLoadBalancer</strong> in [6] would block the load balancer health probes, not your test VM. Your API would go "unhealthy" and you would get a very confusing afternoon.</li>
+<li>
+<strong>VirtualNetwork</strong> in [3] would let any VM in the network call the API, which breaks rule 2.</li>
+<li>
+<strong>443</strong> in [5] or <strong>3389</strong> anywhere: wrong port. Nobody asked for RDP from anywhere.</li>
+</ul>
+
+<p>Gotcha: all network interfaces in one application security group must be in the same virtual network, and when a rule uses an ASG as both source and destination, both groups must be in that same virtual network.</p>
+
+<p>Sources: <a href="https://learn.microsoft.com/en-us/azure/virtual-network/application-security-groups" target="_blank" rel="noopener">Application security groups</a> · <a href="https://learn.microsoft.com/en-us/azure/virtual-network/network-security-groups-overview" target="_blank" rel="noopener">Network security groups overview</a></p>
+
+
+<hr>
+
+<h2>
+  
+  
+  Cheat sheet
+</h2>
+
+<p>The same four ideas in plain words, for the manager who asks "so what?". Share it with them.</p>
+
+<p><a href="https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fbzoz3lksbstnky4guiim.png" target="_blank" rel="noopener"><img src="https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fbzoz3lksbstnky4guiim.png" alt="4 open doors in your cloud: admin rights borrowed for a few hours with approval, apps get their own badge instead of a password, one switch locks every shared folder, only the front desk may knock on the server room" loading="lazy"></a></p>
+
+<h2>
+  
+  
+  Coming next
+</h2>
+
+<p>Monday and Tuesday bring a SAS question for storage accounts with key access switched off, and a just-in-time RDP question for Defender for Cloud. All questions live in the <a href="https://gitlab.com/cuongdo.hcm/azure-security-weekly/-/tree/main/az-500" target="_blank" rel="noopener">AZ-500 practice folder</a>.</p>
+
+<p>Got one wrong? Good. That is one fewer surprise in the exam room. Drop your answers in the comments.</p>
+
+
+<hr>
+
+<p><strong>Thanks for reading!</strong> I'm Cuong, and on CD Security Lab I rebuild real Microsoft security cases in a safe lab and explain them simply. Follow along:</p>
+
+<ul>
+<li>▶️ YouTube (daily Shorts + explainers): <a href="https://www.youtube.com/@cdsecuritylab" target="_blank" rel="noopener">CD Security Lab</a>
+</li>
+<li>💼 LinkedIn: <a href="https://www.linkedin.com/in/cuongdohung/" target="_blank" rel="noopener">Cuong Do</a>
+</li>
+<li>📘 Facebook: <a href="https://www.facebook.com/cdsecuritylab" target="_blank" rel="noopener">CD Security Lab</a>
+</li>
+<li>📸 Instagram: <a href="https://www.instagram.com/cdsecuritylab/" target="_blank" rel="noopener">@cdsecuritylab</a>
+</li>
+<li>📝 More posts like this: <a href="https://dev.to/cdsecuritylab" target="_blank" rel="noopener">Dev.to</a>
+</li>
+</ul>
+
+<p>Got a question about your own tenant? Drop it in the comments.</p><hr><p>Need this checked in a client tenant? I run Microsoft 365 and Azure security reviews <a href="/m365-security-assessment">white-label for MSPs</a>, under your name.</p></div></section><section id="contact" class="contact"><div class="wrap"><div class="cbox rv"><p class="eyebrow" style="justify-content:center">Let's talk security</p><h2>Have a client asking about this?</h2><p class="sub">Tell me the number of users and the country. I aim to reply within one business day.</p><div class="cta"><a class="btn" href="/book">Book a 30-min call</a><a class="btn ghost" href="mailto:ad@cdsecuritylab.com?subject=Security%20health%20check">Contact: ad@cdsecuritylab.com</a></div></div></div></section></main><footer><div class="wrap fo"><a class="logo" href="/" aria-label="CD Security Lab">
+<svg viewBox="0 0 40 46" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#68BBFF"/><stop offset="1" stop-color="#2372FF"/></linearGradient></defs>
+<path d="M0 0H40V28.500Q40 46 20 46Q0 46 0 28.500Z" fill="url(#lg)"/><text x="20" y="25" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-weight="800" font-size="19" fill="#fff">CD</text><rect x="8.800" y="31" width="22.400" height="4" fill="#3DFF9A"/></svg>
+<span class="lt"><b>SECURITY</b><i>LAB</i></span></a><span>© 2026 CD Security Lab. Sample reports are lab builds.</span></div></footer><script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach((e,i)=>{e.style.transitionDelay=(i%3)*90+'ms';io.observe(e)});
+document.querySelectorAll('.cnt').forEach(e=>{const n=+e.dataset.n;if(!n)return;let s=null;const f=t=>{s=s||t;const k=Math.min(1,(t-s)/1100);e.textContent=Math.round(n*k);if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)});
+document.querySelectorAll('.card').forEach(c=>c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect();c.style.setProperty('--mx',e.clientX-r.left+'px');c.style.setProperty('--my',e.clientY-r.top+'px')}));
+
+const fx=document.querySelector('.bgfx');fx.innerHTML='<i></i><b></b>';
+const em=document.querySelector('h1 em'),tx=em.textContent;em.textContent='';let k=0;setTimeout(function t(){em.textContent=tx.slice(0,++k);if(k<tx.length)setTimeout(t,45)},500);
+</script></body></html>

@@ -1,0 +1,900 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Defender for Cloud in one page (plus a mock case) | CD Security Lab</title>
+<meta name="description" content="Defender for Cloud has a lot of plans. Every plan has its own toggle, its own scope rules and its own...">
+<link rel="canonical" href="https://cdsecuritylab.com/blog/defender-for-cloud-in-one-page-plus-a-mock-case"><link rel="icon" type="image/png" href="/avatar.png"><link rel="apple-touch-icon" href="/avatar.png">
+<meta property="og:type" content="article"><meta property="og:url" content="https://cdsecuritylab.com/blog/defender-for-cloud-in-one-page-plus-a-mock-case"><meta property="og:site_name" content="CD Security Lab"><meta property="og:title" content="Defender for Cloud in one page (plus a mock case) | CD Security Lab"><meta property="og:description" content="Defender for Cloud has a lot of plans. Every plan has its own toggle, its own scope rules and its own..."><meta property="og:image" content="https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2Fdefender-for-cloud%2Fmdc-14-defender-for-cloud-one-page%2Fimages%2Fdevto-cover.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=JetBrains+Mono:wght@500;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "Defender for Cloud in one page (plus a mock case)", "description": "Defender for Cloud has a lot of plans. Every plan has its own toggle, its own scope rules and its own...", "datePublished": "2026-10-22", "dateModified": "2026-10-29", "url": "https://cdsecuritylab.com/blog/defender-for-cloud-in-one-page-plus-a-mock-case", "mainEntityOfPage": "https://cdsecuritylab.com/blog/defender-for-cloud-in-one-page-plus-a-mock-case", "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2Fdefender-for-cloud%2Fmdc-14-defender-for-cloud-one-page%2Fimages%2Fdevto-cover.png", "keywords": "azure, security, cloud, cybersecurity", "author": {"@id": "https://cdsecuritylab.com/#cuong-do", "@type": "Person", "name": "Cuong Do", "url": "https://cdsecuritylab.com/"}, "publisher": {"@id": "https://cdsecuritylab.com/#organization"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://cdsecuritylab.com/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://cdsecuritylab.com/blog/"}, {"@type": "ListItem", "position": 3, "name": "Defender for Cloud in one page (plus a mock case)", "item": "https://cdsecuritylab.com/blog/defender-for-cloud-in-one-page-plus-a-mock-case"}]}]}</script>
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 var(--font);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:var(--acc2);text-decoration:none}
+.wrap{max-width:1100px;margin:0 auto;padding:0 22px;position:relative}
+header{position:sticky;top:0;z-index:20;background:var(--navbg);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:66px}
+.logo{display:flex;align-items:center;gap:11px}.logo svg{width:30px;height:35px}
+.lt{display:flex;flex-direction:column;line-height:1}.lt b{font:800 15px/1 Inter,Arial,sans-serif;letter-spacing:2px;color:var(--logo1)}.lt i{font:700 12px/1 Inter,Arial,sans-serif;font-style:normal;letter-spacing:3px;color:var(--logo2);margin-top:4px}
+nav a{color:var(--muted);margin-left:24px;font-size:15px;transition:color .2s}nav a:hover{color:var(--text)}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--acc);color:var(--btnt);padding:13px 22px;border-radius:var(--r2);font-weight:600;border:1px solid transparent;transition:transform .2s,box-shadow .2s,background .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:var(--glow)}
+.btn.ghost{background:transparent;border-color:var(--line2);color:var(--text)}.btn.sm{padding:9px 16px;font-size:14px;color:var(--btnt)}.btn.ghost.sm{color:var(--text)}a.card{display:block;color:inherit;text-decoration:none}.card.cs{border-color:var(--ok);cursor:pointer}.card.cs:hover{box-shadow:0 0 0 1px var(--ok),0 0 30px rgba(61,255,154,.18)}.btn.ghost.sm.cs{color:var(--ok);border-color:var(--ok)}.btn.ghost.sm.cs:hover{background:var(--ok);color:#06110a;box-shadow:none}
+main{position:relative}.bgfx{position:absolute;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+.hero{padding:88px 22px 40px;position:relative;z-index:1}
+.tag{display:inline-block;font-size:13px;color:var(--acc2);border:1px solid var(--line2);border-radius:999px;padding:5px 13px;margin-bottom:20px}
+h1{font:var(--hw) clamp(34px,5.200vw,58px)/1.080 var(--hfont);margin:0 0 20px;letter-spacing:-1px}h1 em{font-style:normal;color:var(--acc2)}
+.lead{font-size:19px;color:var(--muted);max-width:660px;margin:0 0 30px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:28px 0 70px;position:relative;z-index:1}
+.fact{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:18px}.fact b{display:block;font:700 22px/1.3 var(--hfont)}.fact>span{color:var(--muted);font-size:14px}
+section{padding:76px 0;position:relative;z-index:1}
+.eyebrow{font-size:13px;letter-spacing:2px;text-transform:uppercase;color:var(--acc2);margin:0 0 8px;font-weight:700}
+h2{font:var(--hw) clamp(27px,3.400vw,38px)/1.150 var(--hfont);margin:0 0 10px;letter-spacing:-.5px}
+.sub{color:var(--muted);max-width:660px;margin:0 0 34px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.grid.two{grid-template-columns:repeat(2,1fr)}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:26px;position:relative;transition:transform .25s,border-color .25s,box-shadow .25s;overflow:hidden}
+.card:hover{transform:translateY(-4px);border-color:var(--acc)}
+.card:before,.card:after{pointer-events:none}.card>*{position:relative;z-index:1}
+.card h3{font:700 19px/1.3 var(--hfont);margin:0 0 8px}.card p:last-child{margin:0}.card .btn{margin-top:8px}.card p{margin:0 0 12px;color:var(--muted)}.card ul{margin:0;padding-left:18px;color:var(--muted)}.card li{margin:4px 0}
+.meta{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.5px;color:var(--ok);margin-bottom:12px;text-transform:uppercase}
+.num{display:block;font:800 34px/1 var(--hfont);color:var(--acc2);margin-bottom:14px}
+.about{display:grid;grid-template-columns:1.4fr 1fr;gap:30px;align-items:start}.about p{color:var(--muted);margin:0 0 14px}.about p.eyebrow{color:var(--acc2)}.me{width:112px;height:112px;border-radius:50%;object-fit:cover;border:2px solid var(--line2);display:block;margin:0 0 18px}.me.big{width:132px;height:132px;margin:0 auto 20px}
+.contact{text-align:center}.cbox{background:var(--panel);border:1px solid var(--line);border-radius:calc(var(--r) + 8px);padding:54px 24px}.contact .sub{margin:0 auto 26px}.contact .cta{justify-content:center}
+.soc{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}.soc a{display:inline-flex;align-items:center;gap:8px;color:var(--muted);border:1px solid var(--line2);border-radius:999px;padding:8px 14px;font-size:14px;transition:all .2s}
+.soc a:hover{color:var(--text);border-color:var(--acc);transform:translateY(-2px)}.soc svg{width:18px;height:18px}
+.soc.mini a{padding:9px}.soc.mini span{display:none}.soc.big{justify-content:center;margin-top:28px}
+footer{border-top:1px solid var(--line);padding:26px 0;color:var(--muted);font-size:14px;position:relative;z-index:1}.fo{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}.fo .soc{margin:0}
+.rv{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}*{animation:none!important}}
+@media(max-width:860px){.facts{grid-template-columns:repeat(2,1fr)}.grid,.grid.two,.about{grid-template-columns:1fr}nav a:not(.btn){display:none}.hero{padding-top:54px}}
+
+:root{--bg:#060a16;--panel:rgba(255,255,255,.045);--line:rgba(255,255,255,.09);--line2:rgba(255,255,255,.18);--text:#eaf1ff;--muted:#9fb0cf;--acc:#2372FF;--acc2:#68BBFF;--ok:#3DFF9A;--btnt:#fff;--navbg:rgba(6,10,22,.7);--r:18px;--r2:12px;--font:Inter,system-ui,sans-serif;--hfont:"JetBrains Mono",ui-monospace,Menlo,monospace;--hw:800;--glow:0 10px 40px rgba(35,114,255,.45);--logo1:#68BBFF;--logo2:#cfd8e6}
+.bgfx:before,.bgfx:after{content:"";position:absolute;width:720px;height:720px;border-radius:50%;filter:blur(110px);opacity:.5;animation:fl 16s ease-in-out infinite alternate}
+.bgfx:before{background:#2372FF;top:-260px;left:-120px}.bgfx:after{background:#19c8a0;top:-180px;right:-220px;animation-delay:-8s;opacity:.2}
+@keyframes fl{to{transform:translate(90px,70px) scale(1.150)}}
+.hero{text-align:center}.htext{max-width:880px;margin:0 auto}.lead{margin-left:auto;margin-right:auto}.hero .cta,.hero .soc{justify-content:center}
+h1 em{background:linear-gradient(90deg,#68BBFF,#3DFF9A);-webkit-background-clip:text;background-clip:text;color:transparent}
+.card,.fact,.cbox{backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.card:before{content:"";position:absolute;inset:0;background:radial-gradient(360px circle at var(--mx,50%) var(--my,0),rgba(104,187,255,.160),transparent 60%);opacity:0;transition:opacity .3s}.card:hover:before{opacity:1}
+.cbox{background:linear-gradient(135deg,rgba(35,114,255,.25),rgba(61,255,154,.08))}
+
+h1{font-size:clamp(30px,4.400vw,50px);letter-spacing:-1.500px;line-height:1.150}h2{letter-spacing:-1px}
+h1 em:after{content:"";display:inline-block;width:.550em;height:.950em;margin-left:6px;vertical-align:-.080em;background:#3DFF9A;animation:bl 1s steps(1) infinite}@keyframes bl{50%{opacity:0}}
+.tag,.eyebrow,.meta,.btn,nav a,.soc a,.fact span{font-family:var(--hfont)}.tag:before{content:"> ";color:#3DFF9A}.eyebrow:before{content:"// ";opacity:.6}
+nav a{font-size:13.500px}.btn{font-size:14.500px}.card h3{font-size:17px;letter-spacing:-.3px}
+.bgfx i{position:absolute;inset:0;background-image:linear-gradient(rgba(104,187,255,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(104,187,255,.07) 1px,transparent 1px);background-size:48px 48px;-webkit-mask-image:radial-gradient(ellipse at 50% 0,#000 10%,transparent 65%);mask-image:radial-gradient(ellipse at 50% 0,#000 10%,transparent 65%);height:900px}
+.bgfx b{position:absolute;left:0;right:0;top:0;height:2px;background:linear-gradient(90deg,transparent,#68BBFF,#3DFF9A,transparent);opacity:.7;animation:scan 7s linear infinite}@keyframes scan{from{transform:translateY(60px)}to{transform:translateY(760px);opacity:0}}
+.card:after{content:"";position:absolute;left:0;top:0;height:2px;width:0;background:linear-gradient(90deg,#68BBFF,#3DFF9A);transition:width .45s}.card:hover:after{width:100%}
+.btn:not(.ghost){position:relative;overflow:hidden}.btn:not(.ghost):after{content:"";position:absolute;top:0;bottom:0;width:40px;left:-60px;background:rgba(255,255,255,.35);transform:skewX(-20deg);animation:sh 3.500s ease-in-out infinite}@keyframes sh{0%,60%{left:-60px}100%{left:120%}}
+
+.org{color:var(--acc2)!important;font-size:14px;margin:0 0 10px!important}
+.chips{display:flex;flex-wrap:wrap;gap:9px}.chips span{border:1px solid var(--line2);border-radius:999px;padding:7px 13px;font-size:13.5px;color:var(--text);background:var(--panel);font-family:var(--hfont)}
+.certs{list-style:none;margin:0;padding:0}.certs li{display:flex;flex-direction:column;gap:2px;padding:12px 0;border-bottom:1px solid var(--line)}.certs li:last-child{border-bottom:0}.certs b{color:var(--text);font-weight:600}.certs b a{color:var(--text)}.certs b a:hover{color:var(--acc2)}.certs .vf{font-size:12.5px;font-weight:600;color:var(--ok);margin-left:8px;white-space:nowrap;font-family:var(--hfont)}.certs span{color:var(--muted);font-size:14px}
+.dpl{list-style:none;padding:0;margin:10px 0 0}.dpl li{margin:0 0 12px;color:var(--muted);line-height:1.55}.dpl li b{color:var(--text);font-weight:600}</style><style>.prose{max-width:760px}.prose h2{margin-top:44px}.prose h3{font:700 19px/1.3 var(--hfont);margin:28px 0 8px}.prose p,.prose li{color:var(--muted)}.prose li{margin:6px 0}.prose b,.prose strong{color:var(--text)}.prose code,.prose pre{font-family:var(--hfont);font-size:14px;background:var(--panel);border:1px solid var(--line);border-radius:8px}.prose code{padding:1px 6px}.prose pre{padding:14px 16px;overflow-x:auto;color:var(--text)}.prose pre code{border:0;padding:0;background:none}.prose a{color:var(--ok)}
+.crumbs{font-size:13px;color:var(--muted);margin:0 0 14px;font-family:var(--hfont)}.crumbs a{color:var(--muted)}.crumbs a:hover{color:var(--text)}
+.faq{margin-top:20px;display:grid;grid-template-columns:1fr 1fr;gap:10px 14px;align-items:start}@media(max-width:760px){.faq{grid-template-columns:1fr}}.faq details{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:0 18px}.faq summary{cursor:pointer;list-style:none;padding:13px 0;font-size:15px;font-family:var(--hfont);font-weight:600;color:var(--text);display:flex;justify-content:space-between;gap:16px;align-items:center}.faq summary::-webkit-details-marker{display:none}.faq summary:after{content:"+";font-size:22px;line-height:1;color:var(--acc)}.faq details[open] summary:after{transform:rotate(45deg)}.faq details p{margin:0 0 14px;color:var(--muted);font-size:15px}
+.rel a{display:block}.facts .fact b{font-size:19px}section.tight{padding:40px 0}</style><style>.prose img{max-width:100%;height:auto;border-radius:8px;margin:8px 0}.prose blockquote{margin:18px 0;padding:4px 18px;border-left:3px solid var(--acc)}.prose table{border-collapse:collapse;width:100%;font-size:15px;display:block;overflow-x:auto}.prose th,.prose td{border:1px solid var(--line);padding:6px 10px;text-align:left;color:var(--muted)}.postlist{list-style:none;padding:0;margin:0;display:grid;gap:10px}.postlist a{display:flex;justify-content:space-between;gap:16px;padding:12px 16px;background:var(--panel);border:1px solid var(--line);border-radius:var(--r);color:var(--text)}.postlist a:hover{border-color:var(--acc)}.postlist span{color:var(--muted);font-size:13px;white-space:nowrap;font-family:var(--hfont)}.tags{margin-top:6px}.tags span{display:inline-block;font-size:12px;color:var(--muted);margin-right:10px;font-family:var(--hfont)}</style></head><body><header><div class="wrap nav"><a class="logo" href="/" aria-label="CD Security Lab">
+<svg viewBox="0 0 40 46" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#68BBFF"/><stop offset="1" stop-color="#2372FF"/></linearGradient></defs>
+<path d="M0 0H40V28.500Q40 46 20 46Q0 46 0 28.500Z" fill="url(#lg)"/><text x="20" y="25" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-weight="800" font-size="19" fill="#fff">CD</text><rect x="8.800" y="31" width="22.400" height="4" fill="#3DFF9A"/></svg>
+<span class="lt"><b>SECURITY</b><i>LAB</i></span></a><nav><a href="/#services">Services</a><a href="/technical">Technical</a><a href="/blog/">Blog</a><a class="btn sm" href="/book">Get in touch</a></nav></div></header><main id="top"><div class="bgfx" aria-hidden="true"></div><div class="wrap hero" style="text-align:left"><div class="htext" style="margin:0;max-width:760px"><p class="crumbs"><a href="/">Home</a> / <a href="/blog/">Blog</a> / <span>Defender for Cloud in one page (plus a mock case)</span></p><h1>Defender for Cloud in one page (plus a mock case)</h1><p class="lead" style="margin-left:0">Defender for Cloud has a lot of plans. Every plan has its own toggle, its own scope rules and its own...</p><p class="crumbs">By Cuong Do (Asher), AZ-500 certified · <time datetime="2026-10-22">22 October 2026</time> · 16 min read</p><div class="tags"><span>#azure</span><span>#security</span><span>#cloud</span><span>#cybersecurity</span></div></div></div><section style="padding-top:10px"><div class="wrap prose"><p>Defender for Cloud has a lot of plans. Every plan has its own toggle, its own scope rules and its own idea of who's allowed to touch it. My readiness notes for this topic were mostly question marks. So I did what I always do: rebuilt it in my lab and checked every answer against Microsoft Learn (October 2026).</p>
+
+<p>Part 1 is the one-page version: what you get for free, what you pay for, where each plan can be turned on, and who can change what. Part 2 is a mock case: three small puzzles from my notes, each with the answer.</p>
+
+<p>My lab: a Contoso tenant, subscription <code>sub-lab-prod</code>, resource group <code>rg-lab-mdc</code> with a Windows Server VM <code>vm-lab-01</code> and a storage account <code>stlabmdc01</code>, a Log Analytics workspace <code>law-lab-mdc</code>, and two test users, <code>lab-reader@contoso.com</code> and <code>lab-secadmin@contoso.com</code>. All names and numbers are made up.</p>
+
+<p><strong>TL;DR</strong></p>
+
+<ul>
+<li>Defender for Cloud is posture (CSPM) plus workload protection (CWPP). Foundational CSPM is free: recommendations, secure score, asset inventory and the Microsoft cloud security benchmark. Alerts and extra regulatory standards come with paid plans.</li>
+<li>Most plans are switched on per subscription. Storage, SQL and open-source relational databases can also go per resource, and Defender for Servers Plan 1 can go per machine. Plan 2 can't.</li>
+<li>Security Reader looks, Security Admin changes policy and plans, Owner can do everything. Some features (agentless scanning with Defender CSPM) only switch on fully when an Owner enables the plan.</li>
+</ul>
+
+<p><strong>Lab at a glance</strong></p>
+
+<table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Goal</td>
+<td>Map the free and paid parts of Defender for Cloud, turn a plan on at subscription and resource level, and see which role can do what</td>
+</tr>
+<tr>
+<td>You need (license, role)</td>
+<td>An Azure subscription you can break. Owner on it for the full lab, plus two test users for Security Reader and Security Admin. No paid plan needed to start</td>
+</tr>
+<tr>
+<td>Time</td>
+<td>About 90 minutes, plus waiting time (secure score controls update every eight hours)</td>
+</tr>
+<tr>
+<td>Cost</td>
+<td>Foundational CSPM is free. Paid plans start a 30-day trial you can't pause, then normal billing. Check the pricing page before you flip anything</td>
+</tr>
+<tr>
+<td>What we break on purpose</td>
+<td>A Security Reader tries to enable a plan, a Security Admin tries to add a compliance standard without the right plan, and we try to put Servers Plan 2 on one VM</td>
+</tr>
+</tbody>
+</table>
+
+<p><a href="https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fu5cz8yqbvq9mhlscd2ir.png" target="_blank" rel="noopener"><img src="https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fu5cz8yqbvq9mhlscd2ir.png" alt="One-page cheat sheet: what Defender for Cloud is, plans and their scope, roles, and the three mock case answers" loading="lazy"></a></p>
+
+<h2>
+  
+  
+  Table of contents
+</h2>
+
+<ul>
+<li>
+<a href="#part-1-defender-for-cloud-in-one-page">Part 1: Defender for Cloud in one page</a>
+
+<ul>
+<li><a href="#cspm-plus-cwpp">CSPM plus CWPP</a></li>
+<li><a href="#foundational-cspm-vs-defender-cspm">Foundational CSPM vs Defender CSPM</a></li>
+<li><a href="#the-plans-and-where-you-can-turn-them-on">The plans and where you can turn them on</a></li>
+<li><a href="#who-can-do-what">Who can do what</a></li>
+<li><a href="#how-to-enable-plans-one-or-a-hundred">How to enable plans, one or a hundred</a></li>
+<li><a href="#secure-score-and-recommendations">Secure score and recommendations</a></li>
+<li><a href="#regulatory-compliance-basics">Regulatory compliance basics</a></li>
+</ul>
+</li>
+<li><a href="#build">Build</a></li>
+<li><a href="#verify">Verify</a></li>
+<li><a href="#break-it">Break it</a></li>
+<li><a href="#fix">Fix</a></li>
+<li><a href="#clean-up">Clean up</a></li>
+<li><a href="#mock-case-three-puzzles-from-my-notes">Mock case: three puzzles from my notes</a></li>
+<li><a href="#gotchas">Gotchas</a></li>
+<li><a href="#checklist">Checklist</a></li>
+<li><a href="#sources">Sources</a></li>
+</ul>
+
+<h2>
+  
+  
+  Part 1: Defender for Cloud in one page
+</h2>
+
+<h3>
+  
+  
+  CSPM plus CWPP
+</h3>
+
+<p>Microsoft calls Defender for Cloud a cloud-native application protection platform (CNAPP). Big name, three parts:</p>
+
+<table>
+<thead>
+<tr>
+<th>Part</th>
+<th>What it does</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<strong>CSPM</strong> (cloud security posture management)</td>
+<td>Finds misconfigurations and tells you how to fix them</td>
+<td>"Storage account allows public access"</td>
+</tr>
+<tr>
+<td>
+<strong>CWPP</strong> (cloud workload protection platform)</td>
+<td>Protects running workloads and raises alerts</td>
+<td>"Suspicious process on vm-lab-01"</td>
+</tr>
+<tr>
+<td><strong>DevSecOps</strong></td>
+<td>Code and pipeline security for GitHub, Azure DevOps and GitLab</td>
+<td>IaC misconfigurations, exposed secrets</td>
+</tr>
+</tbody>
+</table>
+
+<p>It covers Azure, AWS, GCP and on-premises machines (through Azure Arc). It's also moving into the Defender portal, so some pages now exist in two places. The Azure portal is still where you configure most things.</p>
+
+<h3>
+  
+  
+  Foundational CSPM vs Defender CSPM
+</h3>
+
+<p>When you open Defender for Cloud on a subscription, you already have <strong>Foundational CSPM</strong>. It's free and needs no toggle.</p>
+
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Foundational CSPM (free)</th>
+<th>Defender CSPM (paid)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Recommendations, secure score, asset inventory</td>
+<td>Yes</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Microsoft cloud security benchmark (MCSB)</td>
+<td>Yes</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Continuous export, workflow automation, workbooks</td>
+<td>Yes</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Extra regulatory compliance standards</td>
+<td>No</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Attack path analysis, cloud security explorer</td>
+<td>No</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Agentless VM vulnerability and secrets scanning</td>
+<td>No</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Governance rules, custom recommendations</td>
+<td>No</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Data security posture (sensitive data discovery)</td>
+<td>No</td>
+<td>Yes</td>
+</tr>
+</tbody>
+</table>
+
+<p>So what do you get with <strong>no paid plan at all</strong>? Posture. You see what's wrong and how to fix it, scored against MCSB. What you don't get: security alerts and incidents. Those need a workload protection plan.</p>
+
+<p>Defender CSPM bills per resource type (VMs, storage accounts, databases and a few more). Learn keeps the full list and the pricing page has the numbers. I won't quote prices here because they change more often than my lab passwords.</p>
+
+<h3>
+  
+  
+  The plans and where you can turn them on
+</h3>
+
+<p>The plans you toggle on <strong>Environment settings &gt; your subscription &gt; Defender plans</strong>:</p>
+
+<table>
+<thead>
+<tr>
+<th>Plan</th>
+<th>Protects</th>
+<th>Where you can turn it on</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Defender CSPM</td>
+<td>Posture, attack paths, data posture</td>
+<td>Subscription (or AWS/GCP connector)</td>
+</tr>
+<tr>
+<td>Defender for Servers (Plan 1, Plan 2)</td>
+<td>Windows and Linux machines</td>
+<td>Subscription. Plan 1 also per machine. Plan 2 can only be turned <strong>off</strong> per machine. Also at workspace level</td>
+</tr>
+<tr>
+<td>Defender for Storage</td>
+<td>Blob, Files, Data Lake Storage</td>
+<td>Subscription <strong>or</strong> storage account</td>
+</tr>
+<tr>
+<td>Defender for SQL / open-source relational databases</td>
+<td>Azure SQL and open-source relational databases</td>
+<td>Subscription <strong>or</strong> resource. SQL servers on machines also at workspace level</td>
+</tr>
+<tr>
+<td>Defender for Containers</td>
+<td>Kubernetes in Azure, AWS, GCP and on Arc</td>
+<td>Subscription (or connector)</td>
+</tr>
+<tr>
+<td>Defender for App Service, Key Vault, Resource Manager, APIs, AI services</td>
+<td>What the names say</td>
+<td>Subscription (Learn lists no resource-level option for these)</td>
+</tr>
+</tbody>
+</table>
+
+<p>Two notes:</p>
+
+<ul>
+<li>
+<strong>Defender for DNS</strong> is no longer a separate plan for new subscriptions. Its alerts are part of Defender for Servers Plan 2. Old subscriptions that already had it can keep the standalone plan.</li>
+<li>Learn recommends subscription level for Servers. Resource level is for mixing plans or excluding machines, not for saving money by picking favorites.</li>
+</ul>
+
+<h3>
+  
+  
+  Who can do what
+</h3>
+
+<p>Defender for Cloud uses Azure RBAC. Here is Learn's role table, shortened:</p>
+
+<table>
+<thead>
+<tr>
+<th>Action</th>
+<th>Security Reader / Reader</th>
+<th>Security Admin</th>
+<th>Contributor (sub)</th>
+<th>Owner (sub)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>View alerts and recommendations</td>
+<td>✔</td>
+<td>✔</td>
+<td>✔</td>
+<td>✔</td>
+</tr>
+<tr>
+<td>Enable or disable Defender plans</td>
+<td>-</td>
+<td>✔</td>
+<td>✔</td>
+<td>✔</td>
+</tr>
+<tr>
+<td>Edit security policy</td>
+<td>-</td>
+<td>✔</td>
+<td>-</td>
+<td>✔</td>
+</tr>
+<tr>
+<td>Add or assign initiatives (incl. compliance standards)</td>
+<td>-</td>
+<td>✔</td>
+<td>-</td>
+<td>✔</td>
+</tr>
+<tr>
+<td>Exempt recommendations</td>
+<td>-</td>
+<td>✔</td>
+<td>-</td>
+<td>✔</td>
+</tr>
+<tr>
+<td>Dismiss alerts</td>
+<td>-</td>
+<td>✔</td>
+<td>✔</td>
+<td>✔</td>
+</tr>
+<tr>
+<td>Apply a recommendation with <strong>Fix</strong>
+</td>
+<td>-</td>
+<td>-</td>
+<td>✔</td>
+<td>✔</td>
+</tr>
+</tbody>
+</table>
+
+<p>The fine print that bites:</p>
+
+<ul>
+<li>Security Admin, Contributor and Owner can all toggle plans, but Learn says <strong>Owner is needed to enable all capabilities of a plan</strong>. Example: if someone below Owner enables Defender CSPM, agentless scanning isn't turned on, and attack path analysis stays empty of vulnerabilities.</li>
+<li>Security Admin can't use <strong>Fix</strong>. Contributor can, but can't edit policy. Nobody gets everything except Owner. That's the point.</li>
+</ul>
+
+<h3>
+  
+  
+  How to enable plans, one or a hundred
+</h3>
+
+<table>
+<thead>
+<tr>
+<th>Scale</th>
+<th>How</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>One subscription</td>
+<td>Portal: <strong>Environment settings &gt; subscription &gt; Defender plans</strong>, toggle, <strong>Save</strong>. Or <code>az security pricing create -n VirtualMachines --tier standard --subplan P1</code>
+</td>
+</tr>
+<tr>
+<td>One machine (Servers Plan 1)</td>
+<td>REST: <code>PUT</code> on the VM's <code>Microsoft.Security/pricings/virtualMachines</code> with <code>pricingTier: Standard</code> and <code>subPlan: P1</code>
+</td>
+</tr>
+<tr>
+<td>Machines by tag</td>
+<td>Built-in policy in the <strong>Security Center - Granular Pricing</strong> category, or Microsoft's PowerShell script</td>
+</tr>
+<tr>
+<td>All subscriptions in a management group</td>
+<td>Policy <strong>Enable Microsoft Defender for Cloud on your subscription</strong>, assigned at management group scope, with a remediation task. Its <code>pricingTier</code> parameter defaults to <code>free</code>; change it to turn on plans</td>
+</tr>
+<tr>
+<td>Storage everywhere</td>
+<td>Learn recommends the built-in Azure Policy for Defender for Storage</td>
+</tr>
+</tbody>
+</table>
+
+<p>In the API and in policies, <code>standard</code> means a plan is on and <code>free</code> means it's off. Useful when you read JSON at 11 pm.</p>
+
+<h3>
+  
+  
+  Secure score and recommendations
+</h3>
+
+<p>Recommendations come from the security standards assigned to your scope. MCSB is assigned by default. The <strong>secure score</strong> turns them into one number: higher score, lower risk.</p>
+
+<p>What counts:</p>
+
+<ul>
+<li>Only <strong>built-in MCSB recommendations</strong> affect the score. Preview recommendations don't.</li>
+<li>Recommendations are grouped into <strong>security controls</strong>. You only get a control's points when <strong>all</strong> its recommendations are fixed on all resources. Fixing half of "Secure management ports" gives you exactly nothing. Sorry.</li>
+<li>Controls are recalculated <strong>every eight hours</strong>, so the score lags behind the recommendation list.</li>
+<li>There are now <strong>two</strong> secure scores: the classic one in the Azure portal, and the risk-based <strong>Cloud Secure Score</strong> in the Defender portal. Different math, different numbers. Don't compare them in a meeting.</li>
+</ul>
+
+<h3>
+  
+  
+  Regulatory compliance basics
+</h3>
+
+<ul>
+<li>Standards are Azure Policy initiatives. MCSB is on by default (plus AWS and GCP defaults for those clouds).</li>
+<li>Other standards (ISO 27001, NIST, PCI DSS, CIS and many more) need a paid plan. Learn's assignment page says <strong>any plan except Defender for Servers Plan 1 or Defender for APIs Plan 1</strong>. The CSPM comparison lists regulatory compliance assessments under Defender CSPM.</li>
+<li>Assigning a standard happens in the <strong>Azure portal</strong>. The Defender portal only shows progress.</li>
+<li>A standard with no relevant resources doesn't show up on the dashboard, even when it's assigned.</li>
+<li>Controls that can't be checked automatically show as greyed out. Green on the dashboard is not a certificate. An auditor still wants to talk to you.</li>
+</ul>
+
+<h2>
+  
+  
+  Build
+</h2>
+
+<p>You do all of this as Owner on <code>sub-lab-prod</code>, unless a step says otherwise.</p>
+
+<h3>
+  
+  
+  Step 1. See what you have for free
+</h3>
+
+<ol>
+<li>In the Azure portal, open <strong>Microsoft Defender for Cloud</strong>.</li>
+<li>Go to <strong>Environment settings &gt; sub-lab-prod &gt; Defender plans</strong>.</li>
+<li>You should see Foundational CSPM included and the paid plans <strong>Off</strong> (if nobody touched this subscription before).</li>
+</ol>
+
+<p>Same view from Cloud Shell:<br>
+</p>
+
+
+<pre><code>az security pricing list --subscription sub-lab-prod -o table
+</code></pre>
+
+
+
+
+
+<p>Every plan with tier <code>Free</code> is off.</p>
+
+<h3>
+  
+  
+  Step 2. Give two test users two different roles
+</h3>
+
+<p>In <strong>sub-lab-prod &gt; Access control (IAM)</strong>:</p>
+
+<ul>
+<li>
+<code>lab-reader@contoso.com</code> gets <strong>Security Reader</strong>.</li>
+<li>
+<code>lab-secadmin@contoso.com</code> gets <strong>Security Admin</strong>.</li>
+</ul>
+
+<p>We'll use them in Break it.</p>
+
+<h3>
+  
+  
+  Step 3. Turn on Defender for Servers Plan 1 for one VM only
+</h3>
+
+<p>Leave Servers <strong>Off</strong> at subscription level. Then turn on Plan 1 for <code>vm-lab-01</code> with the Pricings REST API (from any REST client):<br>
+</p>
+
+
+<pre><code>PUT https://management.azure.com/subscriptions/{subscriptionId}/resourceGroups/rg-lab-mdc/providers/Microsoft.Compute/virtualMachines/vm-lab-01/providers/Microsoft.Security/pricings/virtualMachines?api-version=2024-01-01
+
+{
+  "properties": {
+    "pricingTier": "Standard",
+    "subPlan": "P1"
+  }
+}
+</code></pre>
+
+
+
+
+
+<p>Only that VM is now covered. The subscription-level toggle still says Off.</p>
+
+<h3>
+  
+  
+  Step 4. Set up continuous export
+</h3>
+
+<ol>
+<li>
+<strong>Environment settings &gt; sub-lab-prod &gt; Continuous export</strong>, tab <strong>Log Analytics workspace</strong>.</li>
+<li>Data types: <strong>Security recommendations</strong> and <strong>Secure score</strong>.</li>
+<li>Frequency: <strong>Streaming</strong>.</li>
+<li>Target: <code>law-lab-mdc</code>.</li>
+<li>When the page asks where to save the configuration, pick a new resource group: <code>rg-lab-mdc-export</code>. Remember this. It's mock case 1.</li>
+<li>
+<strong>Save</strong>.</li>
+</ol>
+
+<h2>
+  
+  
+  Verify
+</h2>
+
+<ol>
+<li>
+<strong>Plans.</strong> Open the <strong>coverage workbook</strong> (Defender for Cloud &gt; Workbooks). It shows which plans are on per subscription <strong>and</strong> per resource. You should see <code>vm-lab-01</code> with Servers Plan 1 while the subscription shows Servers off.</li>
+<li>
+<strong>Recommendations.</strong> Open <strong>Recommendations</strong>. Within minutes to hours you should see items for <code>vm-lab-01</code> and <code>stlabmdc01</code>.</li>
+<li>
+<strong>Secure score.</strong> Check the tile on <strong>Overview</strong>, or run this in Azure Resource Graph Explorer:
+</li>
+</ol>
+
+
+<pre><code>   SecurityResources
+   | where type == 'microsoft.security/securescores'
+   | extend current = properties.score.current, max = todouble(properties.score.max)
+   | project subscriptionId, current, max, percentage = ((current / max)*100)
+</code></pre>
+
+
+
+
+
+<p>A brand-new subscription may need a few rounds of the eight-hour cycle before the number settles.</p>
+
+<ol>
+<li>
+<strong>Compliance.</strong> <strong>Regulatory compliance</strong> should show MCSB only.</li>
+<li>
+<strong>Export.</strong> In Cloud Shell:
+</li>
+</ol>
+
+
+<pre><code>   az security automation list -g rg-lab-mdc-export -o table
+</code></pre>
+
+
+
+
+
+<p>You should see one automation. In <code>law-lab-mdc</code>, rows land in <code>SecurityRecommendation</code>. Streaming only sends data when a health state changes, so a quiet lab means a quiet table.</p>
+
+<h2>
+  
+  
+  Break it
+</h2>
+
+<p>Three small breaks, all on purpose.</p>
+
+<p><strong>Break 1. The reader wants to help.</strong> Sign in as <code>lab-reader@contoso.com</code> and open <strong>Environment settings &gt; sub-lab-prod &gt; Defender plans</strong>. Try to switch Defender CSPM to On. Security Reader is read-only, so this shouldn't save.</p>
+
+<p><strong>Break 2. The admin wants ISO 27001.</strong> Sign in as <code>lab-secadmin@contoso.com</code>. Open <strong>Regulatory compliance &gt; Manage compliance policies &gt; sub-lab-prod &gt; Security policies</strong> and look for ISO IEC 27001:2022. With only Foundational CSPM and one VM on Servers Plan 1, the subscription doesn't meet the plan requirement for extra standards. Note what the portal shows you here. That's mock case 2.</p>
+
+<p><strong>Break 3. Plan 2 for one VM.</strong> Change the body from Step 3 to <code>"subPlan": "P2"</code> and send it again. Learn is clear: Plan 2 can't be <strong>enabled</strong> at resource level, only disabled. Don't expect this to work.</p>
+
+<h2>
+  
+  
+  Fix
+</h2>
+
+<p><strong>Fix 1.</strong> Plans are changed by Security Admin, Contributor (subscription) or Owner. Give the reader a role that fits the job, or let the admin do it. Don't hand out Owner because someone asked nicely.</p>
+
+<p><strong>Fix 2.</strong> Two things must be true:</p>
+
+<ol>
+<li>A qualifying plan is on. As <strong>Owner</strong>, turn on <strong>Defender CSPM</strong> for <code>sub-lab-prod</code> (Owner, so agentless scanning gets switched on too). Any paid plan except Servers Plan 1 or APIs Plan 1 meets Learn's prerequisite.</li>
+<li>The person adding the standard has <strong>Owner</strong> or <strong>Policy Contributor</strong> (Learn's assignment page). The role table also lists Security Admin for adding initiatives. If the toggle still won't move, check the role at the exact scope you picked.</li>
+</ol>
+
+<p>Then turn ISO IEC 27001:2022 <strong>On</strong>. It appears on the dashboard once there are relevant resources to assess.</p>
+
+<p><strong>Fix 3.</strong> If you want Plan 2, enable it at <strong>subscription</strong> level. If some machines should stay on Plan 1, downgrade them per machine with <code>"subPlan": "P1"</code>. If some shouldn't be covered at all, set them to <code>"pricingTier": "Free"</code>.</p>
+
+<h2>
+  
+  
+  Clean up
+</h2>
+
+<p>Paid plans keep billing after the trial. Clean up the same day.</p>
+
+<ol>
+<li>
+<strong>Environment settings &gt; sub-lab-prod &gt; Defender plans</strong>: switch off Defender CSPM, Servers and anything else you enabled. The plan's extensions aren't uninstalled, but they stop collecting data after a while.</li>
+<li>If you ever enabled Servers Plan 2 on a <strong>Log Analytics workspace</strong>, switch it off there too. It doesn't follow the subscription.</li>
+<li>Remove the per-VM setting for <code>vm-lab-01</code> with a <code>DELETE</code> on the same pricing URL from Step 3.</li>
+<li>Delete the export: <code>az security automation delete -g rg-lab-mdc-export -n &lt;automation name&gt;</code>, or remove it on the Continuous export page.</li>
+<li>Switch off any compliance standards you added.</li>
+<li>Remove the role assignments and the two test users.</li>
+<li>Delete <code>rg-lab-mdc</code>, <code>rg-lab-mdc-export</code> and <code>law-lab-mdc</code> if they were only for this lab.</li>
+</ol>
+
+<h2>
+  
+  
+  Mock case: three puzzles from my notes
+</h2>
+
+<p>Same lab, same Contoso, three questions I had written down with no answers. Here they are, with the answers from Learn.</p>
+
+<h3>
+  
+  
+  Puzzle 1. "Why does continuous export want a resource group? Export isn't a resource."
+</h3>
+
+<p><strong>The setup.</strong> You configure continuous export for <code>sub-lab-prod</code>, and the page asks you for a resource group. A colleague asks what gets deployed there. Nobody remembers creating anything.</p>
+
+<p><strong>The answer.</strong> Export <strong>is</strong> a resource. The configuration is saved as a <strong>security automation</strong>: resource type <code>Microsoft.Security/automations</code>. Its REST path lives under <code>/subscriptions/{id}/resourceGroups/{rg}/providers/Microsoft.Security/automations/{name}</code>. That's why it needs a resource group. The Azure Policy version of continuous export asks for the same thing: resource group name and location.</p>
+
+<p><strong>How to find it.</strong><br>
+</p>
+
+
+<pre><code>az security automation list -o table                    # all automations in the subscription
+az security automation list -g rg-lab-mdc-export -o table
+az security automation show -g rg-lab-mdc-export -n &lt;automation name&gt;
+</code></pre>
+
+
+
+
+
+<p>The output shows the scopes (what is exported), the sources (alerts, assessments, secure score) and the actions (which workspace or event hub).</p>
+
+<p><strong>What to remember.</strong></p>
+
+<ul>
+<li>Delete the resource group, and you delete the export with it. Put it somewhere boring and permanent, not in a test group someone cleans up on Fridays.</li>
+<li>The portal handles <strong>one</strong> export configuration per subscription, at subscription scope. The API can create several, and can scope one to a resource group. If someone did that, the portal shows a banner saying other configurations exist.</li>
+<li>The person setting it up needs Security Admin or Owner on that resource group, plus write access to the target.</li>
+</ul>
+
+<h3>
+  
+  
+  Puzzle 2. "Why can't I add a regulatory compliance standard?"
+</h3>
+
+<p><strong>The setup.</strong> <code>lab-secadmin@contoso.com</code> opens <strong>Manage compliance policies</strong> to add ISO 27001 and can't. The subscription runs Foundational CSPM plus Defender for Servers Plan 1 on one VM.</p>
+
+<p><strong>The answer.</strong> Two gates, and both must open:</p>
+
+<table>
+<thead>
+<tr>
+<th>Gate</th>
+<th>Requirement (Learn)</th>
+<th>In our lab</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Plan</td>
+<td>Any Defender for Cloud plan <strong>except</strong> Defender for Servers Plan 1 or Defender for APIs Plan 1</td>
+<td>Only Servers Plan 1. Gate closed</td>
+</tr>
+<tr>
+<td>Role</td>
+<td>Owner or Policy Contributor to add a standard (the role table also lists Security Admin for adding initiatives)</td>
+<td>Check the role at the exact scope</td>
+</tr>
+</tbody>
+</table>
+
+<p><strong>The fix.</strong> Turn on a qualifying plan (Defender CSPM is the natural one for compliance), then add the standard with the right role. That's what we did in Fix 2.</p>
+
+<p><strong>Two look-alikes that are not this problem:</strong></p>
+
+<ul>
+<li>A standard is assigned but <strong>missing</strong> from the dashboard: there are no relevant resources for it in that scope.</li>
+<li>Some <strong>controls</strong> inside a standard are greyed out: they can't be assessed automatically. That's expected, not broken.</li>
+</ul>
+
+<h3>
+  
+  
+  Puzzle 3. "A third-party EDR is installed, but 'Endpoint protection should be installed on your machines' stays unhealthy"
+</h3>
+
+<p><strong>The setup.</strong> <code>vm-lab-01</code> runs a third-party EDR. Someone's old runbook says to check <strong>Endpoint protection should be installed on your machines</strong>. It looks unhealthy, and the security team insists the EDR is fine.</p>
+
+<p><strong>The answer.</strong> That recommendation is retired. Learn lists <strong>Endpoint protection should be installed on machines</strong> and <strong>Endpoint protection health issues on machines should be resolved</strong> as deprecated. They relied on the Log Analytics agent (MMA), and MMA-based scanning was deprecated in November 2024. If an old runbook, a saved query or a dashboard still points at them, you're looking at a ghost.</p>
+
+<p>Today the check is <strong>agentless</strong>, and the recommendations are:</p>
+
+<ul>
+<li>
+<code>EDR solution should be installed on Virtual Machines</code> (plus versions for EC2 and GCP)</li>
+<li>
+<code>EDR configuration issues should be resolved on virtual machines</code> (Defender for Endpoint settings)</li>
+</ul>
+
+<p><strong>What to check, in order:</strong></p>
+
+<ol>
+<li>
+<strong>Plan.</strong> The agentless EDR check needs <strong>Defender for Servers Plan 2</strong> or <strong>Defender CSPM</strong>. Our VM has Servers Plan 1 only, so the new check doesn't run there. That alone explains a lot.</li>
+<li>
+<strong>Agentless scanning.</strong> It must be on. It's on by default in both plans, but remember Owner: if someone below Owner enabled Defender CSPM, the scanner may be off.</li>
+<li>
+<strong>Supported product.</strong> Learn has a short list of supported non-Microsoft EDRs, and some only count on certain platforms or install methods. If yours isn't on the list, Defender for Cloud can't see it, no matter how healthy it is.</li>
+<li>
+<strong>Where the machine lives.</strong> Azure, AWS and GCP machines are supported. On-premises servers aren't, for these agentless recommendations.</li>
+<li>
+<strong>What it found.</strong> Open the recommendation, tab <strong>Healthy resources</strong>, column <strong>Discovered EDRs</strong>. If your EDR shows up there, you're done.</li>
+<li>
+<strong>Patience.</strong> After a change it can take up to 24 hours for the machine to move to Healthy.</li>
+</ol>
+
+<p><strong>If the EDR is real but not detected:</strong> exempt the machine with category <strong>Resolved through third-party service (mitigated)</strong>. Mitigated exemptions count as healthy. For these EDR assessments, Learn says the Azure CSPM initiative must be assigned (it's on by default with Defender CSPM), and exemptions in general need MCSB assigned.</p>
+
+<p><strong>Careful with Fix.</strong> The <strong>Enable Microsoft Defender for Endpoint integration</strong> action only appears when no supported third-party EDR is detected, and it installs the Defender for Endpoint sensor on <strong>all</strong> Windows and Linux servers in the subscription. Running two EDR products on one server is a conversation you want to have before, not after.</p>
+
+<h2>
+  
+  
+  Gotchas
+</h2>
+
+<ul>
+<li>
+<strong>Free isn't nothing.</strong> Foundational CSPM gives you recommendations, secure score and MCSB at no cost. It doesn't give you alerts.</li>
+<li>
+<strong>Owner matters.</strong> Security Admin can turn on Defender CSPM, but agentless scanning only comes with it when an Owner does it.</li>
+<li>
+<strong>Plan 2 is all or nothing per subscription.</strong> You can switch it off per machine, but not on.</li>
+<li>
+<strong>Workspace plans don't follow the subscription.</strong> Servers Plan 2 enabled on a workspace must be switched off on the workspace.</li>
+<li>
+<strong>Trials don't pause.</strong> A 30-day trial starts when you enable a plan. Storage malware scanning isn't included in the free trial at all.</li>
+<li>
+<strong>Two secure scores.</strong> Azure portal classic score and Defender portal Cloud Secure Score use different math.</li>
+<li>
+<strong>Export lives in a resource group.</strong> Delete the group, lose the export.</li>
+<li>
+<strong>Old recommendation names.</strong> Anything that says "Endpoint protection should be installed" is from the MMA era.</li>
+</ul>
+
+<h2>
+  
+  
+  Checklist
+</h2>
+
+<ul>
+<li>[ ] Know which plans are on: <code>az security pricing list</code> and the coverage workbook</li>
+<li>[ ] Resource-level settings documented (Servers Plan 1 per machine, Storage, SQL)</li>
+<li>[ ] Roles reviewed: Security Reader to look, Security Admin for policy and plans, Owner only where needed</li>
+<li>[ ] Defender CSPM enabled by an Owner if you need agentless scanning</li>
+<li>[ ] Secure score checked after at least one eight-hour cycle</li>
+<li>[ ] Extra compliance standards backed by a qualifying plan and added by the right role</li>
+<li>[ ] Continuous export: automation found in its resource group, data arriving in <code>SecurityRecommendation</code>
+</li>
+<li>[ ] EDR checked with the new agentless recommendation, Discovered EDRs column reviewed</li>
+<li>[ ] Lab plans, per-VM settings, export, standards and role assignments cleaned up</li>
+</ul>
+
+<p>Which Defender for Cloud toggle surprised you the most when the bill arrived? Mine would have been a workspace-level plan I forgot existed.</p>
+
+<h2>
+  
+  
+  Sources
+</h2>
+
+<ul>
+<li><a href="https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-for-cloud-introduction" target="_blank" rel="noopener">Microsoft Defender for Cloud overview</a></li>
+<li><a href="https://learn.microsoft.com/en-us/azure/defender-for-cloud/concept-cloud-security-posture-management" target="_blank" rel="noopener">What is Cloud Security Posture Management (CSPM)</a></li>
+<li><a href="https://learn.microsoft.com/en-us/azure/defender-for-cloud/connect-azure-subscription" target="_blank" rel="noopener">Connect your Azure subscriptions</a></li>
+<li><a href="https://learn.microsoft.com/en-us/azure/defender-for-cloud/permissions" target="_blank" rel="noopener">User roles and permissions</a></li>
+<li><a href="https://learn.microsoft.com/en-us/azure/defender-for-cloud/tutorial-enable-servers-plan" target="_blank" rel="noopener">Protect your servers with Defender for Servers</a></li>
+<li><a href="https://learn.microsoft.com/en-us/azure/defender-for-cloud/plan-defender-for-servers-select-plan" target="_blank" rel="noopener">Select a Defender for Servers plan</a></li>
+<li><a href="https://learn.microsoft.com/en-us/azure/defender-for-cloud/tutorial-enable-storage-plan" target="_blank" rel="noopener">Deploy Microsoft Defender for Storage</a></li>
+<li><a href="https://learn.microsoft.com/en-us/azure/defender-for-cloud/tutorial-enable-cspm-plan" target="_blank" rel="noopener">Protect your resources with Defender CSPM</a></li>
+<li><a href="https://learn.microsoft.com/en-us/azure/defender-for-cloud/onboard-management-group" target="_blank" rel="noopener">Onboard a management group to Microsoft Defender for Cloud</a></li>
+<li><a href="https://learn.microsoft.com/en-us/cli/azure/security/pricing?view=azure-cli-latest" target="_blank" rel="noopener">az security pricing</a></li>
+<li><a href="https://learn.microsoft.com/en-us/azure/defender-for-cloud/secure-score-security-controls" target="_blank" rel="noopener">Cloud secure score in Microsoft Defender for Cloud</a></li>
+<li><a href="https://learn.microsoft.com/en-us/azure/defender-for-cloud/concept-regulatory-compliance-standards" target="_blank" rel="noopener">Regulatory compliance in Defender for Cloud</a></li>
+<li><a href="https://learn.microsoft.com/en-us/azure/defender-for-cloud/assign-regulatory-compliance-standards" target="_blank" rel="noopener">Assign regulatory compliance standards</a></li>
+<li><a href="https://learn.microsoft.com/en-us/azure/defender-for-cloud/continuous-export" target="_blank" rel="noopener">Set up continuous export in the Azure portal</a></li>
+<li><a href="https://learn.microsoft.com/en-us/azure/defender-for-cloud/continuous-export-azure-policy" target="_blank" rel="noopener">Set up continuous export with Azure Policy</a></li>
+<li><a href="https://learn.microsoft.com/en-us/azure/defender-for-cloud/continuous-export-rest-api" target="_blank" rel="noopener">Set up continuous export with REST API</a></li>
+<li><a href="https://learn.microsoft.com/en-us/azure/defender-for-cloud/benefits-of-continuous-export" target="_blank" rel="noopener">Export alerts and recommendations with continuous export</a></li>
+<li><a href="https://learn.microsoft.com/en-us/rest/api/defenderforcloud-composite/automations/create-or-update?view=rest-defenderforcloud-composite-latest" target="_blank" rel="noopener">Automations - Create Or Update (REST API)</a></li>
+<li><a href="https://learn.microsoft.com/en-us/cli/azure/security/automation?view=azure-cli-latest" target="_blank" rel="noopener">az security automation</a></li>
+<li><a href="https://learn.microsoft.com/en-us/azure/defender-for-cloud/detect-endpoint-detection-response-solutions" target="_blank" rel="noopener">Detecting endpoint detection and response solutions</a></li>
+<li><a href="https://learn.microsoft.com/en-us/azure/defender-for-cloud/endpoint-detection-response-solution-recommendations" target="_blank" rel="noopener">Remediate EDR solution recommendations</a></li>
+<li><a href="https://learn.microsoft.com/en-us/azure/defender-for-cloud/endpoint-detection-response" target="_blank" rel="noopener">Assess Defender for Endpoint EDR settings</a></li>
+<li><a href="https://learn.microsoft.com/en-us/azure/defender-for-cloud/recommendations-reference-compute" target="_blank" rel="noopener">Compute security recommendations reference</a></li>
+<li><a href="https://learn.microsoft.com/en-us/azure/defender-for-cloud/recommendations-reference-deprecated" target="_blank" rel="noopener">Deprecated security recommendations reference</a></li>
+<li><a href="https://learn.microsoft.com/en-us/azure/defender-for-cloud/exempt-resource" target="_blank" rel="noopener">Exempt resources from recommendations</a></li>
+</ul>
+
+
+<hr>
+
+<p><strong>Thanks for reading!</strong> I'm Cuong, and on CD Security Lab I rebuild real Microsoft security cases in a safe lab and explain them simply. Follow along:</p>
+
+<ul>
+<li>▶️ YouTube (daily Shorts + explainers): <a href="https://www.youtube.com/@cdsecuritylab" target="_blank" rel="noopener">CD Security Lab</a>
+</li>
+<li>💼 LinkedIn: <a href="https://www.linkedin.com/in/cuongdohung/" target="_blank" rel="noopener">Cuong Do</a>
+</li>
+<li>📘 Facebook: <a href="https://www.facebook.com/cdsecuritylab" target="_blank" rel="noopener">CD Security Lab</a>
+</li>
+<li>📸 Instagram: <a href="https://www.instagram.com/cdsecuritylab/" target="_blank" rel="noopener">@cdsecuritylab</a>
+</li>
+<li>📝 More posts like this: <a href="https://dev.to/cdsecuritylab" target="_blank" rel="noopener">Dev.to</a>
+</li>
+</ul>
+
+<p>Got a question about your own tenant? Drop it in the comments.</p><hr><p>Need this checked in a client tenant? I run Microsoft 365 and Azure security reviews <a href="/m365-security-assessment">white-label for MSPs</a>, under your name.</p></div></section><section id="contact" class="contact"><div class="wrap"><div class="cbox rv"><p class="eyebrow" style="justify-content:center">Let's talk security</p><h2>Have a client asking about this?</h2><p class="sub">Tell me the number of users and the country. I aim to reply within one business day.</p><div class="cta"><a class="btn" href="/book">Book a 30-min call</a><a class="btn ghost" href="mailto:ad@cdsecuritylab.com?subject=Security%20health%20check">Contact: ad@cdsecuritylab.com</a></div></div></div></section></main><footer><div class="wrap fo"><a class="logo" href="/" aria-label="CD Security Lab">
+<svg viewBox="0 0 40 46" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#68BBFF"/><stop offset="1" stop-color="#2372FF"/></linearGradient></defs>
+<path d="M0 0H40V28.500Q40 46 20 46Q0 46 0 28.500Z" fill="url(#lg)"/><text x="20" y="25" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-weight="800" font-size="19" fill="#fff">CD</text><rect x="8.800" y="31" width="22.400" height="4" fill="#3DFF9A"/></svg>
+<span class="lt"><b>SECURITY</b><i>LAB</i></span></a><span>© 2026 CD Security Lab. Sample reports are lab builds.</span></div></footer><script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach((e,i)=>{e.style.transitionDelay=(i%3)*90+'ms';io.observe(e)});
+document.querySelectorAll('.cnt').forEach(e=>{const n=+e.dataset.n;if(!n)return;let s=null;const f=t=>{s=s||t;const k=Math.min(1,(t-s)/1100);e.textContent=Math.round(n*k);if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)});
+document.querySelectorAll('.card').forEach(c=>c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect();c.style.setProperty('--mx',e.clientX-r.left+'px');c.style.setProperty('--my',e.clientY-r.top+'px')}));
+
+const fx=document.querySelector('.bgfx');fx.innerHTML='<i></i><b></b>';
+const em=document.querySelector('h1 em'),tx=em.textContent;em.textContent='';let k=0;setTimeout(function t(){em.textContent=tx.slice(0,++k);if(k<tx.length)setTimeout(t,45)},500);
+</script></body></html>
