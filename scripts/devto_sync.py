@@ -10,7 +10,7 @@ article body is only downloaded again when Dev.to says it was edited.
 
 Slugs: if the Dev.to canonical_url already points at
 https://cdsecuritylab.com/blog/<slug>, that slug is used. Otherwise the Dev.to
-slug without its random suffix ("my-post-4k8l" -> "my-post").
+slug without its random ending ("my-post-4k8l" -> "my-post").
 Pages are never deleted automatically.
 """
 import html
@@ -288,8 +288,12 @@ def slug_for(a, taken):
     m = re.match(re.escape(SITE) + r"/blog/([a-z0-9][a-z0-9-]*)$", canon)
     if m and m.group(1) not in RESERVED:
         return m.group(1)
-    base = re.sub(r"-[a-z0-9]{4,5}$", "", a["slug"]) or a["slug"]
-    base = re.sub(r"[^a-z0-9-]", "", base.lower()).strip("-")[:90].strip("-") or str(a["id"])
+    # Dev.to always ends a slug with a short random code ("-4k8l", "-l69").
+    base = a["slug"].rsplit("-", 1)[0] if "-" in a["slug"] else a["slug"]
+    base = re.sub(r"[^a-z0-9-]", "", base.lower()).strip("-")
+    if len(base) > 80:  # cut long slugs at a word break
+        base = base[:81].rsplit("-", 1)[0]
+    base = base or str(a["id"])
     slug = base
     if slug in RESERVED or slug in taken:
         slug = f"{base}-{a['id']}"
