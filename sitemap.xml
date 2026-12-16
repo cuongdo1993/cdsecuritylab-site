@@ -73,21 +73,21 @@
   <url><loc>https://cdsecuritylab.com/blog/copilot-showed-me-my-coworkers-files-it-wasnt-hacked</loc><lastmod>2026-11-01</lastmod></url>
   <url><loc>https://cdsecuritylab.com/blog/microsoft-sentinel-bill-tripled-find-the-cause-in-5-steps</loc><lastmod>2026-10-31</lastmod></url>
   <url><loc>https://cdsecuritylab.com/blog/nobody-knew-which-server-the-app-was-on-kubernetes-explained-with-an-apartment</loc><lastmod>2026-10-30</lastmod></url>
-  <url><loc>https://cdsecuritylab.com/blog/sc-500-practice-week-3-5-questions-ai-security-is-in</loc><lastmod>2026-10-29</lastmod></url>
-  <url><loc>https://cdsecuritylab.com/blog/case-study-the-threat-intel-feed-that-never-expires-and-has-no-confidence</loc><lastmod>2026-10-29</lastmod></url>
-  <url><loc>https://cdsecuritylab.com/blog/sentinel-pricing-why-the-bill-jumped</loc><lastmod>2026-10-29</lastmod></url>
-  <url><loc>https://cdsecuritylab.com/blog/az-500-practice-week-2-6-questions</loc><lastmod>2026-11-12</lastmod></url>
+  <url><loc>https://cdsecuritylab.com/blog/sc-500-practice-week-3-5-questions-ai-security-is-in</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://cdsecuritylab.com/blog/case-study-the-threat-intel-feed-that-never-expires-and-has-no-confidence</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://cdsecuritylab.com/blog/sentinel-pricing-why-the-bill-jumped</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://cdsecuritylab.com/blog/az-500-practice-week-2-6-questions</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://cdsecuritylab.com/blog/no-docker-desktop-wsl2-podman-on-windows-setup-and-the-errors-i-hit</loc><lastmod>2026-10-29</lastmod></url>
-  <url><loc>https://cdsecuritylab.com/blog/case-study-we-patched-it-prove-it-remediation-evidence-in-defender-vulnerability</loc><lastmod>2026-10-29</lastmod></url>
-  <url><loc>https://cdsecuritylab.com/blog/cef-and-syslog-to-sentinel-through-ama-connected-but-no-data</loc><lastmod>2026-10-29</lastmod></url>
-  <url><loc>https://cdsecuritylab.com/blog/defender-for-cloud-in-one-page-plus-a-mock-case</loc><lastmod>2026-10-29</lastmod></url>
-  <url><loc>https://cdsecuritylab.com/blog/device-not-onboarding-to-defender-for-endpoint-check-the-network-first-and</loc><lastmod>2026-10-29</lastmod></url>
-  <url><loc>https://cdsecuritylab.com/blog/conditional-access-rollout-lessons-learned-and-what-breaks-on-day-one</loc><lastmod>2026-10-29</lastmod></url>
-  <url><loc>https://cdsecuritylab.com/blog/az-500-practice-week-1-4-questions</loc><lastmod>2026-11-12</lastmod></url>
-  <url><loc>https://cdsecuritylab.com/blog/that-viral-microsoft-365-license-chart-has-mistakes-here-is-the-fixed-version</loc><lastmod>2026-10-29</lastmod></url>
+  <url><loc>https://cdsecuritylab.com/blog/case-study-we-patched-it-prove-it-remediation-evidence-in-defender-vulnerability</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://cdsecuritylab.com/blog/cef-and-syslog-to-sentinel-through-ama-connected-but-no-data</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://cdsecuritylab.com/blog/defender-for-cloud-in-one-page-plus-a-mock-case</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://cdsecuritylab.com/blog/device-not-onboarding-to-defender-for-endpoint-check-the-network-first-and</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://cdsecuritylab.com/blog/conditional-access-rollout-lessons-learned-and-what-breaks-on-day-one</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://cdsecuritylab.com/blog/az-500-practice-week-1-4-questions</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://cdsecuritylab.com/blog/that-viral-microsoft-365-license-chart-has-mistakes-here-is-the-fixed-version</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://cdsecuritylab.com/blog/delete-a-container-lose-your-data-docker-volumes-in-10-minutes</loc><lastmod>2026-10-29</lastmod></url>
-  <url><loc>https://cdsecuritylab.com/blog/defender-for-endpoint-day-4-advanced-hunting-and-fixing-portal-and-tvm-problems</loc><lastmod>2026-10-29</lastmod></url>
-  <url><loc>https://cdsecuritylab.com/blog/defender-for-endpoint-day-3-device-timeline-inventory-and-vulnerability</loc><lastmod>2026-10-29</lastmod></url>
-  <url><loc>https://cdsecuritylab.com/blog/defender-for-endpoint-licensing-and-permissions</loc><lastmod>2026-10-29</lastmod></url>
-  <url><loc>https://cdsecuritylab.com/blog/defender-for-endpoint-day-2-onboard-a-device-then-decide-who-can-see-it</loc><lastmod>2026-10-29</lastmod></url>
+  <url><loc>https://cdsecuritylab.com/blog/defender-for-endpoint-day-4-advanced-hunting-and-fixing-portal-and-tvm-problems</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://cdsecuritylab.com/blog/defender-for-endpoint-day-3-device-timeline-inventory-and-vulnerability</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://cdsecuritylab.com/blog/defender-for-endpoint-licensing-and-permissions</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://cdsecuritylab.com/blog/defender-for-endpoint-day-2-onboard-a-device-then-decide-who-can-see-it</loc><lastmod>2026-12-16</lastmod></url>
 </urlset>
