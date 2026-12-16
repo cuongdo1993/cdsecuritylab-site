@@ -4,9 +4,6 @@ on:
   schedule:
     - cron: "0 1 * * *"   # every day at 08:00 Vietnam time
   workflow_dispatch:
-  push:                   # TEMPORARY: first import into the pull request, removed before merge
-    branches: [blog/devto-sync]
-    paths: [scripts/devto_sync.py]
 
 permissions:
   contents: write
