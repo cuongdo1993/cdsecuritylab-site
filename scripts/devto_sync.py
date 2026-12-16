@@ -44,7 +44,66 @@ GUIDES = [{
                    "what to fix first, and a 30-day plan your client will actually follow.",
     "date": "2026-12-16",
 }]
-LAB_MINUTES = 4  # posts this long or longer are listed as lab write-ups
+# Topics, in the order a reader would learn them. Each post belongs to one topic.
+TOPICS = [
+    ("tips", "security-basics", "Security basics for everyone",
+     "Two-minute fixes anyone can use: scam emails, QR codes, lost phones, shared PCs."),
+    ("identity", "identity-and-data-protection", "Identity & data protection",
+     "Conditional Access, MFA, session theft, Copilot oversharing and tenant baselines."),
+    ("endpoint", "defender-for-endpoint", "Defender for Endpoint",
+     "From licensing and onboarding to hunting, vulnerability management and sensor health."),
+    ("cloud", "defender-for-cloud", "Defender for Cloud",
+     "One-page overview, readiness checklist and the problems that show up after you switch it on."),
+    ("sentinel", "microsoft-sentinel", "Microsoft Sentinel",
+     "Data connectors, pricing, analytics rules, playbooks and real case studies."),
+    ("networking", "azure-networking", "Azure networking",
+     "Network security in Azure, step by step."),
+    ("threats", "attacks-explained", "Attacks explained",
+     "Real attacks broken down step by step, and the Microsoft settings that stop them."),
+    ("exam", "sc-500-exam-practice", "SC-500 exam practice",
+     "Weekly practice questions and deep dives for SC-500 (formerly AZ-500)."),
+    ("licensing", "licensing-and-cost", "Licensing & cost",
+     "Which Microsoft 365 licence each user really needs, and how to stop paying twice."),
+    ("ignite", "microsoft-ignite", "Microsoft Ignite",
+     "What Ignite announcements mean for your tenant."),
+    ("devops", "devops-labs", "DevOps labs",
+     "Docker, Kubernetes, Kafka and monitoring, built step by step with real failure stories."),
+    ("ai", "ai-and-coding", "AI and coding",
+     "What AI can and can't do when you build software, and AI tools for security work."),
+]
+TOPIC = {k: {"key": k, "slug": s, "name": n, "blurb": b} for k, s, n, b in TOPICS}
+TOPICS_FILE = os.path.join(ROOT, "scripts", "devto-topics.json")
+# post id -> topic key, hand-checked. A value can also be [topic, "YYYY-MM-DD"] to move a post
+# within its topic: the date is used only for the reading order.
+TOPICS_DIR = os.path.join(BLOG_DIR, "topics")
+
+# Topic rules for new posts that are not in devto-topics.json yet. First match wins.
+TOPIC_RULES = [
+    ("exam", r"\b(sc|az)-?500\b"),
+    ("endpoint", r"defender for endpoint|\bmde\b"),
+    ("cloud", r"defender for cloud"),
+    ("sentinel", r"\bsentinel\b"),
+    ("ignite", r"\bignite\b"),
+    ("devops", r"\b(docker|kubernetes|k8s|kafka|podman|prometheus|grafana|helm|terraform|devops)\b"),
+    ("networking", r"\b(vnet|nsg|azure firewall|private endpoint|front door|networking)\b"),
+    ("licensing", r"licen[cs]|finops"),
+]
+
+
+def classify(a):
+    tags = [t.lower() for t in (a.get("tag_list") or a.get("tags") or [])]
+    text = (a.get("title", "") + " " + " ".join(tags)).lower()
+    minutes = a.get("reading_time_minutes") or a.get("minutes") or 0
+    if "beginners" in tags and minutes <= 3:
+        return "tips"
+    for key, rx in TOPIC_RULES:
+        if re.search(rx, text):
+            return key
+    if "ai" in tags and ("programming" in tags or "beginners" in tags):
+        return "ai"
+    if re.search(r"entra|conditional access|purview|\bdlp\b|\bmfa\b|2fa|identity|copilot|sharepoint|onedrive", text):
+        return "identity"
+    return "threats"
 
 FIXTURE_DIR = os.environ.get("DEVTO_FIXTURE_DIR")  # for local tests without network
 
@@ -231,6 +290,18 @@ def load_template():
              ".postlist a{display:flex;justify-content:space-between;gap:16px;padding:12px 16px;background:var(--panel);"
              "border:1px solid var(--line);border-radius:var(--r);color:var(--text)}"
              ".postlist a:hover{border-color:var(--acc)}.postlist span{color:var(--muted);font-size:13px;white-space:nowrap;font-family:var(--hfont)}"
+             ".series{margin:36px 0 8px;padding:20px;background:var(--panel);border:1px solid var(--line);border-radius:var(--r)}"
+             ".series .eyebrow a{color:inherit}.series-links{display:grid;grid-template-columns:1fr 1fr;gap:14px}"
+             ".series-links a{display:block;color:var(--text);font-size:15px}.series-links a:hover{color:var(--acc)}"
+             ".series-links span{display:block;font-size:12px;color:var(--muted);font-family:var(--hfont);margin-bottom:4px}"
+             ".series-links .next{text-align:right}@media(max-width:640px){.series-links{grid-template-columns:1fr}.series-links .next{text-align:left}}"
+             ".steps{counter-reset:s;list-style:none;padding:0;margin:0;display:grid;gap:12px}"
+             ".steps li{counter-increment:s}.steps a{display:grid;grid-template-columns:44px 1fr;column-gap:12px;padding:14px 16px;"
+             "background:var(--panel);border:1px solid var(--line);border-radius:var(--r);color:var(--text)}"
+             ".steps a:before{content:counter(s);grid-row:span 3;font-family:var(--hfont);font-weight:800;font-size:22px;color:var(--acc)}"
+             ".steps a:hover{border-color:var(--acc)}.steps span{font-size:13px;color:var(--muted);font-family:var(--hfont)}"
+             ".steps em{font-style:normal;font-size:14px;color:var(--muted)}"
+             ".card .first{font-size:13px;color:var(--muted);margin-top:10px}"
              ".tags{margin-top:6px}.tags span{display:inline-block;font-size:12px;color:var(--muted);margin-right:10px;font-family:var(--hfont)}</style>")
     return styles + extra, header, tail
 
@@ -300,45 +371,129 @@ def slug_for(a, taken):
     return slug
 
 
-def write_post(post, body_html, styles, header, tail):
+BODY_START, BODY_END = "<!--post-body-->", "<!--/post-body-->"
+
+
+def stored_body(slug):
+    """The cleaned post body from the page we wrote last time, so unchanged posts need no API call."""
+    path = os.path.join(BLOG_DIR, slug + ".html")
+    if not os.path.exists(path):
+        return None
+    with open(path, encoding="utf-8") as f:
+        s = f.read()
+    if BODY_START in s and BODY_END in s:
+        return s[s.index(BODY_START) + len(BODY_START):s.index(BODY_END)]
+    start, end = '<div class="wrap prose">', "<hr><p>Need this checked"  # pages from before topics
+    if start in s and end in s:
+        return s[s.index(start) + len(start):s.index(end)]
+    return None
+
+
+def write_if_changed(path, text):
+    if os.path.exists(path):
+        with open(path, encoding="utf-8") as f:
+            if f.read() == text:
+                return False
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    with open(path, "w", encoding="utf-8") as f:
+        f.write(text)
+    return True
+
+
+def topic_path(t):
+    return f"/blog/topics/{t['slug']}"
+
+
+def series_nav(post, series):
+    t = TOPIC[post["topic"]]
+    i = next(n for n, p in enumerate(series) if p["id"] == post["id"])
+    prev_p = series[i - 1] if i > 0 else None
+    next_p = series[i + 1] if i + 1 < len(series) else None
+    out = (f'<nav class="series" aria-label="{html.escape(t["name"])}">'
+           f'<p class="eyebrow">Part {i + 1} of {len(series)} · <a href="{topic_path(t)}">{html.escape(t["name"])}</a></p>'
+           '<div class="series-links">')
+    out += (f'<a href="/blog/{prev_p["slug"]}"><span>← Previous</span>{html.escape(prev_p["title"])}</a>'
+            if prev_p else '<span></span>')
+    out += (f'<a class="next" href="/blog/{next_p["slug"]}"><span>Next →</span>{html.escape(next_p["title"])}</a>'
+            if next_p else f'<a class="next" href="{topic_path(t)}"><span>Done with this topic</span>See all {len(series)} posts</a>')
+    return out + "</div></nav>"
+
+
+def render_post(post, body_html, series, styles, header, tail):
     slug, title = post["slug"], post["title"]
+    t = TOPIC[post["topic"]]
     desc = post["description"] or title
     path = f"/blog/{slug}"
     pub = post["date"]
     mod = post.get("modified") or pub
     ld = {"@context": "https://schema.org", "@graph": [
         {"@type": "BlogPosting", "headline": title[:110], "description": desc, "datePublished": pub,
-         "dateModified": mod, "url": SITE + path, "mainEntityOfPage": SITE + path,
+         "dateModified": mod, "url": SITE + path, "mainEntityOfPage": SITE + path, "articleSection": t["name"],
          "image": post.get("image") or SITE + "/og.png", "keywords": ", ".join(post.get("tags", [])),
          "author": {"@id": PERSON_ID, "@type": "Person", "name": "Cuong Do", "url": SITE + "/"},
          "publisher": {"@id": ORG_ID}},
-        breadcrumb_ld([("Home", "/"), ("Blog", "/blog/"), (title, path)])]}
+        breadcrumb_ld([("Home", "/"), ("Blog", "/blog/"), (t["name"], topic_path(t)), (title, path)])]}
     page_title = f"{title} | CD Security Lab"
     out = head(page_title, desc, path, ld, styles, og_type="article", image=post.get("image"))
     out += header
-    tags = "".join(f"<span>#{html.escape(t)}</span>" for t in post.get("tags", []))
+    tags = "".join(f"<span>#{html.escape(tag)}</span>" for tag in post.get("tags", []))
+    short = title if len(title) < 50 else title[:47] + "…"
     out += ('<div class="wrap hero" style="text-align:left"><div class="htext" style="margin:0;max-width:760px">'
-            + crumbs([("Home", "/"), ("Blog", "/blog/"), (title if len(title) < 50 else title[:47] + "…", None)])
+            + crumbs([("Home", "/"), ("Blog", "/blog/"), (t["name"], topic_path(t)), (short, None)])
             + f"<h1>{html.escape(title)}</h1>"
             + f'<p class="lead" style="margin-left:0">{html.escape(desc)}</p>'
             + f'<p class="crumbs">By Cuong Do (Asher), AZ-500 certified · <time datetime="{pub}">{human_date(pub)}</time>'
             + (f' · {post["minutes"]} min read' if post.get("minutes") else "") + "</p>"
             + (f'<div class="tags">{tags}</div>' if tags else "")
             + "</div></div>")
-    out += f'<section style="padding-top:10px"><div class="wrap prose">{body_html}'
+    out += f'<section style="padding-top:10px"><div class="wrap prose">{BODY_START}{body_html}{BODY_END}'
+    out += series_nav(post, series)
     out += ('<hr><p>Need this checked in a client tenant? I run Microsoft 365 and Azure security reviews '
             '<a href="/m365-security-assessment">white-label for MSPs</a>, under your name.</p></div></section>')
     out += contact() + tail
-    with open(os.path.join(BLOG_DIR, slug + ".html"), "w", encoding="utf-8") as f:
-        f.write(out)
+    return write_if_changed(os.path.join(BLOG_DIR, slug + ".html"), out)
+
+
+def group_by_topic(posts):
+    groups = {k: [] for k in TOPIC}
+    order = lambda p: (p.get("order") or p["date"], p.get("published") or "", p["id"])
+    for p in sorted(posts, key=order):  # oldest first = learning order
+        groups[p["topic"]].append(p)
+    return [(TOPIC[k], groups[k]) for k in TOPIC if groups[k]]
+
+
+def write_topic(t, series, styles, header, tail):
+    path = topic_path(t)
+    title = f"{t['name']}: all posts in order | CD Security Lab"
+    desc = f"{t['blurb']} {len(series)} posts, in the order to read them."
+    ld = {"@context": "https://schema.org", "@graph": [
+        {"@type": "CollectionPage", "name": t["name"], "description": t["blurb"], "url": SITE + path,
+         "isPartOf": {"@type": "Blog", "url": SITE + "/blog/"},
+         "mainEntity": {"@type": "ItemList", "itemListOrder": "https://schema.org/ItemListOrderAscending",
+                        "numberOfItems": len(series), "itemListElement": [
+                            {"@type": "ListItem", "position": n + 1, "url": f"{SITE}/blog/{p['slug']}",
+                             "name": p["title"][:110]} for n, p in enumerate(series)]}},
+        breadcrumb_ld([("Home", "/"), ("Blog", "/blog/"), (t["name"], path)])]}
+    out = head(title, desc, path, ld, styles) + header
+    out += ('<div class="wrap hero"><div class="htext">' + crumbs([("Home", "/"), ("Blog", "/blog/"), (t["name"], None)])
+            + f'<span class="tag">Topic · {len(series)} posts</span><h1>{html.escape(t["name"])}</h1>'
+            + f'<p class="lead">{html.escape(t["blurb"])} Read them in this order.</p></div></div>')
+    out += '<section class="tight"><div class="wrap"><ol class="steps">'
+    for p in series:
+        mins = f' · {p["minutes"]} min' if p.get("minutes") else ""
+        out += (f'<li><a href="/blog/{p["slug"]}"><strong>{html.escape(p["title"])}</strong>'
+                f'<span>{short_date(p["date"])}{mins}</span>'
+                + (f'<em>{html.escape(p["description"])}</em>' if p.get("description") else "") + "</a></li>")
+    out += '</ol><p style="margin-top:28px"><a class="btn ghost sm" href="/blog/">← All topics</a></p></div></section>'
+    out += contact() + tail
+    return write_if_changed(os.path.join(TOPICS_DIR, t["slug"] + ".html"), out)
 
 
 def write_index(posts, styles, header, tail):
-    labs = [p for p in posts if (p.get("minutes") or 0) >= LAB_MINUTES]
-    tips = [p for p in posts if (p.get("minutes") or 0) < LAB_MINUTES]
+    topics = group_by_topic(posts)
     title = "Microsoft 365 Security Guides for MSPs | CD Security Lab"
-    desc = ("Practical Microsoft 365 and Azure security guides for MSPs: assessments, Purview and DLP, "
-            "Copilot readiness, Conditional Access, Defender and Sentinel, from lab builds.")
+    desc = ("Practical Microsoft 365 and Azure security guides for MSPs, sorted by topic: Defender, Sentinel, "
+            "identity, licensing, SC-500 practice and DevOps labs, from lab builds.")
     entries = [{"@type": "BlogPosting", "headline": g["title"], "url": f"{SITE}/blog/{g['slug']}",
                 "datePublished": g["date"]} for g in GUIDES]
     entries += [{"@type": "BlogPosting", "headline": p["title"][:110], "url": f"{SITE}/blog/{p['slug']}",
@@ -350,41 +505,45 @@ def write_index(posts, styles, header, tail):
     out = head(title, desc, "/blog/", ld, styles) + header
     out += ('<div class="wrap hero"><div class="htext">' + crumbs([("Home", "/"), ("Blog", None)])
             + '<span class="tag">Blog</span><h1>Microsoft 365 security guides <em>for MSPs</em></h1>'
-            + '<p class="lead">Practical guides and lab write-ups from my own test tenant. Plain English, no customer data.</p></div></div>')
-
-    def card(p, meta):
-        return (f'<a class="card rv" href="/blog/{p["slug"]}"><span class="meta">{meta}</span>'
-                f'<h2 style="font-size:19px">{html.escape(p["title"])}</h2><p>{html.escape(p.get("description") or "")}</p></a>')
-
-    out += '<section class="tight"><div class="wrap"><h2>Guides</h2><div class="grid two">'
-    out += "".join(card(g, short_date(g["date"])) for g in GUIDES) + "</div></div></section>"
-    if labs:
-        out += '<section class="tight"><div class="wrap"><h2>Lab write-ups</h2><div class="grid two">'
-        out += "".join(card(p, f'{short_date(p["date"])} · {p["minutes"]} min') for p in labs)
-        out += "</div></div></section>"
-    if tips:
-        out += '<section class="tight"><div class="wrap"><h2>Quick tips</h2><ul class="postlist">'
-        out += "".join(f'<li><a href="/blog/{p["slug"]}">{html.escape(p["title"])}<span>{short_date(p["date"])}</span></a></li>'
-                       for p in tips)
-        out += "</ul></div></section>"
+            + '<p class="lead">Guides and lab write-ups from my own test tenant, sorted by topic. '
+              'Pick a topic and read it from the first post. Plain English, no customer data.</p></div></div>')
+    out += '<section class="tight"><div class="wrap"><h2>Start here</h2><div class="grid two">'
+    out += "".join(f'<a class="card rv" href="/blog/{g["slug"]}"><span class="meta">Guide · {short_date(g["date"])}</span>'
+                   f'<h2 style="font-size:19px">{html.escape(g["title"])}</h2><p>{html.escape(g["description"])}</p></a>'
+                   for g in GUIDES)
+    out += "</div></div></section>"
+    out += '<section class="tight"><div class="wrap"><h2>Topics</h2><div class="grid two">'
+    for t, series in topics:
+        out += (f'<a class="card rv" href="{topic_path(t)}"><span class="meta">{len(series)} posts</span>'
+                f'<h2 style="font-size:19px">{html.escape(t["name"])}</h2><p>{html.escape(t["blurb"])}</p>'
+                f'<p class="first">Start with: {html.escape(series[0]["title"])}</p></a>')
+    out += "</div></div></section>"
+    latest = posts[:8]
+    out += '<section class="tight"><div class="wrap"><h2>Latest posts</h2><ul class="postlist">'
+    out += "".join(f'<li><a href="/blog/{p["slug"]}">{html.escape(p["title"])}'
+                   f'<span>{html.escape(TOPIC[p["topic"]]["name"])} · {short_date(p["date"])}</span></a></li>'
+                   for p in latest)
+    out += "</ul></div></section>"
     out += contact() + tail
-    with open(os.path.join(BLOG_DIR, "index.html"), "w", encoding="utf-8") as f:
-        f.write(out)
+    return write_if_changed(os.path.join(BLOG_DIR, "index.html"), out)
 
 
 def write_sitemap(posts):
     with open(SITEMAP, encoding="utf-8") as f:
         s = f.read()
     managed = {f"{SITE}/blog/{p['slug']}" for p in posts}
+    topic_prefix = f"<loc>{SITE}/blog/topics/"
     lines = [l for l in s.splitlines()
-             if not any(f"<loc>{u}</loc>" in l for u in managed) and "</urlset>" not in l]
+             if not any(f"<loc>{u}</loc>" in l for u in managed) and topic_prefix not in l and "</urlset>" not in l]
     latest = max([p.get("modified") or p["date"] for p in posts] + [g["date"] for g in GUIDES])
     lines = [re.sub(r"(<loc>" + re.escape(SITE) + r"/blog/</loc><lastmod>)[^<]*", r"\g<1>" + latest, l) for l in lines]
+    for t, series in group_by_topic(posts):
+        mod = max(p.get("modified") or p["date"] for p in series)
+        lines.append(f"  <url><loc>{SITE}{topic_path(t)}</loc><lastmod>{mod}</lastmod></url>")
     for p in posts:
         lines.append(f"  <url><loc>{SITE}/blog/{p['slug']}</loc><lastmod>{p.get('modified') or p['date']}</lastmod></url>")
     lines.append("</urlset>")
-    with open(SITEMAP, "w", encoding="utf-8") as f:
-        f.write("\n".join(lines) + "\n")
+    write_if_changed(SITEMAP, "\n".join(lines) + "\n")
 
 
 def write_llms(posts):
@@ -393,15 +552,16 @@ def write_llms(posts):
     with open(LLMS, encoding="utf-8") as f:
         s = f.read()
     start, end = "<!-- devto-posts:start -->", "<!-- devto-posts:end -->"
-    labs = [p for p in posts if (p.get("minutes") or 0) >= LAB_MINUTES]
-    block = start + "\n## Lab write-ups\n" + "".join(
-        f"- [{p['title']}]({SITE}/blog/{p['slug']})\n" for p in labs) + end
+    block = start + "\n"
+    for t, series in group_by_topic(posts):
+        block += f"\n## {t['name']} ({SITE}{topic_path(t)})\n"
+        block += "".join(f"- [{p['title']}]({SITE}/blog/{p['slug']})\n" for p in series)
+    block += end
     if start in s and end in s:
         s = s[:s.index(start)] + block + s[s.index(end) + len(end):]
     else:
         s = s.rstrip("\n") + "\n\n" + block + "\n"
-    with open(LLMS, "w", encoding="utf-8") as f:
-        f.write(s)
+    write_if_changed(LLMS, s)
 
 
 # ------------------------------------------------- canonical URLs on Dev.to
@@ -498,21 +658,29 @@ def main():
     if os.path.exists(STATE_FILE):
         with open(STATE_FILE, encoding="utf-8") as f:
             state = {str(p["id"]): p for p in json.load(f)}
+    overrides = {}
+    if os.path.exists(TOPICS_FILE):
+        with open(TOPICS_FILE, encoding="utf-8") as f:
+            for k, v in json.load(f).items():
+                topic, order = (v[0], v[1]) if isinstance(v, list) else (v, None)
+                if topic in TOPIC:
+                    overrides[k] = (topic, order)
     articles = list_articles()
     if not articles:
         print("Dev.to returned no articles; leaving the blog as it is.")
         return 0
     styles, header, tail = load_template()
     taken = {p["slug"] for p in state.values()}
-    changed = 0
+    bodies, fetched = {}, 0
     for a in sorted(articles, key=lambda x: x.get("published_at") or ""):
         if not a.get("published_at"):
             continue
         key = str(a["id"])
         old = state.get(key)
         edited = a.get("edited_at") or a.get("published_at")
-        page_exists = old and os.path.exists(os.path.join(BLOG_DIR, old["slug"] + ".html"))
-        if old and page_exists and old.get("edited_at") == edited:
+        body = stored_body(old["slug"]) if old else None
+        if old and body is not None and old.get("edited_at") == edited:
+            bodies[key] = body
             continue
         slug = old["slug"] if old else slug_for(a, taken)
         taken.add(slug)
@@ -526,21 +694,40 @@ def main():
             "edited_at": edited, "minutes": a.get("reading_time_minutes"),
             "tags": a.get("tag_list") or [], "devto_url": a.get("url"),
             "image": a.get("cover_image") or a.get("social_image") or None,
+            "published": a["published_at"],
+            "topic": (old or {}).get("topic") or classify(a),
         }
         if post["image"] and "dev.to/social_previews" in post["image"]:
             post["image"] = None  # Dev.to's auto card shows Dev.to branding
-        write_post(post, clean_html(full.get("body_html", "")), styles, header, tail)
+        bodies[key] = clean_html(full.get("body_html", ""))
         state[key] = post
-        changed += 1
-        print(f"wrote blog/{slug}.html")
-    posts = sorted(state.values(), key=lambda p: (p["date"], p["id"]), reverse=True)
+        fetched += 1
+    for key, post in state.items():
+        topic, order = overrides.get(key, (None, None))
+        post["topic"] = topic or post.get("topic") or classify(post)
+        post.pop("order", None)
+        if order:
+            post["order"] = order
+    # Posts whose page we can't rebuild (removed from Dev.to and no page on disk) drop out of lists.
+    posts = sorted((p for k, p in state.items() if k in bodies or stored_body(p["slug"]) is not None),
+                   key=lambda p: (p["date"], p["id"]), reverse=True)
+    written = 0
+    for t, series in group_by_topic(posts):
+        for post in series:
+            body = bodies.get(str(post["id"]))
+            if body is None:
+                body = stored_body(post["slug"])
+            if render_post(post, body, series, styles, header, tail):
+                written += 1
+                print(f"wrote blog/{post['slug']}.html")
+        if write_topic(t, series, styles, header, tail):
+            print(f"wrote blog/topics/{t['slug']}.html")
     write_index(posts, styles, header, tail)
     write_sitemap(posts)
     write_llms(posts)
-    with open(STATE_FILE, "w", encoding="utf-8") as f:
-        json.dump(sorted(state.values(), key=lambda p: p["id"]), f, indent=1, ensure_ascii=False)
-        f.write("\n")
-    print(f"{changed} post(s) written, {len(posts)} Dev.to posts on the blog.")
+    write_if_changed(STATE_FILE, json.dumps(sorted(state.values(), key=lambda p: p["id"]),
+                                            indent=1, ensure_ascii=False) + "\n")
+    print(f"{fetched} post(s) fetched, {written} page(s) updated, {len(posts)} Dev.to posts on the blog.")
     return 0
 
 

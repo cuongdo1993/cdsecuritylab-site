@@ -15,7 +15,8 @@
    "microsoft"
   ],
   "devto_url": "https://dev.to/cdsecuritylab/defender-for-endpoint-day-2-onboard-a-device-then-decide-who-can-see-it-2320",
-  "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2Fdefender-for-endpoint%2Fmde-02-onboarding-and-access%2Fimages%2Fdevto-cover.png"
+  "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2Fdefender-for-endpoint%2Fmde-02-onboarding-and-access%2Fimages%2Fdevto-cover.png",
+  "topic": "endpoint"
  },
  {
   "id": 4841567,
@@ -33,7 +34,9 @@
    "microsoft"
   ],
   "devto_url": "https://dev.to/cdsecuritylab/defender-for-endpoint-licensing-and-permissions-l69",
-  "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2Fdefender-for-endpoint%2Fmde-01-licensing-permissions%2Fimages%2Fdevto-cover.png"
+  "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2Fdefender-for-endpoint%2Fmde-01-licensing-permissions%2Fimages%2Fdevto-cover.png",
+  "topic": "endpoint",
+  "order": "2026-10-12"
  },
  {
   "id": 4847540,
@@ -51,7 +54,8 @@
    "microsoft"
   ],
   "devto_url": "https://dev.to/cdsecuritylab/defender-for-endpoint-day-3-device-timeline-inventory-and-vulnerability-management-53og",
-  "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2Fdefender-for-endpoint%2Fmde-03-device-timeline-and-tvm%2Fimages%2Fdevto-cover.png"
+  "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2Fdefender-for-endpoint%2Fmde-03-device-timeline-and-tvm%2Fimages%2Fdevto-cover.png",
+  "topic": "endpoint"
  },
  {
   "id": 4853379,
@@ -69,7 +73,8 @@
    "microsoft"
   ],
   "devto_url": "https://dev.to/cdsecuritylab/defender-for-endpoint-day-4-advanced-hunting-and-fixing-portal-and-tvm-problems-2hp3",
-  "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2Fdefender-for-endpoint%2Fmde-04-advanced-hunting%2Fimages%2Fdevto-cover.png"
+  "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2Fdefender-for-endpoint%2Fmde-04-advanced-hunting%2Fimages%2Fdevto-cover.png",
+  "topic": "endpoint"
  },
  {
   "id": 4859177,
@@ -87,7 +92,8 @@
    "beginners"
   ],
   "devto_url": "https://dev.to/cdsecuritylab/delete-a-container-lose-your-data-docker-volumes-in-10-minutes-5go4",
-  "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2F.devto-only%2Fdevops-01-docker-volumes%2Fimages%2Fdevto-cover.png"
+  "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2F.devto-only%2Fdevops-01-docker-volumes%2Fimages%2Fdevto-cover.png",
+  "topic": "devops"
  },
  {
   "id": 4865102,
@@ -105,7 +111,8 @@
    "productivity"
   ],
   "devto_url": "https://dev.to/cdsecuritylab/that-viral-microsoft-365-license-chart-has-mistakes-here-is-the-fixed-version-3e68",
-  "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2Flicensing-and-customization%2Flic-01-m365-e1-e3-e5-f1-f3%2Fimages%2Fdevto-cover-v2.png"
+  "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2Flicensing-and-customization%2Flic-01-m365-e1-e3-e5-f1-f3%2Fimages%2Fdevto-cover-v2.png",
+  "topic": "licensing"
  },
  {
   "id": 4869642,
@@ -123,7 +130,8 @@
    "cloud"
   ],
   "devto_url": "https://dev.to/cdsecuritylab/az-500-practice-week-1-4-questions-2k0f",
-  "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2Faz-500%2Fweekly-01%2Fimages%2Fdevto-cover.png"
+  "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2Faz-500%2Fweekly-01%2Fimages%2Fdevto-cover.png",
+  "topic": "exam"
  },
  {
   "id": 4874645,
@@ -141,7 +149,8 @@
    "microsoft"
   ],
   "devto_url": "https://dev.to/cdsecuritylab/conditional-access-rollout-lessons-learned-and-what-breaks-on-day-one-36ca",
-  "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2Fidentity-data-protection%2Fcase-studies%2Fcase-02-conditional-access%2Fimages%2Fdevto-cover.png"
+  "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2Fidentity-data-protection%2Fcase-studies%2Fcase-02-conditional-access%2Fimages%2Fdevto-cover.png",
+  "topic": "identity"
  },
  {
   "id": 4880537,
@@ -159,7 +168,8 @@
    "microsoft"
   ],
   "devto_url": "https://dev.to/cdsecuritylab/device-not-onboarding-to-defender-for-endpoint-check-the-network-first-and-intune-1imm",
-  "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2Fdefender-for-endpoint%2Fmde-05-onboarding-network-intune%2Fimages%2Fdevto-cover.png"
+  "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2Fdefender-for-endpoint%2Fmde-05-onboarding-network-intune%2Fimages%2Fdevto-cover.png",
+  "topic": "endpoint"
  },
  {
   "id": 4897275,
@@ -177,7 +187,8 @@
    "cybersecurity"
   ],
   "devto_url": "https://dev.to/cdsecuritylab/defender-for-cloud-in-one-page-plus-a-mock-case-3kgd",
-  "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2Fdefender-for-cloud%2Fmdc-14-defender-for-cloud-one-page%2Fimages%2Fdevto-cover.png"
+  "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2Fdefender-for-cloud%2Fmdc-14-defender-for-cloud-one-page%2Fimages%2Fdevto-cover.png",
+  "topic": "cloud"
  },
  {
   "id": 4897278,
@@ -195,7 +206,8 @@
    "cybersecurity"
   ],
   "devto_url": "https://dev.to/cdsecuritylab/cef-and-syslog-to-sentinel-through-ama-connected-but-no-data-1o84",
-  "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2Fsentinel%2Ftroubleshooting%2Fts-05-cef-syslog-ama%2Fimages%2Fdevto-cover.png"
+  "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2Fsentinel%2Ftroubleshooting%2Fts-05-cef-syslog-ama%2Fimages%2Fdevto-cover.png",
+  "topic": "sentinel"
  },
  {
   "id": 4901852,
@@ -213,7 +225,8 @@
    "microsoft"
   ],
   "devto_url": "https://dev.to/cdsecuritylab/case-study-we-patched-it-prove-it-remediation-evidence-in-defender-vulnerability-management-2acp",
-  "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2Fdefender-for-endpoint%2Fcase-studies%2Fmde-case-01-proof-of-remediation%2Fimages%2Fdevto-cover.png"
+  "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2Fdefender-for-endpoint%2Fcase-studies%2Fmde-case-01-proof-of-remediation%2Fimages%2Fdevto-cover.png",
+  "topic": "endpoint"
  },
  {
   "id": 4908123,
@@ -231,7 +244,8 @@
    "cybersecurity"
   ],
   "devto_url": "https://dev.to/cdsecuritylab/no-docker-desktop-wsl2-podman-on-windows-setup-and-the-errors-i-hit-1266",
-  "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2F.devto-only%2Fdevops-02-wsl2-podman%2Fimages%2Fdevto-cover.png"
+  "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2F.devto-only%2Fdevops-02-wsl2-podman%2Fimages%2Fdevto-cover.png",
+  "topic": "devops"
  },
  {
   "id": 4912886,
@@ -249,7 +263,8 @@
    "cloud"
   ],
   "devto_url": "https://dev.to/cdsecuritylab/az-500-practice-week-2-6-questions-21e1",
-  "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2Faz-500%2Fweekly-02%2Fimages%2Fdevto-cover.png"
+  "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2Faz-500%2Fweekly-02%2Fimages%2Fdevto-cover.png",
+  "topic": "exam"
  },
  {
   "id": 4918558,
@@ -267,7 +282,8 @@
    "cybersecurity"
   ],
   "devto_url": "https://dev.to/cdsecuritylab/sentinel-pricing-why-the-bill-jumped-2mb",
-  "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2Fsentinel%2Ftroubleshooting%2Fsen-02-sentinel-pricing-bill-jump%2Fimages%2Fdevto-cover.png"
+  "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2Fsentinel%2Ftroubleshooting%2Fsen-02-sentinel-pricing-bill-jump%2Fimages%2Fdevto-cover.png",
+  "topic": "sentinel"
  },
  {
   "id": 4924895,
@@ -285,7 +301,8 @@
    "cybersecurity"
   ],
   "devto_url": "https://dev.to/cdsecuritylab/case-study-the-threat-intel-feed-that-never-expires-and-has-no-confidence-bj",
-  "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2Fsentinel%2Fcase-studies%2Fsen-case-01-ti-feed-never-expires%2Fimages%2Fdevto-cover.png"
+  "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2Fsentinel%2Fcase-studies%2Fsen-case-01-ti-feed-never-expires%2Fimages%2Fdevto-cover.png",
+  "topic": "sentinel"
  },
  {
   "id": 4937559,
@@ -303,7 +320,8 @@
    "cloud"
   ],
   "devto_url": "https://dev.to/cdsecuritylab/sc-500-practice-week-3-5-questions-ai-security-is-in-1eao",
-  "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2Faz-500%2Fweekly-03%2Fimages%2Fdevto-cover.png"
+  "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2Faz-500%2Fweekly-03%2Fimages%2Fdevto-cover.png",
+  "topic": "exam"
  },
  {
   "id": 4944066,
@@ -321,7 +339,8 @@
    "beginners"
   ],
   "devto_url": "https://dev.to/cdsecuritylab/nobody-knew-which-server-the-app-was-on-kubernetes-explained-with-an-apartment-building-204e",
-  "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2F.devto-only%2Fdevops-06-kubernetes-explained-simply%2Fimages%2Fdevto-cover.png"
+  "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2F.devto-only%2Fdevops-06-kubernetes-explained-simply%2Fimages%2Fdevto-cover.png",
+  "topic": "devops"
  },
  {
   "id": 4950159,
@@ -339,7 +358,8 @@
    "finops"
   ],
   "devto_url": "https://dev.to/cdsecuritylab/microsoft-sentinel-bill-tripled-find-the-cause-in-5-steps-2ldo",
-  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F36wwg3992frbb7vgdygg.png"
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F36wwg3992frbb7vgdygg.png",
+  "topic": "sentinel"
  },
  {
   "id": 4955330,
@@ -357,7 +377,8 @@
    "sharepoint"
   ],
   "devto_url": "https://dev.to/cdsecuritylab/copilot-showed-me-my-coworkers-files-it-wasnt-hacked-29an",
-  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Frsc8nvm5pg54xpdt9w6g.png"
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Frsc8nvm5pg54xpdt9w6g.png",
+  "topic": "identity"
  },
  {
   "id": 4959592,
@@ -375,7 +396,8 @@
    "cybersecurity"
   ],
   "devto_url": "https://dev.to/cdsecuritylab/case-study-the-vip-list-nobody-updated-45ii",
-  "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2Fsentinel%2Fcase-studies%2Fsen-case-02-vip-watchlist-nobody-updated%2Fimages%2Fdevto-cover.png"
+  "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2Fsentinel%2Fcase-studies%2Fsen-case-02-vip-watchlist-nobody-updated%2Fimages%2Fdevto-cover.png",
+  "topic": "sentinel"
  },
  {
   "id": 4959598,
@@ -393,7 +415,8 @@
    "kql"
   ],
   "devto_url": "https://dev.to/cdsecuritylab/if-binance-ran-on-microsoft-4-locks-that-stop-a-63b-hack-3d9m",
-  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fhdbo2tn0fa0j2xee1mwd.png"
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fhdbo2tn0fa0j2xee1mwd.png",
+  "topic": "threats"
  },
  {
   "id": 4965774,
@@ -411,7 +434,8 @@
    "cybersecurity"
   ],
   "devto_url": "https://dev.to/cdsecuritylab/sentinel-showed-the-same-attack-twice-then-it-missed-the-next-one-4p56",
-  "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2Fsentinel%2Fsen-04-xdr-connector-duplicate-missing-incidents%2Fimages%2Fdevto-cover.png"
+  "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2Fsentinel%2Fsen-04-xdr-connector-duplicate-missing-incidents%2Fimages%2Fdevto-cover.png",
+  "topic": "sentinel"
  },
  {
   "id": 4972322,
@@ -429,7 +453,8 @@
    "finops"
   ],
   "devto_url": "https://dev.to/cdsecuritylab/stop-buying-the-same-microsoft-365-license-for-everyone-2npa",
-  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ftuimwy01cx8qmy0ifuec.png"
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ftuimwy01cx8qmy0ifuec.png",
+  "topic": "licensing"
  },
  {
   "id": 4978885,
@@ -447,7 +472,8 @@
    "cloud"
   ],
   "devto_url": "https://dev.to/cdsecuritylab/the-634b-binance-hack-started-with-a-job-interview-the-full-chain-and-4-microsoft-locks-4kg5",
-  "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2Fidentity-data-protection%2Fcase-studies%2Fcase-03-binance-breach-rebuilt%2Fimages%2F01-mpc-wallet.png"
+  "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2Fidentity-data-protection%2Fcase-studies%2Fcase-03-binance-breach-rebuilt%2Fimages%2F01-mpc-wallet.png",
+  "topic": "threats"
  },
  {
   "id": 4985091,
@@ -465,7 +491,8 @@
    "beginners"
   ],
   "devto_url": "https://dev.to/cdsecuritylab/the-uploads-vanished-when-the-pod-restarted-kubernetes-networking-and-storage-what-actually-breaks-19a0",
-  "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2F.devto-only%2Fdevops-07-k8s-networking-storage-breaks%2Fimages%2Fdevto-cover.png"
+  "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2F.devto-only%2Fdevops-07-k8s-networking-storage-breaks%2Fimages%2Fdevto-cover.png",
+  "topic": "devops"
  },
  {
   "id": 4991202,
@@ -483,7 +510,8 @@
    "certification"
   ],
   "devto_url": "https://dev.to/cdsecuritylab/sc-500-deep-dive-1-your-contributors-can-read-your-key-vault-secrets-536k",
-  "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2Faz-500%2Fsc500-deep-dive-01-key-vault-access%2Fimages%2Fdevto-cover.png"
+  "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2Faz-500%2Fsc500-deep-dive-01-key-vault-access%2Fimages%2Fdevto-cover.png",
+  "topic": "exam"
  },
  {
   "id": 4996322,
@@ -501,7 +529,8 @@
    "kql"
   ],
   "devto_url": "https://dev.to/cdsecuritylab/defender-says-not-onboarded-4-reasons-your-devices-arent-protected-bjp",
-  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fktgdj6lz4mjpn01ck90s.png"
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fktgdj6lz4mjpn01ck90s.png",
+  "topic": "endpoint"
  },
  {
   "id": 5001030,
@@ -519,7 +548,8 @@
    "cybersecurity"
   ],
   "devto_url": "https://dev.to/cdsecuritylab/the-playbook-that-was-supposed-to-block-the-account-ran-zero-times-4a25",
-  "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2Fsentinel%2Fsen-05-playbook-never-ran%2Fimages%2Fdevto-cover.png"
+  "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2Fsentinel%2Fsen-05-playbook-never-ran%2Fimages%2Fdevto-cover.png",
+  "topic": "sentinel"
  },
  {
   "id": 5007721,
@@ -537,7 +567,8 @@
    "beginners"
   ],
   "devto_url": "https://dev.to/cdsecuritylab/one-service-died-and-took-the-orders-with-it-kafka-akhq-in-one-docker-compose-file-6ec",
-  "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2F.devto-only%2Fdevops-03-kafka-akhq-compose%2Fimages%2Fdevto-cover.png"
+  "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2F.devto-only%2Fdevops-03-kafka-akhq-compose%2Fimages%2Fdevto-cover.png",
+  "topic": "devops"
  },
  {
   "id": 5011102,
@@ -555,7 +586,8 @@
    "kql"
   ],
   "devto_url": "https://dev.to/cdsecuritylab/hackers-turned-supermarket-fridges-into-ovens-how-it-worked-and-how-to-stop-it-5a75",
-  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F6nk0k6nz6beixnsomvcl.png"
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F6nk0k6nz6beixnsomvcl.png",
+  "topic": "threats"
  },
  {
   "id": 5013615,
@@ -573,7 +605,8 @@
    "azure"
   ],
   "devto_url": "https://dev.to/cdsecuritylab/before-ignite-5-settings-to-check-in-your-microsoft-365-tenant-2l0i",
-  "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2Fmicrosoft-ignite%2Fignite-01-five-settings-before-ignite%2Fimages%2Fdevto-cover.png"
+  "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2Fmicrosoft-ignite%2Fignite-01-five-settings-before-ignite%2Fimages%2Fdevto-cover.png",
+  "topic": "ignite"
  },
  {
   "id": 5020072,
@@ -591,7 +624,8 @@
    "cloud"
   ],
   "devto_url": "https://dev.to/cdsecuritylab/sc-500-practice-week-4-5-questions-the-doors-people-forget-hja",
-  "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2Faz-500%2Fweekly-04%2Fimages%2Fdevto-cover.png"
+  "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2Faz-500%2Fweekly-04%2Fimages%2Fdevto-cover.png",
+  "topic": "exam"
  },
  {
   "id": 5026369,
@@ -609,7 +643,8 @@
    "beginners"
   ],
   "devto_url": "https://dev.to/cdsecuritylab/the-nightly-job-ran-twice-and-billed-412-customers-double-pick-the-right-kubernetes-workload-for-3jmi",
-  "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2F.devto-only%2Fdevops-08-k8s-workloads-right-kind%2Fimages%2Fdevto-cover.png"
+  "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2F.devto-only%2Fdevops-08-k8s-workloads-right-kind%2Fimages%2Fdevto-cover.png",
+  "topic": "devops"
  },
  {
   "id": 5027047,
@@ -627,7 +662,8 @@
    "cloud"
   ],
   "devto_url": "https://dev.to/cdsecuritylab/microsoft-365-went-down-and-took-the-defender-portal-with-it-the-admin-checklist-for-the-next-a1h",
-  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fw28sn4balycop46gkri0.png"
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fw28sn4balycop46gkri0.png",
+  "topic": "threats"
  },
  {
   "id": 5032664,
@@ -645,7 +681,8 @@
    "azure"
   ],
   "devto_url": "https://dev.to/cdsecuritylab/how-to-read-the-ignite-book-of-news-like-a-security-engineer-47ag",
-  "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2Fmicrosoft-ignite%2Fignite-02-read-book-of-news%2Fimages%2Fdevto-cover.png"
+  "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2Fmicrosoft-ignite%2Fignite-02-read-book-of-news%2Fimages%2Fdevto-cover.png",
+  "topic": "ignite"
  },
  {
   "id": 5041700,
@@ -663,7 +700,8 @@
    "azure"
   ],
   "devto_url": "https://dev.to/cdsecuritylab/your-2fa-isnt-safe-how-session-hijacking-pass-the-cookie-works-and-how-to-stop-it-mab",
-  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fv2r5jkisk0bgzrjhyg6b.png"
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fv2r5jkisk0bgzrjhyg6b.png",
+  "topic": "identity"
  },
  {
   "id": 5044132,
@@ -681,7 +719,8 @@
    "microsoft"
   ],
   "devto_url": "https://dev.to/cdsecuritylab/the-servers-you-can-no-longer-patch-are-the-hardest-ones-to-protect-defender-for-endpoint-on-4km2",
-  "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2Fdefender-for-endpoint%2Fmde-08-old-servers-onboarding%2Fimages%2Fdevto-cover.png"
+  "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2Fdefender-for-endpoint%2Fmde-08-old-servers-onboarding%2Fimages%2Fdevto-cover.png",
+  "topic": "endpoint"
  },
  {
   "id": 5052781,
@@ -699,7 +738,8 @@
    "cybersecurity"
   ],
   "devto_url": "https://dev.to/cdsecuritylab/sentinel-says-connected-your-servers-are-silent-4cbf",
-  "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2Fsentinel%2Ftroubleshooting%2Fts-07-connector-connected-no-data%2Fimages%2Fdevto-cover.png"
+  "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2Fsentinel%2Ftroubleshooting%2Fts-07-connector-connected-no-data%2Fimages%2Fdevto-cover.png",
+  "topic": "sentinel"
  },
  {
   "id": 5060992,
@@ -717,7 +757,8 @@
    "certification"
   ],
   "devto_url": "https://dev.to/cdsecuritylab/sc-500-deep-dive-2-the-best-secret-is-the-one-you-never-had-3ol3",
-  "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2Faz-500%2Fsc500-deep-dive-02-managed-identity%2Fimages%2Fdevto-cover.png"
+  "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2Faz-500%2Fsc500-deep-dive-02-managed-identity%2Fimages%2Fdevto-cover.png",
+  "topic": "exam"
  },
  {
   "id": 5064606,
@@ -735,7 +776,8 @@
    "kql"
   ],
   "devto_url": "https://dev.to/cdsecuritylab/ransomware-step-by-step-from-one-guessed-password-to-the-ransom-note-rebuilt-in-a-lab-2epg",
-  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fha8toguojkn0xjthn8nr.png"
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fha8toguojkn0xjthn8nr.png",
+  "topic": "threats"
  },
  {
   "id": 5069339,
@@ -753,7 +795,8 @@
    "cloud"
   ],
   "devto_url": "https://dev.to/cdsecuritylab/sc-500-practice-week-5-5-questions-secrets-you-no-longer-need-8b9",
-  "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2Faz-500%2Fweekly-05%2Fimages%2Fdevto-cover.png"
+  "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2Faz-500%2Fweekly-05%2Fimages%2Fdevto-cover.png",
+  "topic": "exam"
  },
  {
   "id": 5077867,
@@ -771,7 +814,8 @@
    "beginners"
   ],
   "devto_url": "https://dev.to/cdsecuritylab/the-database-was-wiped-and-a-ransom-note-left-behind-a-webapp-mongodb-on-kubernetes-done-so-1h34",
-  "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2F.devto-only%2Fdevops-09-webapp-mongodb-secrets-exposed%2Fimages%2Fdevto-cover.png"
+  "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2F.devto-only%2Fdevops-09-webapp-mongodb-secrets-exposed%2Fimages%2Fdevto-cover.png",
+  "topic": "devops"
  },
  {
   "id": 5085742,
@@ -789,7 +833,8 @@
    "cybersecurity"
   ],
   "devto_url": "https://dev.to/cdsecuritylab/microsoft-ignite-2026-security-recap-6-changes-for-your-tenant-2a5h",
-  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F2qscpk0mn73bphbne763.png"
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F2qscpk0mn73bphbne763.png",
+  "topic": "ignite"
  },
  {
   "id": 5091080,
@@ -807,7 +852,8 @@
    "cybersecurity"
   ],
   "devto_url": "https://dev.to/cdsecuritylab/artex-ai-hacking-tool-why-security-stocks-jumped-3-microsoft-365-checks-1a6p",
-  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fulbai3dz245kkr5cyzrl.png"
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fulbai3dz245kkr5cyzrl.png",
+  "topic": "threats"
  },
  {
   "id": 5096584,
@@ -825,7 +871,8 @@
    "cybersecurity"
   ],
   "devto_url": "https://dev.to/cdsecuritylab/a-defender-for-cloud-readiness-checklist-what-to-test-before-you-call-it-done-549e",
-  "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2Fdefender-for-cloud%2Ftroubleshooting%2Fmdc-15-readiness-checklist%2Fimages%2Fdevto-cover.png"
+  "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2Fdefender-for-cloud%2Ftroubleshooting%2Fmdc-15-readiness-checklist%2Fimages%2Fdevto-cover.png",
+  "topic": "cloud"
  },
  {
   "id": 5103914,
@@ -843,7 +890,8 @@
    "cybersecurity"
   ],
   "devto_url": "https://dev.to/cdsecuritylab/you-switched-on-defender-for-cloud-half-the-servers-never-showed-up-518o",
-  "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2Fdefender-for-cloud%2Fmdc-16-onboard-half-servers-missing%2Fimages%2Fdevto-cover.png"
+  "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2Fdefender-for-cloud%2Fmdc-16-onboard-half-servers-missing%2Fimages%2Fdevto-cover.png",
+  "topic": "cloud"
  },
  {
   "id": 5108109,
@@ -861,7 +909,8 @@
    "programming"
   ],
   "devto_url": "https://dev.to/cdsecuritylab/ai-coding-for-beginners-why-anyone-can-build-an-app-now-4idb",
-  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fa1mdegl3fpvz5kaaf907.png"
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fa1mdegl3fpvz5kaaf907.png",
+  "topic": "ai"
  },
  {
   "id": 5109948,
@@ -879,7 +928,8 @@
    "microsoft"
   ],
   "devto_url": "https://dev.to/cdsecuritylab/soc-analyst-full-course-for-beginners-2026-siem-edr-mitre-automation-1il3",
-  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F54w6tad9oomsdbggje9u.png"
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F54w6tad9oomsdbggje9u.png",
+  "topic": "threats"
  },
  {
   "id": 5116590,
@@ -897,7 +947,8 @@
    "programming"
   ],
   "devto_url": "https://dev.to/cdsecuritylab/ai-generated-code-it-runs-but-is-it-right-1jo9",
-  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdjg0fi4oubp7fsbez3kz.png"
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdjg0fi4oubp7fsbez3kz.png",
+  "topic": "ai"
  },
  {
   "id": 5120366,
@@ -915,7 +966,8 @@
    "cloud"
   ],
   "devto_url": "https://dev.to/cdsecuritylab/sc-500-practice-week-6-5-questions-proof-not-promises-3j8e",
-  "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2Faz-500%2Fweekly-06%2Fimages%2Fdevto-cover.png"
+  "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2Faz-500%2Fweekly-06%2Fimages%2Fdevto-cover.png",
+  "topic": "exam"
  },
  {
   "id": 5124898,
@@ -933,7 +985,8 @@
    "programming"
   ],
   "devto_url": "https://dev.to/cdsecuritylab/ai-can-write-code-5-things-you-still-need-to-learn-27f9",
-  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F7r2aj7hi4ppyoddn0ell.png"
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F7r2aj7hi4ppyoddn0ell.png",
+  "topic": "ai"
  },
  {
   "id": 5128394,
@@ -951,7 +1004,8 @@
    "beginners"
   ],
   "devto_url": "https://dev.to/cdsecuritylab/nobody-knew-the-site-was-down-for-45-hours-prometheus-grafana-on-kubernetes-with-one-helm-chart-27nl",
-  "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2F.devto-only%2Fdevops-10-prometheus-grafana-helm-nobody-knew%2Fimages%2Fdevto-cover.png"
+  "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2F.devto-only%2Fdevops-10-prometheus-grafana-helm-nobody-knew%2Fimages%2Fdevto-cover.png",
+  "topic": "devops"
  },
  {
   "id": 5135914,
@@ -969,7 +1023,8 @@
    "certification"
   ],
   "devto_url": "https://dev.to/cdsecuritylab/sc-500-deep-dive-3-private-storage-that-still-had-a-public-door-30mc",
-  "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2Faz-500%2Fsc500-deep-dive-03-private-vs-service-endpoint%2Fimages%2Fdevto-cover.png"
+  "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2Faz-500%2Fsc500-deep-dive-03-private-vs-service-endpoint%2Fimages%2Fdevto-cover.png",
+  "topic": "exam"
  },
  {
   "id": 5141884,
@@ -987,7 +1042,8 @@
    "powershell"
   ],
   "devto_url": "https://dev.to/cdsecuritylab/a-brand-new-microsoft-365-tenant-failed-35-cisa-checks-here-are-the-6-fixes-i-made-in-30-minutes-3lam",
-  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F2yfhoizvjmkkvmbpzphr.png"
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F2yfhoizvjmkkvmbpzphr.png",
+  "topic": "identity"
  },
  {
   "id": 5147727,
@@ -1005,7 +1061,8 @@
    "microsoft"
   ],
   "devto_url": "https://dev.to/cdsecuritylab/intune-says-onboarded-defender-says-can-be-onboarded-what-to-check-on-the-device-56jm",
-  "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2Fdefender-for-endpoint%2Ftroubleshooting%2Fmde-ts-01-intune-device-can-be-onboarded%2Fimages%2Fdevto-cover.png"
+  "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2Fdefender-for-endpoint%2Ftroubleshooting%2Fmde-ts-01-intune-device-can-be-onboarded%2Fimages%2Fdevto-cover.png",
+  "topic": "endpoint"
  },
  {
   "id": 5155422,
@@ -1023,7 +1080,8 @@
    "beginners"
   ],
   "devto_url": "https://dev.to/cdsecuritylab/one-renamed-field-took-down-fraud-detection-at-2-am-avro-schema-registry-the-cheap-insurance-537j",
-  "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2F.devto-only%2Fdevops-04-avro-schema-registry%2Fimages%2Fdevto-cover.png"
+  "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2F.devto-only%2Fdevops-04-avro-schema-registry%2Fimages%2Fdevto-cover.png",
+  "topic": "devops"
  },
  {
   "id": 5163020,
@@ -1041,7 +1099,8 @@
    "microsoft"
   ],
   "devto_url": "https://dev.to/cdsecuritylab/virustotal-in-claude-check-a-file-hash-by-asking-googles-official-mcp-server-4n4a",
-  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F1il39ul4xs2trneljdp0.png"
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F1il39ul4xs2trneljdp0.png",
+  "topic": "ai"
  },
  {
   "id": 5167638,
@@ -1059,7 +1118,8 @@
    "ai"
   ],
   "devto_url": "https://dev.to/cdsecuritylab/ai-is-running-the-password-spray-now-here-is-how-it-looks-in-sentinel-34b7",
-  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fbyzjqi61xc8j2tufnyoi.png"
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fbyzjqi61xc8j2tufnyoi.png",
+  "topic": "sentinel"
  },
  {
   "id": 5171426,
@@ -1077,7 +1137,8 @@
    "cloud"
   ],
   "devto_url": "https://dev.to/cdsecuritylab/sc-500-practice-week-7-5-questions-when-the-bad-day-comes-8ib",
-  "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2Faz-500%2Fweekly-07%2Fimages%2Fdevto-cover.png"
+  "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2Faz-500%2Fweekly-07%2Fimages%2Fdevto-cover.png",
+  "topic": "exam"
  },
  {
   "id": 5176136,
@@ -1095,7 +1156,8 @@
    "beginners"
   ],
   "devto_url": "https://dev.to/cdsecuritylab/airport-usb-charging-is-juice-jacking-real-ipd",
-  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fj39dvcmrof0tvvzu2uhq.png"
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fj39dvcmrof0tvvzu2uhq.png",
+  "topic": "tips"
  },
  {
   "id": 5183985,
@@ -1113,7 +1175,8 @@
    "beginners"
   ],
   "devto_url": "https://dev.to/cdsecuritylab/microsoft-code-you-didnt-request-do-this-now-2n9a",
-  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdejy7mo2cuq0be176kzm.png"
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdejy7mo2cuq0be176kzm.png",
+  "topic": "tips"
  },
  {
   "id": 5190990,
@@ -1131,7 +1194,8 @@
    "beginners"
   ],
   "devto_url": "https://dev.to/cdsecuritylab/onedrive-anyone-with-the-link-who-can-open-your-file-20a9",
-  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fmeyzhee9y619kaq5itb8.png"
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fmeyzhee9y619kaq5itb8.png",
+  "topic": "tips"
  },
  {
   "id": 5194782,
@@ -1149,7 +1213,8 @@
    "cybersecurity"
   ],
   "devto_url": "https://dev.to/cdsecuritylab/artex-explained-how-the-ai-attack-tool-works-and-3-fingerprints-it-leaves-in-microsoft-365-logs-2oog",
-  "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2Fidentity-data-protection%2Fcase-studies%2Fcase-04-artex-ai-attack-tool%2Fimages%2F02-two-attacks.png"
+  "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2Fidentity-data-protection%2Fcase-studies%2Fcase-04-artex-ai-attack-tool%2Fimages%2F02-two-attacks.png",
+  "topic": "threats"
  },
  {
   "id": 5197887,
@@ -1167,7 +1232,8 @@
    "beginners"
   ],
   "devto_url": "https://dev.to/cdsecuritylab/fake-it-support-on-teams-the-message-that-takes-your-pc-4la5",
-  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ffjq7ifkjwx04rjuoell9.png"
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ffjq7ifkjwx04rjuoell9.png",
+  "topic": "tips"
  },
  {
   "id": 5201168,
@@ -1185,7 +1251,8 @@
    "cybersecurity"
   ],
   "devto_url": "https://dev.to/cdsecuritylab/azure-monitor-agent-on-windows-11-through-intune-installed-but-no-heartbeat-2j0n",
-  "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2Fsentinel%2Ftroubleshooting%2Fts-06-ama-windows-clients-intune%2Fimages%2Fdevto-cover.png"
+  "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2Fsentinel%2Ftroubleshooting%2Fts-06-ama-windows-clients-intune%2Fimages%2Fdevto-cover.png",
+  "topic": "sentinel"
  },
  {
   "id": 5206107,
@@ -1203,7 +1270,8 @@
    "beginners"
   ],
   "devto_url": "https://dev.to/cdsecuritylab/qr-code-scam-a-sticker-that-steals-your-login-c91",
-  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F0o0d6yun0131ugeysgco.png"
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F0o0d6yun0131ugeysgco.png",
+  "topic": "tips"
  },
  {
   "id": 5214809,
@@ -1221,7 +1289,8 @@
    "beginners"
   ],
   "devto_url": "https://dev.to/cdsecuritylab/microsoft-support-phone-call-why-microsoft-never-calls-you-4p8c",
-  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F4l6ejvusmnhjuoae4mky.png"
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F4l6ejvusmnhjuoae4mky.png",
+  "topic": "tips"
  },
  {
   "id": 5223209,
@@ -1239,7 +1308,8 @@
    "beginners"
   ],
   "devto_url": "https://dev.to/cdsecuritylab/browser-extension-reading-your-email-the-permission-to-check-4ne7",
-  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvgybq1kkbxk0brufugyv.png"
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvgybq1kkbxk0brufugyv.png",
+  "topic": "tips"
  },
  {
   "id": 5226925,
@@ -1257,7 +1327,8 @@
    "cloud"
   ],
   "devto_url": "https://dev.to/cdsecuritylab/sc-500-practice-week-8-5-questions-other-peoples-front-doors-258",
-  "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2Faz-500%2Fweekly-08%2Fimages%2Fdevto-cover.png"
+  "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2Faz-500%2Fweekly-08%2Fimages%2Fdevto-cover.png",
+  "topic": "exam"
  },
  {
   "id": 5231679,
@@ -1275,7 +1346,8 @@
    "beginners"
   ],
   "devto_url": "https://dev.to/cdsecuritylab/lost-phone-with-microsoft-authenticator-how-to-get-back-in-j0b",
-  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fcj5o0cj5rigki7zk8v1c.png"
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fcj5o0cj5rigki7zk8v1c.png",
+  "topic": "tips"
  },
  {
   "id": 5240226,
@@ -1293,7 +1365,8 @@
    "beginners"
   ],
   "devto_url": "https://dev.to/cdsecuritylab/boss-asking-for-gift-cards-by-email-it-is-not-your-boss-5264",
-  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F20i26ngxgar2h6vyntne.png"
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F20i26ngxgar2h6vyntne.png",
+  "topic": "tips"
  },
  {
   "id": 5247827,
@@ -1311,7 +1384,8 @@
    "beginners"
   ],
   "devto_url": "https://dev.to/cdsecuritylab/account-locked-in-24-hours-email-spot-the-fake-in-10-seconds-4935",
-  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fjd2kfesmwoi75903aekx.png"
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fjd2kfesmwoi75903aekx.png",
+  "topic": "tips"
  },
  {
   "id": 5254741,
@@ -1329,7 +1403,8 @@
    "beginners"
   ],
   "devto_url": "https://dev.to/cdsecuritylab/who-is-using-your-microsoft-account-check-in-60-seconds-2o7f",
-  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fcrgfc0bxmnitrk9erh7p.png"
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fcrgfc0bxmnitrk9erh7p.png",
+  "topic": "tips"
  },
  {
   "id": 5257751,
@@ -1347,7 +1422,8 @@
    "microsoft"
   ],
   "devto_url": "https://dev.to/cdsecuritylab/mde-client-analyzer-find-out-why-a-sensor-is-unhealthy-336p",
-  "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2Fdefender-for-endpoint%2Fmde-06-client-analyzer-unhealthy-sensor%2Fimages%2Fdevto-cover.png"
+  "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2Fdefender-for-endpoint%2Fmde-06-client-analyzer-unhealthy-sensor%2Fimages%2Fdevto-cover.png",
+  "topic": "endpoint"
  },
  {
   "id": 5262867,
@@ -1365,7 +1441,8 @@
    "beginners"
   ],
   "devto_url": "https://dev.to/cdsecuritylab/remember-me-on-a-shared-pc-the-next-person-reads-your-mail-298",
-  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F1ewbj8bgw44adkefp7sy.png"
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F1ewbj8bgw44adkefp7sy.png",
+  "topic": "tips"
  },
  {
   "id": 5267160,
@@ -1383,7 +1460,8 @@
    "cybersecurity"
   ],
   "devto_url": "https://dev.to/cdsecuritylab/you-fixed-it-yesterday-defender-for-cloud-still-says-its-broken-3n28",
-  "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2Fdefender-for-cloud%2Fmdc-17-fixed-it-still-red%2Fimages%2Fdevto-cover.png"
+  "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2Fdefender-for-cloud%2Fmdc-17-fixed-it-still-red%2Fimages%2Fdevto-cover.png",
+  "topic": "cloud"
  },
  {
   "id": 5272755,
@@ -1401,6 +1479,7 @@
    "beginners"
   ],
   "devto_url": "https://dev.to/cdsecuritylab/sign-in-from-another-country-at-3-am-how-to-read-the-alert-4k8l",
-  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ffz4ttjjgsziui7ruv6wg.png"
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ffz4ttjjgsziui7ruv6wg.png",
+  "topic": "tips"
  }
 ]
