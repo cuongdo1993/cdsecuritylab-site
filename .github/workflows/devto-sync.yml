@@ -1,0 +1,53 @@
+name: Sync Dev.to posts to blog
+
+on:
+  schedule:
+    - cron: "0 1 * * *"   # every day at 08:00 Vietnam time
+  workflow_dispatch:
+  push:                   # TEMPORARY: first import into the pull request, removed before merge
+    branches: [blog/devto-sync]
+    paths: [scripts/devto_sync.py]
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: devto-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Copy new or edited Dev.to posts
+        run: python3 scripts/devto_sync.py
+
+      - name: Commit changes
+        id: commit
+        run: |
+          git add blog sitemap.xml llms.txt scripts/devto-posts.json
+          if git diff --cached --quiet; then
+            echo "No new Dev.to posts."
+            echo "pushed=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Blog: sync posts from Dev.to"
+          git push
+          echo "pushed=true" >> "$GITHUB_OUTPUT"
+
+      # Pushes made with GITHUB_TOKEN do not start the Pages build by themselves.
+      - name: Publish the site
+        if: steps.commit.outputs.pushed == 'true' && github.ref == 'refs/heads/main'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/${{ github.repository }}/pages/builds"
