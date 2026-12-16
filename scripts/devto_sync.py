@@ -404,8 +404,96 @@ def write_llms(posts):
         f.write(s)
 
 
+# ------------------------------------------------- canonical URLs on Dev.to
+def api_write(method, path, key, payload=None):
+    data = json.dumps(payload).encode() if payload is not None else None
+    req = urllib.request.Request(API + path, data=data, method=method, headers={
+        "User-Agent": "cdsecuritylab-blog-sync (+https://cdsecuritylab.com)",
+        "Accept": "application/vnd.forem.api-v1+json",
+        "Content-Type": "application/json",
+        "api-key": key,
+    })
+    for attempt in range(5):
+        try:
+            with urllib.request.urlopen(req, timeout=30) as r:
+                return json.load(r)
+        except urllib.error.HTTPError as e:
+            if e.code == 429 or e.code >= 500:
+                time.sleep(10 * (attempt + 1))
+                continue
+            raise RuntimeError(f"Dev.to said {e.code} for {method} {path}") from None
+    raise RuntimeError(f"Dev.to kept failing for {method} {path}")
+
+
+def with_canonical_front_matter(md, url):
+    """If the Markdown has front matter that sets canonical_url, Dev.to uses it
+    over the API field, so change it there too. Returns None when not needed."""
+    if not md.startswith("---"):
+        return None
+    end = md.find("\n---", 3)
+    if end < 0:
+        return None
+    fm, rest = md[:end], md[end:]
+    if not re.search(r"^canonical_url:", fm, flags=re.M):
+        return None
+    fm = re.sub(r"^canonical_url:.*$", f"canonical_url: {url}", fm, flags=re.M)
+    return fm + rest
+
+
+def set_canonicals():
+    """Point each copied post's Dev.to canonical_url at its blog page.
+
+    Needs DEVTO_API_KEY (a GitHub secret). Posts whose canonical already
+    points anywhere on cdsecuritylab.com are left alone."""
+    key = os.environ.get("DEVTO_API_KEY", "").strip()
+    if not key:
+        print("No DEVTO_API_KEY; skipping canonical URLs.")
+        return 0
+    with open(STATE_FILE, encoding="utf-8") as f:
+        state = {p["id"]: p for p in json.load(f)}
+    mine, page = [], 1
+    while True:
+        batch = api_write("GET", f"/articles/me/published?per_page=100&page={page}", key)
+        if not batch:
+            break
+        mine.extend(batch)
+        if len(batch) < 100:
+            break
+        page += 1
+    done = failed = 0
+    for a in mine:
+        post = state.get(a["id"])
+        if not post or not os.path.exists(os.path.join(BLOG_DIR, post["slug"] + ".html")):
+            continue
+        current = (a.get("canonical_url") or "").strip()
+        if current.startswith(SITE + "/"):
+            continue
+        target = f"{SITE}/blog/{post['slug']}"
+        article = {"canonical_url": target}
+        md = with_canonical_front_matter(a.get("body_markdown") or "", target)
+        if md is not None:
+            article["body_markdown"] = md
+        try:
+            res = api_write("PUT", f"/articles/{a['id']}", key, {"article": article})
+        except RuntimeError as e:
+            print(f"could not update {post['slug']}: {e}")
+            failed += 1
+            continue
+        if (res.get("canonical_url") or "").rstrip("/") == target:
+            done += 1
+            print(f"canonical -> {target} (was {current or 'Dev.to'})")
+        else:
+            failed += 1
+            print(f"Dev.to kept another canonical for {post['slug']}: {res.get('canonical_url')}")
+        time.sleep(4)  # stay well under Dev.to's write limit
+    print(f"{done} canonical URL(s) changed, {failed} failed.")
+    return 1 if failed else 0
+
+
 # ---------------------------------------------------------------- main
 def main():
+    if "--set-canonical" in sys.argv:
+        return set_canonicals()
     state = {}
     if os.path.exists(STATE_FILE):
         with open(STATE_FILE, encoding="utf-8") as f:
