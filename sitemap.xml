@@ -8,87 +8,90 @@
   <url><loc>https://cdsecuritylab.com/sentinel-threat-detection</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://cdsecuritylab.com/technical</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://cdsecuritylab.com/data-protection.html</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://cdsecuritylab.com/blog/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://cdsecuritylab.com/blog/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://cdsecuritylab.com/blog/m365-security-assessment-guide</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://cdsecuritylab.com/M365-Health-Check-Lab-Case-Study.pdf</loc></url>
   <url><loc>https://cdsecuritylab.com/Sample-Azure-Security-Health-Check-Report.pdf</loc></url>
-  <url><loc>https://cdsecuritylab.com/blog/topics/security-basics</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://cdsecuritylab.com/blog/topics/security-basics</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://cdsecuritylab.com/blog/topics/identity-and-data-protection</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://cdsecuritylab.com/blog/topics/defender-for-endpoint</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://cdsecuritylab.com/blog/topics/defender-for-cloud</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://cdsecuritylab.com/blog/topics/defender-for-cloud</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://cdsecuritylab.com/blog/topics/microsoft-sentinel</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://cdsecuritylab.com/blog/topics/attacks-explained</loc><lastmod>2026-12-06</lastmod></url>
-  <url><loc>https://cdsecuritylab.com/blog/topics/sc-500-exam-practice</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://cdsecuritylab.com/blog/topics/attacks-explained</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://cdsecuritylab.com/blog/topics/sc-500-exam-practice</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://cdsecuritylab.com/blog/topics/licensing-and-cost</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://cdsecuritylab.com/blog/topics/microsoft-ignite</loc><lastmod>2026-11-21</lastmod></url>
-  <url><loc>https://cdsecuritylab.com/blog/topics/devops-labs</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://cdsecuritylab.com/blog/topics/ai-and-coding</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://cdsecuritylab.com/blog/sign-in-from-another-country-at-3-am-how-to-read-the-alert</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://cdsecuritylab.com/blog/you-fixed-it-yesterday-defender-for-cloud-still-says-its-broken</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://cdsecuritylab.com/blog/remember-me-on-a-shared-pc-the-next-person-reads-your-mail</loc><lastmod>2026-12-14</lastmod></url>
-  <url><loc>https://cdsecuritylab.com/blog/mde-client-analyzer-find-out-why-a-sensor-is-unhealthy</loc><lastmod>2026-12-14</lastmod></url>
-  <url><loc>https://cdsecuritylab.com/blog/who-is-using-your-microsoft-account-check-in-60-seconds</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://cdsecuritylab.com/blog/account-locked-in-24-hours-email-spot-the-fake-in-10-seconds</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://cdsecuritylab.com/blog/boss-asking-for-gift-cards-by-email-it-is-not-your-boss</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://cdsecuritylab.com/blog/lost-phone-with-microsoft-authenticator-how-to-get-back-in</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://cdsecuritylab.com/blog/sc-500-practice-week-8-5-questions-other-peoples-front-doors</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://cdsecuritylab.com/blog/browser-extension-reading-your-email-the-permission-to-check</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://cdsecuritylab.com/blog/microsoft-support-phone-call-why-microsoft-never-calls-you</loc><lastmod>2026-12-08</lastmod></url>
-  <url><loc>https://cdsecuritylab.com/blog/qr-code-scam-a-sticker-that-steals-your-login</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://cdsecuritylab.com/blog/azure-monitor-agent-on-windows-11-through-intune-installed-but-no-heartbeat</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://cdsecuritylab.com/blog/fake-it-support-on-teams-the-message-that-takes-your-pc</loc><lastmod>2026-12-06</lastmod></url>
-  <url><loc>https://cdsecuritylab.com/blog/artex-explained-how-the-ai-attack-tool-works-and-3-fingerprints-it-leaves-in</loc><lastmod>2026-12-06</lastmod></url>
-  <url><loc>https://cdsecuritylab.com/blog/onedrive-anyone-with-the-link-who-can-open-your-file</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://cdsecuritylab.com/blog/microsoft-code-you-didnt-request-do-this-now</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://cdsecuritylab.com/blog/airport-usb-charging-is-juice-jacking-real</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://cdsecuritylab.com/blog/sc-500-practice-week-7-5-questions-when-the-bad-day-comes</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://cdsecuritylab.com/blog/ai-is-running-the-password-spray-now-here-is-how-it-looks-in-sentinel</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://cdsecuritylab.com/blog/virustotal-in-claude-check-a-file-hash-by-asking-googles-official-mcp-server</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://cdsecuritylab.com/blog/one-renamed-field-took-down-fraud-detection-at-2-am-avro-schema-registry-the</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://cdsecuritylab.com/blog/intune-says-onboarded-defender-says-can-be-onboarded-what-to-check-on-the-device</loc><lastmod>2026-11-30</lastmod></url>
-  <url><loc>https://cdsecuritylab.com/blog/a-brand-new-microsoft-365-tenant-failed-35-cisa-checks-here-are-the-6-fixes-i</loc><lastmod>2026-11-29</lastmod></url>
-  <url><loc>https://cdsecuritylab.com/blog/sc-500-deep-dive-3-private-storage-that-still-had-a-public-door</loc><lastmod>2026-11-28</lastmod></url>
-  <url><loc>https://cdsecuritylab.com/blog/nobody-knew-the-site-was-down-for-45-hours-prometheus-grafana-on-kubernetes-with</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://cdsecuritylab.com/blog/ai-can-write-code-5-things-you-still-need-to-learn</loc><lastmod>2026-11-26</lastmod></url>
-  <url><loc>https://cdsecuritylab.com/blog/sc-500-practice-week-6-5-questions-proof-not-promises</loc><lastmod>2026-11-26</lastmod></url>
-  <url><loc>https://cdsecuritylab.com/blog/ai-generated-code-it-runs-but-is-it-right</loc><lastmod>2026-11-25</lastmod></url>
-  <url><loc>https://cdsecuritylab.com/blog/soc-analyst-full-course-for-beginners-2026-siem-edr-mitre-automation</loc><lastmod>2026-11-24</lastmod></url>
-  <url><loc>https://cdsecuritylab.com/blog/ai-coding-for-beginners-why-anyone-can-build-an-app-now</loc><lastmod>2026-11-24</lastmod></url>
-  <url><loc>https://cdsecuritylab.com/blog/you-switched-on-defender-for-cloud-half-the-servers-never-showed-up</loc><lastmod>2026-11-24</lastmod></url>
-  <url><loc>https://cdsecuritylab.com/blog/a-defender-for-cloud-readiness-checklist-what-to-test-before-you-call-it-done</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://cdsecuritylab.com/blog/artex-ai-hacking-tool-why-security-stocks-jumped-3-microsoft-365-checks</loc><lastmod>2026-11-22</lastmod></url>
-  <url><loc>https://cdsecuritylab.com/blog/microsoft-ignite-2026-security-recap-6-changes-for-your-tenant</loc><lastmod>2026-11-21</lastmod></url>
-  <url><loc>https://cdsecuritylab.com/blog/the-database-was-wiped-and-a-ransom-note-left-behind-a-webapp-mongodb-on</loc><lastmod>2026-11-20</lastmod></url>
-  <url><loc>https://cdsecuritylab.com/blog/sc-500-practice-week-5-5-questions-secrets-you-no-longer-need</loc><lastmod>2026-11-19</lastmod></url>
-  <url><loc>https://cdsecuritylab.com/blog/ransomware-step-by-step-from-one-guessed-password-to-the-ransom-note-rebuilt-in</loc><lastmod>2026-11-18</lastmod></url>
-  <url><loc>https://cdsecuritylab.com/blog/sc-500-deep-dive-2-the-best-secret-is-the-one-you-never-had</loc><lastmod>2026-11-20</lastmod></url>
-  <url><loc>https://cdsecuritylab.com/blog/sentinel-says-connected-your-servers-are-silent</loc><lastmod>2026-11-17</lastmod></url>
-  <url><loc>https://cdsecuritylab.com/blog/the-servers-you-can-no-longer-patch-are-the-hardest-ones-to-protect-defender-for</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://cdsecuritylab.com/blog/your-2fa-isnt-safe-how-session-hijacking-pass-the-cookie-works-and-how-to-stop</loc><lastmod>2026-11-15</lastmod></url>
-  <url><loc>https://cdsecuritylab.com/blog/how-to-read-the-ignite-book-of-news-like-a-security-engineer</loc><lastmod>2026-11-14</lastmod></url>
-  <url><loc>https://cdsecuritylab.com/blog/microsoft-365-went-down-and-took-the-defender-portal-with-it-the-admin-checklist</loc><lastmod>2026-11-13</lastmod></url>
-  <url><loc>https://cdsecuritylab.com/blog/the-nightly-job-ran-twice-and-billed-412-customers-double-pick-the-right</loc><lastmod>2026-11-13</lastmod></url>
-  <url><loc>https://cdsecuritylab.com/blog/sc-500-practice-week-4-5-questions-the-doors-people-forget</loc><lastmod>2026-11-12</lastmod></url>
-  <url><loc>https://cdsecuritylab.com/blog/before-ignite-5-settings-to-check-in-your-microsoft-365-tenant</loc><lastmod>2026-11-11</lastmod></url>
-  <url><loc>https://cdsecuritylab.com/blog/hackers-turned-supermarket-fridges-into-ovens-how-it-worked-and-how-to-stop-it</loc><lastmod>2026-11-10</lastmod></url>
-  <url><loc>https://cdsecuritylab.com/blog/one-service-died-and-took-the-orders-with-it-kafka-akhq-in-one-docker-compose</loc><lastmod>2026-11-10</lastmod></url>
-  <url><loc>https://cdsecuritylab.com/blog/the-playbook-that-was-supposed-to-block-the-account-ran-zero-times</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://cdsecuritylab.com/blog/defender-says-not-onboarded-4-reasons-your-devices-arent-protected</loc><lastmod>2026-11-08</lastmod></url>
-  <url><loc>https://cdsecuritylab.com/blog/sc-500-deep-dive-1-your-contributors-can-read-your-key-vault-secrets</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://cdsecuritylab.com/blog/the-uploads-vanished-when-the-pod-restarted-kubernetes-networking-and-storage</loc><lastmod>2026-11-06</lastmod></url>
-  <url><loc>https://cdsecuritylab.com/blog/the-634b-binance-hack-started-with-a-job-interview-the-full-chain-and-4</loc><lastmod>2026-11-05</lastmod></url>
-  <url><loc>https://cdsecuritylab.com/blog/stop-buying-the-same-microsoft-365-license-for-everyone</loc><lastmod>2026-11-04</lastmod></url>
-  <url><loc>https://cdsecuritylab.com/blog/sentinel-showed-the-same-attack-twice-then-it-missed-the-next-one</loc><lastmod>2026-11-03</lastmod></url>
-  <url><loc>https://cdsecuritylab.com/blog/if-binance-ran-on-microsoft-4-locks-that-stop-a-63b-hack</loc><lastmod>2026-11-02</lastmod></url>
-  <url><loc>https://cdsecuritylab.com/blog/case-study-the-vip-list-nobody-updated</loc><lastmod>2026-11-02</lastmod></url>
-  <url><loc>https://cdsecuritylab.com/blog/copilot-showed-me-my-coworkers-files-it-wasnt-hacked</loc><lastmod>2026-11-01</lastmod></url>
-  <url><loc>https://cdsecuritylab.com/blog/microsoft-sentinel-bill-tripled-find-the-cause-in-5-steps</loc><lastmod>2026-10-31</lastmod></url>
-  <url><loc>https://cdsecuritylab.com/blog/nobody-knew-which-server-the-app-was-on-kubernetes-explained-with-an-apartment</loc><lastmod>2026-10-30</lastmod></url>
+  <url><loc>https://cdsecuritylab.com/blog/topics/microsoft-ignite</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://cdsecuritylab.com/blog/topics/devops-labs</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://cdsecuritylab.com/blog/topics/ai-and-coding</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://cdsecuritylab.com/blog/you-fixed-it-yesterday-defender-for-cloud-still-says-its-broken-5288214</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://cdsecuritylab.com/blog/sc-500-practice-week-9-5-questions-who-can-see-the-data</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://cdsecuritylab.com/blog/real-or-fake-microsoft-email-3-checks-in-10-seconds</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://cdsecuritylab.com/blog/sign-in-from-another-country-at-3-am-how-to-read-the-alert</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://cdsecuritylab.com/blog/you-fixed-it-yesterday-defender-for-cloud-still-says-its-broken</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://cdsecuritylab.com/blog/remember-me-on-a-shared-pc-the-next-person-reads-your-mail</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://cdsecuritylab.com/blog/mde-client-analyzer-find-out-why-a-sensor-is-unhealthy</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://cdsecuritylab.com/blog/who-is-using-your-microsoft-account-check-in-60-seconds</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://cdsecuritylab.com/blog/account-locked-in-24-hours-email-spot-the-fake-in-10-seconds</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://cdsecuritylab.com/blog/boss-asking-for-gift-cards-by-email-it-is-not-your-boss</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://cdsecuritylab.com/blog/lost-phone-with-microsoft-authenticator-how-to-get-back-in</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://cdsecuritylab.com/blog/sc-500-practice-week-8-5-questions-other-peoples-front-doors</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://cdsecuritylab.com/blog/browser-extension-reading-your-email-the-permission-to-check</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://cdsecuritylab.com/blog/microsoft-support-phone-call-why-microsoft-never-calls-you</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://cdsecuritylab.com/blog/qr-code-scam-a-sticker-that-steals-your-login</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://cdsecuritylab.com/blog/azure-monitor-agent-on-windows-11-through-intune-installed-but-no-heartbeat</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://cdsecuritylab.com/blog/fake-it-support-on-teams-the-message-that-takes-your-pc</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://cdsecuritylab.com/blog/artex-explained-how-the-ai-attack-tool-works-and-3-fingerprints-it-leaves-in</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://cdsecuritylab.com/blog/onedrive-anyone-with-the-link-who-can-open-your-file</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://cdsecuritylab.com/blog/microsoft-code-you-didnt-request-do-this-now</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://cdsecuritylab.com/blog/airport-usb-charging-is-juice-jacking-real</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://cdsecuritylab.com/blog/sc-500-practice-week-7-5-questions-when-the-bad-day-comes</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://cdsecuritylab.com/blog/ai-is-running-the-password-spray-now-here-is-how-it-looks-in-sentinel</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://cdsecuritylab.com/blog/virustotal-in-claude-check-a-file-hash-by-asking-googles-official-mcp-server</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://cdsecuritylab.com/blog/one-renamed-field-took-down-fraud-detection-at-2-am-avro-schema-registry-the</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://cdsecuritylab.com/blog/intune-says-onboarded-defender-says-can-be-onboarded-what-to-check-on-the-device</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://cdsecuritylab.com/blog/a-brand-new-microsoft-365-tenant-failed-35-cisa-checks-here-are-the-6-fixes-i</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://cdsecuritylab.com/blog/sc-500-deep-dive-3-private-storage-that-still-had-a-public-door</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://cdsecuritylab.com/blog/nobody-knew-the-site-was-down-for-45-hours-prometheus-grafana-on-kubernetes-with</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://cdsecuritylab.com/blog/ai-can-write-code-5-things-you-still-need-to-learn</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://cdsecuritylab.com/blog/sc-500-practice-week-6-5-questions-proof-not-promises</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://cdsecuritylab.com/blog/ai-generated-code-it-runs-but-is-it-right</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://cdsecuritylab.com/blog/soc-analyst-full-course-for-beginners-2026-siem-edr-mitre-automation</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://cdsecuritylab.com/blog/ai-coding-for-beginners-why-anyone-can-build-an-app-now</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://cdsecuritylab.com/blog/you-switched-on-defender-for-cloud-half-the-servers-never-showed-up</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://cdsecuritylab.com/blog/a-defender-for-cloud-readiness-checklist-what-to-test-before-you-call-it-done</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://cdsecuritylab.com/blog/artex-ai-hacking-tool-why-security-stocks-jumped-3-microsoft-365-checks</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://cdsecuritylab.com/blog/microsoft-ignite-2026-security-recap-6-changes-for-your-tenant</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://cdsecuritylab.com/blog/the-database-was-wiped-and-a-ransom-note-left-behind-a-webapp-mongodb-on</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://cdsecuritylab.com/blog/sc-500-practice-week-5-5-questions-secrets-you-no-longer-need</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://cdsecuritylab.com/blog/ransomware-step-by-step-from-one-guessed-password-to-the-ransom-note-rebuilt-in</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://cdsecuritylab.com/blog/sc-500-deep-dive-2-the-best-secret-is-the-one-you-never-had</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://cdsecuritylab.com/blog/sentinel-says-connected-your-servers-are-silent</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://cdsecuritylab.com/blog/the-servers-you-can-no-longer-patch-are-the-hardest-ones-to-protect-defender-for</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://cdsecuritylab.com/blog/your-2fa-isnt-safe-how-session-hijacking-pass-the-cookie-works-and-how-to-stop</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://cdsecuritylab.com/blog/how-to-read-the-ignite-book-of-news-like-a-security-engineer</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://cdsecuritylab.com/blog/microsoft-365-went-down-and-took-the-defender-portal-with-it-the-admin-checklist</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://cdsecuritylab.com/blog/the-nightly-job-ran-twice-and-billed-412-customers-double-pick-the-right</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://cdsecuritylab.com/blog/sc-500-practice-week-4-5-questions-the-doors-people-forget</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://cdsecuritylab.com/blog/before-ignite-5-settings-to-check-in-your-microsoft-365-tenant</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://cdsecuritylab.com/blog/hackers-turned-supermarket-fridges-into-ovens-how-it-worked-and-how-to-stop-it</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://cdsecuritylab.com/blog/one-service-died-and-took-the-orders-with-it-kafka-akhq-in-one-docker-compose</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://cdsecuritylab.com/blog/the-playbook-that-was-supposed-to-block-the-account-ran-zero-times</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://cdsecuritylab.com/blog/defender-says-not-onboarded-4-reasons-your-devices-arent-protected</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://cdsecuritylab.com/blog/sc-500-deep-dive-1-your-contributors-can-read-your-key-vault-secrets</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://cdsecuritylab.com/blog/the-uploads-vanished-when-the-pod-restarted-kubernetes-networking-and-storage</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://cdsecuritylab.com/blog/the-634b-binance-hack-started-with-a-job-interview-the-full-chain-and-4</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://cdsecuritylab.com/blog/stop-buying-the-same-microsoft-365-license-for-everyone</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://cdsecuritylab.com/blog/sentinel-showed-the-same-attack-twice-then-it-missed-the-next-one</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://cdsecuritylab.com/blog/if-binance-ran-on-microsoft-4-locks-that-stop-a-63b-hack</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://cdsecuritylab.com/blog/case-study-the-vip-list-nobody-updated</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://cdsecuritylab.com/blog/copilot-showed-me-my-coworkers-files-it-wasnt-hacked</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://cdsecuritylab.com/blog/microsoft-sentinel-bill-tripled-find-the-cause-in-5-steps</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://cdsecuritylab.com/blog/nobody-knew-which-server-the-app-was-on-kubernetes-explained-with-an-apartment</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://cdsecuritylab.com/blog/sc-500-practice-week-3-5-questions-ai-security-is-in</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://cdsecuritylab.com/blog/case-study-the-threat-intel-feed-that-never-expires-and-has-no-confidence</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://cdsecuritylab.com/blog/sentinel-pricing-why-the-bill-jumped</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://cdsecuritylab.com/blog/az-500-practice-week-2-6-questions</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://cdsecuritylab.com/blog/no-docker-desktop-wsl2-podman-on-windows-setup-and-the-errors-i-hit</loc><lastmod>2026-10-29</lastmod></url>
+  <url><loc>https://cdsecuritylab.com/blog/no-docker-desktop-wsl2-podman-on-windows-setup-and-the-errors-i-hit</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://cdsecuritylab.com/blog/case-study-we-patched-it-prove-it-remediation-evidence-in-defender-vulnerability</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://cdsecuritylab.com/blog/cef-and-syslog-to-sentinel-through-ama-connected-but-no-data</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://cdsecuritylab.com/blog/defender-for-cloud-in-one-page-plus-a-mock-case</loc><lastmod>2026-12-16</lastmod></url>
@@ -96,7 +99,7 @@
   <url><loc>https://cdsecuritylab.com/blog/conditional-access-rollout-lessons-learned-and-what-breaks-on-day-one</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://cdsecuritylab.com/blog/az-500-practice-week-1-4-questions</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://cdsecuritylab.com/blog/that-viral-microsoft-365-license-chart-has-mistakes-here-is-the-fixed-version</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://cdsecuritylab.com/blog/delete-a-container-lose-your-data-docker-volumes-in-10-minutes</loc><lastmod>2026-10-29</lastmod></url>
+  <url><loc>https://cdsecuritylab.com/blog/delete-a-container-lose-your-data-docker-volumes-in-10-minutes</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://cdsecuritylab.com/blog/defender-for-endpoint-day-4-advanced-hunting-and-fixing-portal-and-tvm-problems</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://cdsecuritylab.com/blog/defender-for-endpoint-day-3-device-timeline-inventory-and-vulnerability</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://cdsecuritylab.com/blog/defender-for-endpoint-licensing-and-permissions</loc><lastmod>2026-12-16</lastmod></url>
