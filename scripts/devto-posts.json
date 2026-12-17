@@ -82,8 +82,8 @@
   "title": "Delete a container, lose your data? Docker volumes in 10 minutes",
   "description": "Picture this. You spend an afternoon setting up a container, save a few files inside it, then clean...",
   "date": "2026-10-16",
-  "modified": "2026-10-29",
-  "edited_at": "2026-10-29T11:09:03Z",
+  "modified": "2026-12-16",
+  "edited_at": "2026-12-16T08:11:35Z",
   "minutes": 6,
   "tags": [
    "docker",
@@ -93,6 +93,7 @@
   ],
   "devto_url": "https://dev.to/cdsecuritylab/delete-a-container-lose-your-data-docker-volumes-in-10-minutes-5go4",
   "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2F.devto-only%2Fdevops-01-docker-volumes%2Fimages%2Fdevto-cover.png",
+  "published": "2026-10-16T01:10:50Z",
   "topic": "devops"
  },
  {
@@ -234,8 +235,8 @@
   "title": "No Docker Desktop? WSL2 + Podman on Windows: setup and the errors I hit",
   "description": "Two ways to run containers on Windows without Docker Desktop, plus every red error message I met on...",
   "date": "2026-10-24",
-  "modified": "2026-10-29",
-  "edited_at": "2026-10-29T11:08:32Z",
+  "modified": "2026-12-16",
+  "edited_at": "2026-12-16T08:11:31Z",
   "minutes": 8,
   "tags": [
    "wsl",
@@ -245,6 +246,7 @@
   ],
   "devto_url": "https://dev.to/cdsecuritylab/no-docker-desktop-wsl2-podman-on-windows-setup-and-the-errors-i-hit-1266",
   "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2F.devto-only%2Fdevops-02-wsl2-podman%2Fimages%2Fdevto-cover.png",
+  "published": "2026-10-24T01:08:16Z",
   "topic": "devops"
  },
  {
@@ -329,8 +331,8 @@
   "title": "Nobody knew which server the app was on. Kubernetes, explained with an apartment building",
   "description": "Sources: CD's devops wiki 03-kubernetes/01-ecosystem-simple-explanation.md, 02-full-overview.md and...",
   "date": "2026-10-30",
-  "modified": "2026-10-30",
-  "edited_at": "2026-10-30T01:09:18Z",
+  "modified": "2026-12-16",
+  "edited_at": "2026-12-16T08:11:26Z",
   "minutes": 10,
   "tags": [
    "devops",
@@ -340,6 +342,7 @@
   ],
   "devto_url": "https://dev.to/cdsecuritylab/nobody-knew-which-server-the-app-was-on-kubernetes-explained-with-an-apartment-building-204e",
   "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2F.devto-only%2Fdevops-06-kubernetes-explained-simply%2Fimages%2Fdevto-cover.png",
+  "published": "2026-10-30T01:09:18Z",
   "topic": "devops"
  },
  {
@@ -348,8 +351,8 @@
   "title": "Microsoft Sentinel Bill Tripled? Find the Cause in 5 Steps",
   "description": "Your Microsoft Sentinel bill tripled and the team says nothing changed. Someone did change...",
   "date": "2026-10-31",
-  "modified": "2026-10-31",
-  "edited_at": "2026-10-31T04:49:29Z",
+  "modified": "2026-12-16",
+  "edited_at": "2026-12-16T08:11:22Z",
   "minutes": 3,
   "tags": [
    "microsoft",
@@ -359,6 +362,7 @@
   ],
   "devto_url": "https://dev.to/cdsecuritylab/microsoft-sentinel-bill-tripled-find-the-cause-in-5-steps-2ldo",
   "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F36wwg3992frbb7vgdygg.png",
+  "published": "2026-10-31T01:09:31Z",
   "topic": "sentinel"
  },
  {
@@ -367,8 +371,8 @@
   "title": "Copilot Showed Me My Coworker's Files (It Wasn't Hacked)",
   "description": "In the first week of a Microsoft 365 Copilot trial, a normal question returned a summary of...",
   "date": "2026-11-01",
-  "modified": "2026-11-01",
-  "edited_at": "2026-11-01T01:10:25Z",
+  "modified": "2026-12-16",
+  "edited_at": "2026-12-16T08:11:17Z",
   "minutes": 2,
   "tags": [
    "microsoft",
@@ -378,6 +382,7 @@
   ],
   "devto_url": "https://dev.to/cdsecuritylab/copilot-showed-me-my-coworkers-files-it-wasnt-hacked-29an",
   "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Frsc8nvm5pg54xpdt9w6g.png",
+  "published": "2026-11-01T01:10:25Z",
   "topic": "identity"
  },
  {
@@ -386,8 +391,8 @@
   "title": "Case study: the VIP list nobody updated",
   "description": "Source: CD's readiness notes Sentinel-Readiness/Watchlist.md (VIP travellers allowlist,...",
   "date": "2026-11-02",
-  "modified": "2026-11-02",
-  "edited_at": "2026-11-02T01:09:16Z",
+  "modified": "2026-12-16",
+  "edited_at": "2026-12-16T08:11:09Z",
   "minutes": 10,
   "tags": [
    "azure",
@@ -397,6 +402,7 @@
   ],
   "devto_url": "https://dev.to/cdsecuritylab/case-study-the-vip-list-nobody-updated-45ii",
   "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2Fsentinel%2Fcase-studies%2Fsen-case-02-vip-watchlist-nobody-updated%2Fimages%2Fdevto-cover.png",
+  "published": "2026-11-02T01:09:16Z",
   "topic": "sentinel"
  },
  {
@@ -405,8 +411,8 @@
   "title": "If Binance Ran on Microsoft: 4 Locks That Stop a $6.3B Hack",
   "description": "Binance's first findings point to one hacked DevOps laptop and about 6.3 billion dollars...",
   "date": "2026-11-02",
-  "modified": "2026-11-02",
-  "edited_at": "2026-11-02T01:10:00Z",
+  "modified": "2026-12-16",
+  "edited_at": "2026-12-16T08:11:05Z",
   "minutes": 3,
   "tags": [
    "security",
@@ -416,6 +422,7 @@
   ],
   "devto_url": "https://dev.to/cdsecuritylab/if-binance-ran-on-microsoft-4-locks-that-stop-a-63b-hack-3d9m",
   "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fhdbo2tn0fa0j2xee1mwd.png",
+  "published": "2026-11-02T01:10:00Z",
   "topic": "threats"
  },
  {
@@ -424,8 +431,8 @@
   "title": "Sentinel showed the same attack twice. Then it missed the next one.",
   "description": "Source: CD's readiness notes Sentinel-Readiness/Data Connector - M365D.md (free vs paid tables,...",
   "date": "2026-11-03",
-  "modified": "2026-11-03",
-  "edited_at": "2026-11-03T01:09:57Z",
+  "modified": "2026-12-16",
+  "edited_at": "2026-12-16T08:11:00Z",
   "minutes": 11,
   "tags": [
    "azure",
@@ -435,6 +442,7 @@
   ],
   "devto_url": "https://dev.to/cdsecuritylab/sentinel-showed-the-same-attack-twice-then-it-missed-the-next-one-4p56",
   "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2Fsentinel%2Fsen-04-xdr-connector-duplicate-missing-incidents%2Fimages%2Fdevto-cover.png",
+  "published": "2026-11-03T01:09:57Z",
   "topic": "sentinel"
  },
  {
@@ -443,8 +451,8 @@
   "title": "Stop Buying the Same Microsoft 365 License for Everyone",
   "description": "Many companies pick one Microsoft 365 plan when they are small and every new hire gets it by...",
   "date": "2026-11-04",
-  "modified": "2026-11-04",
-  "edited_at": "2026-11-04T01:10:37Z",
+  "modified": "2026-12-16",
+  "edited_at": "2026-12-16T08:10:56Z",
   "minutes": 2,
   "tags": [
    "microsoft",
@@ -454,6 +462,7 @@
   ],
   "devto_url": "https://dev.to/cdsecuritylab/stop-buying-the-same-microsoft-365-license-for-everyone-2npa",
   "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ftuimwy01cx8qmy0ifuec.png",
+  "published": "2026-11-04T01:10:37Z",
   "topic": "licensing"
  },
  {
@@ -462,8 +471,8 @@
   "title": "The $6.34B Binance Hack Started With a Job Interview: The Full Chain and 4 Microsoft Locks",
   "description": "The $6.34B Binance Hack Started With a Job Interview: The Full Chain and 4 Microsoft...",
   "date": "2026-11-05",
-  "modified": "2026-11-05",
-  "edited_at": "2026-11-05T03:03:59Z",
+  "modified": "2026-12-16",
+  "edited_at": "2026-12-16T08:10:51Z",
   "minutes": 7,
   "tags": [
    "security",
@@ -473,6 +482,7 @@
   ],
   "devto_url": "https://dev.to/cdsecuritylab/the-634b-binance-hack-started-with-a-job-interview-the-full-chain-and-4-microsoft-locks-4kg5",
   "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2Fidentity-data-protection%2Fcase-studies%2Fcase-03-binance-breach-rebuilt%2Fimages%2F01-mpc-wallet.png",
+  "published": "2026-11-05T02:58:03Z",
   "topic": "threats"
  },
  {
@@ -481,8 +491,8 @@
   "title": "The uploads vanished when the pod restarted. Kubernetes networking and storage: what actually breaks",
   "description": "Sources: CD's devops wiki 03-kubernetes/03-network-fundamentals.md, 04-storage-fundamentals.md and...",
   "date": "2026-11-06",
-  "modified": "2026-11-06",
-  "edited_at": "2026-11-06T01:09:48Z",
+  "modified": "2026-12-16",
+  "edited_at": "2026-12-16T08:10:47Z",
   "minutes": 10,
   "tags": [
    "devops",
@@ -492,6 +502,7 @@
   ],
   "devto_url": "https://dev.to/cdsecuritylab/the-uploads-vanished-when-the-pod-restarted-kubernetes-networking-and-storage-what-actually-breaks-19a0",
   "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2F.devto-only%2Fdevops-07-k8s-networking-storage-breaks%2Fimages%2Fdevto-cover.png",
+  "published": "2026-11-06T01:09:48Z",
   "topic": "devops"
  },
  {
@@ -500,8 +511,8 @@
   "title": "SC-500 deep dive #1: your Contributors can read your Key Vault secrets",
   "description": "Every Thursday I post SC-500 practice questions. Every Saturday, from this week, I take one exam...",
   "date": "2026-11-07",
-  "modified": "2026-11-07",
-  "edited_at": "2026-11-07T01:15:05Z",
+  "modified": "2026-12-16",
+  "edited_at": "2026-12-16T08:10:41Z",
   "minutes": 6,
   "tags": [
    "azure",
@@ -511,6 +522,7 @@
   ],
   "devto_url": "https://dev.to/cdsecuritylab/sc-500-deep-dive-1-your-contributors-can-read-your-key-vault-secrets-536k",
   "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2Faz-500%2Fsc500-deep-dive-01-key-vault-access%2Fimages%2Fdevto-cover.png",
+  "published": "2026-11-07T01:15:05Z",
   "topic": "exam"
  },
  {
@@ -519,8 +531,8 @@
   "title": "Defender Says \"Not Onboarded\"? 4 Reasons Your Devices Aren't Protected",
   "description": "In my lab, Defender was paid for on 50 devices, but 20 of them were not protected and no...",
   "date": "2026-11-08",
-  "modified": "2026-11-08",
-  "edited_at": "2026-11-08T01:10:07Z",
+  "modified": "2026-12-16",
+  "edited_at": "2026-12-16T08:10:36Z",
   "minutes": 2,
   "tags": [
    "microsoft",
@@ -530,6 +542,7 @@
   ],
   "devto_url": "https://dev.to/cdsecuritylab/defender-says-not-onboarded-4-reasons-your-devices-arent-protected-bjp",
   "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fktgdj6lz4mjpn01ck90s.png",
+  "published": "2026-11-08T01:10:07Z",
   "topic": "endpoint"
  },
  {
@@ -538,8 +551,8 @@
   "title": "The playbook that was supposed to block the account ran zero times",
   "description": "Source: CD's readiness notes Sentinel-Readiness/Analytics rule.md (the Automation / SOAR notes: lab...",
   "date": "2026-11-09",
-  "modified": "2026-11-09",
-  "edited_at": "2026-11-09T01:09:26Z",
+  "modified": "2026-12-16",
+  "edited_at": "2026-12-16T08:10:31Z",
   "minutes": 12,
   "tags": [
    "azure",
@@ -549,6 +562,7 @@
   ],
   "devto_url": "https://dev.to/cdsecuritylab/the-playbook-that-was-supposed-to-block-the-account-ran-zero-times-4a25",
   "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2Fsentinel%2Fsen-05-playbook-never-ran%2Fimages%2Fdevto-cover.png",
+  "published": "2026-11-09T01:09:26Z",
   "topic": "sentinel"
  },
  {
@@ -557,8 +571,8 @@
   "title": "One service died and took the orders with it. Kafka + AKHQ in one Docker Compose file",
   "description": "Sources: CD's devops wiki 02-kafka-rabbitmq/01-kafka-overview.md and...",
   "date": "2026-11-10",
-  "modified": "2026-11-10",
-  "edited_at": "2026-11-10T01:09:58Z",
+  "modified": "2026-12-16",
+  "edited_at": "2026-12-16T08:10:26Z",
   "minutes": 7,
   "tags": [
    "devops",
@@ -568,6 +582,7 @@
   ],
   "devto_url": "https://dev.to/cdsecuritylab/one-service-died-and-took-the-orders-with-it-kafka-akhq-in-one-docker-compose-file-6ec",
   "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2F.devto-only%2Fdevops-03-kafka-akhq-compose%2Fimages%2Fdevto-cover.png",
+  "published": "2026-11-10T01:09:58Z",
   "topic": "devops"
  },
  {
@@ -576,8 +591,8 @@
   "title": "Hackers Turned Supermarket Fridges Into Ovens: How It Worked and How to Stop It",
   "description": "In October 2026, fridges and freezers in hundreds of French supermarkets heated up to 50°C in...",
   "date": "2026-11-10",
-  "modified": "2026-11-10",
-  "edited_at": "2026-11-10T13:09:59Z",
+  "modified": "2026-12-16",
+  "edited_at": "2026-12-16T08:10:21Z",
   "minutes": 8,
   "tags": [
    "security",
@@ -587,6 +602,7 @@
   ],
   "devto_url": "https://dev.to/cdsecuritylab/hackers-turned-supermarket-fridges-into-ovens-how-it-worked-and-how-to-stop-it-5a75",
   "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F6nk0k6nz6beixnsomvcl.png",
+  "published": "2026-11-10T13:09:59Z",
   "topic": "threats"
  },
  {
@@ -595,8 +611,8 @@
   "title": "Before Ignite: 5 settings to check in your Microsoft 365 tenant",
   "description": "Microsoft Ignite runs 17 to 20 November. In that one week Microsoft announces most of the year's...",
   "date": "2026-11-11",
-  "modified": "2026-11-11",
-  "edited_at": "2026-11-11T01:09:34Z",
+  "modified": "2026-12-16",
+  "edited_at": "2026-12-16T08:10:17Z",
   "minutes": 9,
   "tags": [
    "microsoft",
@@ -606,6 +622,7 @@
   ],
   "devto_url": "https://dev.to/cdsecuritylab/before-ignite-5-settings-to-check-in-your-microsoft-365-tenant-2l0i",
   "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2Fmicrosoft-ignite%2Fignite-01-five-settings-before-ignite%2Fimages%2Fdevto-cover.png",
+  "published": "2026-11-11T01:09:34Z",
   "topic": "ignite"
  },
  {
@@ -614,8 +631,8 @@
   "title": "SC-500 practice, week 4: 5 questions (the doors people forget)",
   "description": "This week is about the doors people forget to lock: Azure CLI next to the portal, guests who stayed...",
   "date": "2026-11-12",
-  "modified": "2026-11-12",
-  "edited_at": "2026-11-12T02:04:00Z",
+  "modified": "2026-12-16",
+  "edited_at": "2026-12-16T08:10:12Z",
   "minutes": 11,
   "tags": [
    "azure",
@@ -625,6 +642,7 @@
   ],
   "devto_url": "https://dev.to/cdsecuritylab/sc-500-practice-week-4-5-questions-the-doors-people-forget-hja",
   "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2Faz-500%2Fweekly-04%2Fimages%2Fdevto-cover.png",
+  "published": "2026-11-12T02:04:00Z",
   "topic": "exam"
  },
  {
@@ -633,8 +651,8 @@
   "title": "The nightly job ran twice and billed 412 customers double. Pick the right Kubernetes workload for the job",
   "description": "Sources: CD's devops wiki 03-kubernetes/05-workloads.md (lesson 3: Pod, ReplicaSet, Deployment,...",
   "date": "2026-11-13",
-  "modified": "2026-11-13",
-  "edited_at": "2026-11-13T01:10:11Z",
+  "modified": "2026-12-16",
+  "edited_at": "2026-12-16T08:10:06Z",
   "minutes": 10,
   "tags": [
    "devops",
@@ -644,6 +662,7 @@
   ],
   "devto_url": "https://dev.to/cdsecuritylab/the-nightly-job-ran-twice-and-billed-412-customers-double-pick-the-right-kubernetes-workload-for-3jmi",
   "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2F.devto-only%2Fdevops-08-k8s-workloads-right-kind%2Fimages%2Fdevto-cover.png",
+  "published": "2026-11-13T01:10:11Z",
   "topic": "devops"
  },
  {
@@ -652,8 +671,8 @@
   "title": "Microsoft 365 went down (and took the Defender portal with it): the admin checklist for the next outage",
   "description": "On November 12–13, 2026, Microsoft 365 had one of its biggest outages of the year. Outlook,...",
   "date": "2026-11-13",
-  "modified": "2026-11-13",
-  "edited_at": "2026-11-13T04:38:33Z",
+  "modified": "2026-12-16",
+  "edited_at": "2026-12-16T08:10:02Z",
   "minutes": 4,
   "tags": [
    "microsoft",
@@ -663,6 +682,7 @@
   ],
   "devto_url": "https://dev.to/cdsecuritylab/microsoft-365-went-down-and-took-the-defender-portal-with-it-the-admin-checklist-for-the-next-a1h",
   "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fw28sn4balycop46gkri0.png",
+  "published": "2026-11-13T04:38:33Z",
   "topic": "threats"
  },
  {
@@ -671,8 +691,8 @@
   "title": "How to read the Ignite Book of News like a security engineer",
   "description": "On the morning after the Ignite keynote the Book of News appears: one web page, usually well over a...",
   "date": "2026-11-14",
-  "modified": "2026-11-14",
-  "edited_at": "2026-11-14T01:09:43Z",
+  "modified": "2026-12-16",
+  "edited_at": "2026-12-16T08:09:57Z",
   "minutes": 8,
   "tags": [
    "microsoft",
@@ -682,6 +702,7 @@
   ],
   "devto_url": "https://dev.to/cdsecuritylab/how-to-read-the-ignite-book-of-news-like-a-security-engineer-47ag",
   "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2Fmicrosoft-ignite%2Fignite-02-read-book-of-news%2Fimages%2Fdevto-cover.png",
+  "published": "2026-11-14T01:09:43Z",
   "topic": "ignite"
  },
  {
@@ -690,8 +711,8 @@
   "title": "Your 2FA isn't safe: how session hijacking (pass-the-cookie) works and how to stop it",
   "description": "Your account has a strong password. It has 2FA turned on. And an attacker can still walk...",
   "date": "2026-11-15",
-  "modified": "2026-11-15",
-  "edited_at": "2026-11-15T13:27:15Z",
+  "modified": "2026-12-16",
+  "edited_at": "2026-12-16T08:09:52Z",
   "minutes": 4,
   "tags": [
    "security",
@@ -701,6 +722,7 @@
   ],
   "devto_url": "https://dev.to/cdsecuritylab/your-2fa-isnt-safe-how-session-hijacking-pass-the-cookie-works-and-how-to-stop-it-mab",
   "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fv2r5jkisk0bgzrjhyg6b.png",
+  "published": "2026-11-15T13:27:15Z",
   "topic": "identity"
  },
  {
@@ -709,8 +731,8 @@
   "title": "The servers you can no longer patch are the hardest ones to protect. Defender for Endpoint on Server 2012 R2 and 2016.",
   "description": "Source: CD's readiness notes MDE-Readiness/Day 8- GPO + unifiedmma.md (MMA on Windows 7 / 8.1 / 2008...",
   "date": "2026-11-16",
-  "modified": "2026-11-16",
-  "edited_at": "2026-11-16T01:11:14Z",
+  "modified": "2026-12-16",
+  "edited_at": "2026-12-16T08:09:48Z",
   "minutes": 13,
   "tags": [
    "azure",
@@ -720,6 +742,7 @@
   ],
   "devto_url": "https://dev.to/cdsecuritylab/the-servers-you-can-no-longer-patch-are-the-hardest-ones-to-protect-defender-for-endpoint-on-4km2",
   "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2Fdefender-for-endpoint%2Fmde-08-old-servers-onboarding%2Fimages%2Fdevto-cover.png",
+  "published": "2026-11-16T01:11:14Z",
   "topic": "endpoint"
  },
  {
@@ -728,8 +751,8 @@
   "title": "Sentinel says \"Connected\". Your servers are silent.",
   "description": "Sources: CD's readiness notes Sentinel-Readiness/Data Connector - Overview.md and Data Connector -...",
   "date": "2026-11-17",
-  "modified": "2026-11-17",
-  "edited_at": "2026-11-17T01:09:44Z",
+  "modified": "2026-12-16",
+  "edited_at": "2026-12-16T08:09:43Z",
   "minutes": 8,
   "tags": [
    "azure",
@@ -739,6 +762,7 @@
   ],
   "devto_url": "https://dev.to/cdsecuritylab/sentinel-says-connected-your-servers-are-silent-4cbf",
   "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2Fsentinel%2Ftroubleshooting%2Fts-07-connector-connected-no-data%2Fimages%2Fdevto-cover.png",
+  "published": "2026-11-17T01:09:44Z",
   "topic": "sentinel"
  },
  {
@@ -747,8 +771,8 @@
   "title": "SC-500 deep dive #2: the best secret is the one you never had",
   "description": "Every Thursday I post SC-500 practice questions. Every Saturday I take one exam topic and go deep:...",
   "date": "2026-11-18",
-  "modified": "2026-11-20",
-  "edited_at": "2026-11-20T03:29:20Z",
+  "modified": "2026-12-16",
+  "edited_at": "2026-12-16T08:09:38Z",
   "minutes": 7,
   "tags": [
    "azure",
@@ -758,6 +782,7 @@
   ],
   "devto_url": "https://dev.to/cdsecuritylab/sc-500-deep-dive-2-the-best-secret-is-the-one-you-never-had-3ol3",
   "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2Faz-500%2Fsc500-deep-dive-02-managed-identity%2Fimages%2Fdevto-cover.png",
+  "published": "2026-11-18T02:21:41Z",
   "topic": "exam"
  },
  {
@@ -766,8 +791,8 @@
   "title": "Ransomware, Step by Step: From One Guessed Password to the Ransom Note (rebuilt in a lab)",
   "description": "Ransomware is not one click and \"boom\". It is five steps that usually play out over a week,...",
   "date": "2026-11-18",
-  "modified": "2026-11-18",
-  "edited_at": "2026-11-18T12:02:46Z",
+  "modified": "2026-12-16",
+  "edited_at": "2026-12-16T08:09:34Z",
   "minutes": 4,
   "tags": [
    "security",
@@ -777,6 +802,7 @@
   ],
   "devto_url": "https://dev.to/cdsecuritylab/ransomware-step-by-step-from-one-guessed-password-to-the-ransom-note-rebuilt-in-a-lab-2epg",
   "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fha8toguojkn0xjthn8nr.png",
+  "published": "2026-11-18T12:02:46Z",
   "topic": "threats"
  },
  {
@@ -785,8 +811,8 @@
   "title": "SC-500 practice, week 5: 5 questions (secrets you no longer need)",
   "description": "This week: a pipeline that deploys to Azure without a stored secret, a firewall that can finally see...",
   "date": "2026-11-19",
-  "modified": "2026-11-19",
-  "edited_at": "2026-11-19T01:09:55Z",
+  "modified": "2026-12-16",
+  "edited_at": "2026-12-16T08:09:29Z",
   "minutes": 10,
   "tags": [
    "azure",
@@ -796,6 +822,7 @@
   ],
   "devto_url": "https://dev.to/cdsecuritylab/sc-500-practice-week-5-5-questions-secrets-you-no-longer-need-8b9",
   "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2Faz-500%2Fweekly-05%2Fimages%2Fdevto-cover.png",
+  "published": "2026-11-19T01:09:55Z",
   "topic": "exam"
  },
  {
@@ -804,8 +831,8 @@
   "title": "The database was wiped and a ransom note left behind. A WebApp + MongoDB on Kubernetes, done so that cannot happen",
   "description": "Sources: CD's devops wiki 03-kubernetes/08-lab-webapp-mongodb.md (minikube, 4 YAML files: ConfigMap,...",
   "date": "2026-11-20",
-  "modified": "2026-11-20",
-  "edited_at": "2026-11-20T01:10:19Z",
+  "modified": "2026-12-16",
+  "edited_at": "2026-12-16T08:09:24Z",
   "minutes": 11,
   "tags": [
    "devops",
@@ -815,6 +842,7 @@
   ],
   "devto_url": "https://dev.to/cdsecuritylab/the-database-was-wiped-and-a-ransom-note-left-behind-a-webapp-mongodb-on-kubernetes-done-so-1h34",
   "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2F.devto-only%2Fdevops-09-webapp-mongodb-secrets-exposed%2Fimages%2Fdevto-cover.png",
+  "published": "2026-11-20T01:10:19Z",
   "topic": "devops"
  },
  {
@@ -823,8 +851,8 @@
   "title": "Microsoft Ignite 2026 Security Recap: 6 Changes for Your Tenant",
   "description": "Microsoft just gave your SOC a deadline: Microsoft Sentinel in the Azure portal is no longer...",
   "date": "2026-11-21",
-  "modified": "2026-11-21",
-  "edited_at": "2026-11-21T04:08:49Z",
+  "modified": "2026-12-16",
+  "edited_at": "2026-12-16T08:09:20Z",
   "minutes": 4,
   "tags": [
    "security",
@@ -834,6 +862,7 @@
   ],
   "devto_url": "https://dev.to/cdsecuritylab/microsoft-ignite-2026-security-recap-6-changes-for-your-tenant-2a5h",
   "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F2qscpk0mn73bphbne763.png",
+  "published": "2026-11-21T04:08:49Z",
   "topic": "ignite"
  },
  {
@@ -842,8 +871,8 @@
   "title": "ARTEX AI Hacking Tool: Why Security Stocks Jumped + 3 Microsoft 365 Checks",
   "description": "In February 2026, one AI tool knocked cybersecurity stocks down. Investors thought AI would...",
   "date": "2026-11-22",
-  "modified": "2026-11-22",
-  "edited_at": "2026-11-22T01:10:09Z",
+  "modified": "2026-12-16",
+  "edited_at": "2026-12-16T08:09:12Z",
   "minutes": 12,
   "tags": [
    "security",
@@ -853,6 +882,7 @@
   ],
   "devto_url": "https://dev.to/cdsecuritylab/artex-ai-hacking-tool-why-security-stocks-jumped-3-microsoft-365-checks-1a6p",
   "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fulbai3dz245kkr5cyzrl.png",
+  "published": "2026-11-22T01:10:09Z",
   "topic": "threats"
  },
  {
@@ -861,8 +891,8 @@
   "title": "A Defender for Cloud readiness checklist: what to test before you call it done",
   "description": "My Defender for Cloud readiness notes, turned into a checklist and checked against Microsoft Learn...",
   "date": "2026-11-23",
-  "modified": "2026-11-23",
-  "edited_at": "2026-11-23T01:10:02Z",
+  "modified": "2026-12-16",
+  "edited_at": "2026-12-16T08:09:07Z",
   "minutes": 9,
   "tags": [
    "azure",
@@ -872,6 +902,7 @@
   ],
   "devto_url": "https://dev.to/cdsecuritylab/a-defender-for-cloud-readiness-checklist-what-to-test-before-you-call-it-done-549e",
   "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2Fdefender-for-cloud%2Ftroubleshooting%2Fmdc-15-readiness-checklist%2Fimages%2Fdevto-cover.png",
+  "published": "2026-11-23T01:10:02Z",
   "topic": "cloud"
  },
  {
@@ -880,8 +911,8 @@
   "title": "You switched on Defender for Cloud. Half the servers never showed up.",
   "description": "Source: CD's readiness notes MDC-Readiness/Week One/Onboarding.md (auto-provisioning, MMA vs AMA,...",
   "date": "2026-11-24",
-  "modified": "2026-11-24",
-  "edited_at": "2026-11-24T01:10:12Z",
+  "modified": "2026-12-16",
+  "edited_at": "2026-12-16T08:09:03Z",
   "minutes": 10,
   "tags": [
    "azure",
@@ -891,6 +922,7 @@
   ],
   "devto_url": "https://dev.to/cdsecuritylab/you-switched-on-defender-for-cloud-half-the-servers-never-showed-up-518o",
   "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2Fdefender-for-cloud%2Fmdc-16-onboard-half-servers-missing%2Fimages%2Fdevto-cover.png",
+  "published": "2026-11-24T01:10:12Z",
   "topic": "cloud"
  },
  {
@@ -899,8 +931,8 @@
   "title": "AI Coding for Beginners: Why Anyone Can Build an App Now",
   "description": "A business student built her own shop website last week. No developer, no coding class. A...",
   "date": "2026-11-24",
-  "modified": "2026-11-24",
-  "edited_at": "2026-11-24T13:09:54Z",
+  "modified": "2026-12-16",
+  "edited_at": "2026-12-16T08:08:57Z",
   "minutes": 5,
   "tags": [
    "ai",
@@ -910,6 +942,7 @@
   ],
   "devto_url": "https://dev.to/cdsecuritylab/ai-coding-for-beginners-why-anyone-can-build-an-app-now-4idb",
   "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fa1mdegl3fpvz5kaaf907.png",
+  "published": "2026-11-24T13:09:54Z",
   "topic": "ai"
  },
  {
@@ -918,8 +951,8 @@
   "title": "SOC Analyst Full Course for Beginners (2026): SIEM, EDR, MITRE, Automation",
   "description": "A SOC analyst does one job: find the one bad line in millions of logs. This is the whole path...",
   "date": "2026-11-24",
-  "modified": "2026-11-24",
-  "edited_at": "2026-11-24T17:58:27Z",
+  "modified": "2026-12-16",
+  "edited_at": "2026-12-16T08:08:53Z",
   "minutes": 11,
   "tags": [
    "security",
@@ -929,6 +962,7 @@
   ],
   "devto_url": "https://dev.to/cdsecuritylab/soc-analyst-full-course-for-beginners-2026-siem-edr-mitre-automation-1il3",
   "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F54w6tad9oomsdbggje9u.png",
+  "published": "2026-11-24T17:40:01Z",
   "topic": "threats"
  },
  {
@@ -937,8 +971,8 @@
   "title": "AI-Generated Code: It Runs, But Is It Right?",
   "description": "AI wrote the code. It runs. And it is wrong.  This happens a lot, and it is the part of AI...",
   "date": "2026-11-25",
-  "modified": "2026-11-25",
-  "edited_at": "2026-11-25T13:10:12Z",
+  "modified": "2026-12-16",
+  "edited_at": "2026-12-16T08:08:48Z",
   "minutes": 5,
   "tags": [
    "ai",
@@ -948,6 +982,7 @@
   ],
   "devto_url": "https://dev.to/cdsecuritylab/ai-generated-code-it-runs-but-is-it-right-1jo9",
   "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdjg0fi4oubp7fsbez3kz.png",
+  "published": "2026-11-25T13:10:12Z",
   "topic": "ai"
  },
  {
@@ -956,8 +991,8 @@
   "title": "SC-500 practice, week 6: 5 questions (proof, not promises)",
   "description": "This week: admins who need a sign-in that phishing cannot steal, network logs that are about to stop,...",
   "date": "2026-11-26",
-  "modified": "2026-11-26",
-  "edited_at": "2026-11-26T01:10:24Z",
+  "modified": "2026-12-16",
+  "edited_at": "2026-12-16T08:08:44Z",
   "minutes": 10,
   "tags": [
    "azure",
@@ -967,6 +1002,7 @@
   ],
   "devto_url": "https://dev.to/cdsecuritylab/sc-500-practice-week-6-5-questions-proof-not-promises-3j8e",
   "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2Faz-500%2Fweekly-06%2Fimages%2Fdevto-cover.png",
+  "published": "2026-11-26T01:10:24Z",
   "topic": "exam"
  },
  {
@@ -975,8 +1011,8 @@
   "title": "AI Can Write Code: 5 Things You Still Need to Learn",
   "description": "AI can write code for you now. But you still need to understand how software works, because...",
   "date": "2026-11-26",
-  "modified": "2026-11-26",
-  "edited_at": "2026-11-26T13:09:00Z",
+  "modified": "2026-12-16",
+  "edited_at": "2026-12-16T08:08:39Z",
   "minutes": 5,
   "tags": [
    "ai",
@@ -986,6 +1022,7 @@
   ],
   "devto_url": "https://dev.to/cdsecuritylab/ai-can-write-code-5-things-you-still-need-to-learn-27f9",
   "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F7r2aj7hi4ppyoddn0ell.png",
+  "published": "2026-11-26T13:09:00Z",
   "topic": "ai"
  },
  {
@@ -994,8 +1031,8 @@
   "title": "Nobody knew the site was down for 4.5 hours. Prometheus + Grafana on Kubernetes with one Helm chart",
   "description": "Sources: CD's devops wiki 03-kubernetes/09-lab-prometheus-grafana-helm.md (Helm, Prometheus chart,...",
   "date": "2026-11-27",
-  "modified": "2026-11-27",
-  "edited_at": "2026-11-27T01:10:44Z",
+  "modified": "2026-12-16",
+  "edited_at": "2026-12-16T08:08:35Z",
   "minutes": 11,
   "tags": [
    "devops",
@@ -1005,6 +1042,7 @@
   ],
   "devto_url": "https://dev.to/cdsecuritylab/nobody-knew-the-site-was-down-for-45-hours-prometheus-grafana-on-kubernetes-with-one-helm-chart-27nl",
   "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2F.devto-only%2Fdevops-10-prometheus-grafana-helm-nobody-knew%2Fimages%2Fdevto-cover.png",
+  "published": "2026-11-27T01:10:44Z",
   "topic": "devops"
  },
  {
@@ -1013,8 +1051,8 @@
   "title": "SC-500 deep dive #3: \"private\" storage that still had a public door",
   "description": "Every Thursday I post SC-500 practice questions. Every Saturday I take one exam topic and go deep:...",
   "date": "2026-11-28",
-  "modified": "2026-11-28",
-  "edited_at": "2026-11-28T01:09:58Z",
+  "modified": "2026-12-16",
+  "edited_at": "2026-12-16T08:08:30Z",
   "minutes": 6,
   "tags": [
    "azure",
@@ -1024,6 +1062,7 @@
   ],
   "devto_url": "https://dev.to/cdsecuritylab/sc-500-deep-dive-3-private-storage-that-still-had-a-public-door-30mc",
   "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2Faz-500%2Fsc500-deep-dive-03-private-vs-service-endpoint%2Fimages%2Fdevto-cover.png",
+  "published": "2026-11-28T01:09:58Z",
   "topic": "exam"
  },
  {
@@ -1032,8 +1071,8 @@
   "title": "A brand-new Microsoft 365 tenant failed 35 CISA checks. Here are the 6 fixes I made in 30 minutes.",
   "description": "Lab build. Every number and screenshot below comes from a Microsoft 365 Business Premium lab...",
   "date": "2026-11-29",
-  "modified": "2026-11-29",
-  "edited_at": "2026-11-29T01:10:22Z",
+  "modified": "2026-12-16",
+  "edited_at": "2026-12-16T08:08:26Z",
   "minutes": 5,
   "tags": [
    "azure",
@@ -1043,6 +1082,7 @@
   ],
   "devto_url": "https://dev.to/cdsecuritylab/a-brand-new-microsoft-365-tenant-failed-35-cisa-checks-here-are-the-6-fixes-i-made-in-30-minutes-3lam",
   "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F2yfhoizvjmkkvmbpzphr.png",
+  "published": "2026-11-29T01:10:22Z",
   "topic": "identity"
  },
  {
@@ -1051,8 +1091,8 @@
   "title": "Intune says onboarded, Defender says \"Can be onboarded\": what to check on the device",
   "description": "The device is enrolled in Intune. The EDR policy is assigned. The device is online and the browser...",
   "date": "2026-11-30",
-  "modified": "2026-11-30",
-  "edited_at": "2026-11-30T01:10:20Z",
+  "modified": "2026-12-16",
+  "edited_at": "2026-12-16T08:08:21Z",
   "minutes": 7,
   "tags": [
    "azure",
@@ -1062,6 +1102,7 @@
   ],
   "devto_url": "https://dev.to/cdsecuritylab/intune-says-onboarded-defender-says-can-be-onboarded-what-to-check-on-the-device-56jm",
   "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2Fdefender-for-endpoint%2Ftroubleshooting%2Fmde-ts-01-intune-device-can-be-onboarded%2Fimages%2Fdevto-cover.png",
+  "published": "2026-11-30T01:10:20Z",
   "topic": "endpoint"
  },
  {
@@ -1070,8 +1111,8 @@
   "title": "One renamed field took down fraud detection at 2 a.m. Avro + schema registry, the cheap insurance.",
   "description": "Source: CD's DevOps knowledge base 02-kafka-rabbitmq/04-lab-avro-schema-producer.md (JSON vs Avro...",
   "date": "2026-12-01",
-  "modified": "2026-12-01",
-  "edited_at": "2026-12-01T01:10:46Z",
+  "modified": "2026-12-16",
+  "edited_at": "2026-12-16T08:08:17Z",
   "minutes": 9,
   "tags": [
    "devops",
@@ -1081,6 +1122,7 @@
   ],
   "devto_url": "https://dev.to/cdsecuritylab/one-renamed-field-took-down-fraud-detection-at-2-am-avro-schema-registry-the-cheap-insurance-537j",
   "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2F.devto-only%2Fdevops-04-avro-schema-registry%2Fimages%2Fdevto-cover.png",
+  "published": "2026-12-01T01:10:46Z",
   "topic": "devops"
  },
  {
@@ -1089,8 +1131,8 @@
   "title": "VirusTotal in Claude: Check a File Hash by Asking (Google's Official MCP Server)",
   "description": "A SOC analyst gets a strange file hash in a ticket. The old way: open VirusTotal, paste the hash,...",
   "date": "2026-12-02",
-  "modified": "2026-12-02",
-  "edited_at": "2026-12-02T01:10:08Z",
+  "modified": "2026-12-16",
+  "edited_at": "2026-12-16T08:08:12Z",
   "minutes": 5,
   "tags": [
    "security",
@@ -1100,6 +1142,7 @@
   ],
   "devto_url": "https://dev.to/cdsecuritylab/virustotal-in-claude-check-a-file-hash-by-asking-googles-official-mcp-server-4n4a",
   "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F1il39ul4xs2trneljdp0.png",
+  "published": "2026-12-02T01:10:08Z",
   "topic": "ai"
  },
  {
@@ -1108,8 +1151,8 @@
   "title": "AI is running the password spray now. Here is how it looks in Sentinel.",
   "description": "Lab write-up — CD Security Lab           The short version   Attackers have started handing...",
   "date": "2026-12-02",
-  "modified": "2026-12-02",
-  "edited_at": "2026-12-02T13:09:23Z",
+  "modified": "2026-12-16",
+  "edited_at": "2026-12-16T08:08:08Z",
   "minutes": 4,
   "tags": [
    "sentinel",
@@ -1119,6 +1162,7 @@
   ],
   "devto_url": "https://dev.to/cdsecuritylab/ai-is-running-the-password-spray-now-here-is-how-it-looks-in-sentinel-34b7",
   "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fbyzjqi61xc8j2tufnyoi.png",
+  "published": "2026-12-02T13:09:23Z",
   "topic": "sentinel"
  },
  {
@@ -1127,8 +1171,8 @@
   "title": "SC-500 practice, week 7: 5 questions (when the bad day comes)",
   "description": "This week is about the bad day: a sign-in that looks risky, backups a ransomware gang wants to...",
   "date": "2026-12-03",
-  "modified": "2026-12-03",
-  "edited_at": "2026-12-03T01:10:20Z",
+  "modified": "2026-12-16",
+  "edited_at": "2026-12-16T08:08:04Z",
   "minutes": 10,
   "tags": [
    "azure",
@@ -1138,6 +1182,7 @@
   ],
   "devto_url": "https://dev.to/cdsecuritylab/sc-500-practice-week-7-5-questions-when-the-bad-day-comes-8ib",
   "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2Faz-500%2Fweekly-07%2Fimages%2Fdevto-cover.png",
+  "published": "2026-12-03T01:10:20Z",
   "topic": "exam"
  },
  {
@@ -1146,8 +1191,8 @@
   "title": "Airport USB Charging: Is Juice Jacking Real?",
   "description": "Your phone is at 5 percent, the gate is boarding in 40 minutes, and there is a free USB port...",
   "date": "2026-12-03",
-  "modified": "2026-12-03",
-  "edited_at": "2026-12-03T13:09:42Z",
+  "modified": "2026-12-16",
+  "edited_at": "2026-12-16T08:07:59Z",
   "minutes": 2,
   "tags": [
    "security",
@@ -1157,6 +1202,7 @@
   ],
   "devto_url": "https://dev.to/cdsecuritylab/airport-usb-charging-is-juice-jacking-real-ipd",
   "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fj39dvcmrof0tvvzu2uhq.png",
+  "published": "2026-12-03T13:09:42Z",
   "topic": "tips"
  },
  {
@@ -1165,8 +1211,8 @@
   "title": "Microsoft Code You Didn't Request? Do This Now",
   "description": "Your phone buzzes: \"Your Microsoft security code is 482913.\" You did not try to sign in. It...",
   "date": "2026-12-04",
-  "modified": "2026-12-04",
-  "edited_at": "2026-12-04T13:09:18Z",
+  "modified": "2026-12-16",
+  "edited_at": "2026-12-16T08:07:55Z",
   "minutes": 2,
   "tags": [
    "security",
@@ -1176,6 +1222,7 @@
   ],
   "devto_url": "https://dev.to/cdsecuritylab/microsoft-code-you-didnt-request-do-this-now-2n9a",
   "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdejy7mo2cuq0be176kzm.png",
+  "published": "2026-12-04T13:09:18Z",
   "topic": "tips"
  },
  {
@@ -1184,8 +1231,8 @@
   "title": "OneDrive \"Anyone With the Link\": Who Can Open Your File",
   "description": "You need to send a budget sheet to a colleague, so you click Share in OneDrive, copy the...",
   "date": "2026-12-05",
-  "modified": "2026-12-05",
-  "edited_at": "2026-12-05T13:09:02Z",
+  "modified": "2026-12-16",
+  "edited_at": "2026-12-16T08:07:50Z",
   "minutes": 2,
   "tags": [
    "security",
@@ -1195,6 +1242,7 @@
   ],
   "devto_url": "https://dev.to/cdsecuritylab/onedrive-anyone-with-the-link-who-can-open-your-file-20a9",
   "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fmeyzhee9y619kaq5itb8.png",
+  "published": "2026-12-05T13:09:02Z",
   "topic": "tips"
  },
  {
@@ -1203,8 +1251,8 @@
   "title": "ARTEX Explained: How the AI Attack Tool Works and 3 Fingerprints It Leaves in Microsoft 365 Logs",
   "description": "News from October 21, November 6 and November 13, 2026. Facts checked on November 21, 2026.  In five...",
   "date": "2026-12-06",
-  "modified": "2026-12-06",
-  "edited_at": "2026-12-06T01:10:18Z",
+  "modified": "2026-12-16",
+  "edited_at": "2026-12-16T08:07:46Z",
   "minutes": 10,
   "tags": [
    "security",
@@ -1214,6 +1262,7 @@
   ],
   "devto_url": "https://dev.to/cdsecuritylab/artex-explained-how-the-ai-attack-tool-works-and-3-fingerprints-it-leaves-in-microsoft-365-logs-2oog",
   "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2Fidentity-data-protection%2Fcase-studies%2Fcase-04-artex-ai-attack-tool%2Fimages%2F02-two-attacks.png",
+  "published": "2026-12-06T01:10:18Z",
   "topic": "threats"
  },
  {
@@ -1222,8 +1271,8 @@
   "title": "Fake IT Support on Teams: The Message That Takes Your PC",
   "description": "A chat pops up in Microsoft Teams. The sender is \"IT Support\", there is a logo, the tone is...",
   "date": "2026-12-06",
-  "modified": "2026-12-06",
-  "edited_at": "2026-12-06T13:08:26Z",
+  "modified": "2026-12-16",
+  "edited_at": "2026-12-16T08:07:42Z",
   "minutes": 2,
   "tags": [
    "security",
@@ -1233,6 +1282,7 @@
   ],
   "devto_url": "https://dev.to/cdsecuritylab/fake-it-support-on-teams-the-message-that-takes-your-pc-4la5",
   "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ffjq7ifkjwx04rjuoell9.png",
+  "published": "2026-12-06T13:08:26Z",
   "topic": "tips"
  },
  {
@@ -1241,8 +1291,8 @@
   "title": "Azure Monitor Agent on Windows 11 through Intune: installed, but no heartbeat",
   "description": "You want security events from Windows 11 laptops in Microsoft Sentinel. So you package the Azure...",
   "date": "2026-12-07",
-  "modified": "2026-12-07",
-  "edited_at": "2026-12-07T01:10:30Z",
+  "modified": "2026-12-16",
+  "edited_at": "2026-12-16T08:07:37Z",
   "minutes": 6,
   "tags": [
    "azure",
@@ -1252,6 +1302,7 @@
   ],
   "devto_url": "https://dev.to/cdsecuritylab/azure-monitor-agent-on-windows-11-through-intune-installed-but-no-heartbeat-2j0n",
   "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2Fsentinel%2Ftroubleshooting%2Fts-06-ama-windows-clients-intune%2Fimages%2Fdevto-cover.png",
+  "published": "2026-12-07T01:10:30Z",
   "topic": "sentinel"
  },
  {
@@ -1260,8 +1311,8 @@
   "title": "QR Code Scam: A Sticker That Steals Your Login",
   "description": "You park, you see a sign that says \"Scan to pay\", you scan the QR code with your phone. A few...",
   "date": "2026-12-07",
-  "modified": "2026-12-07",
-  "edited_at": "2026-12-07T13:09:22Z",
+  "modified": "2026-12-16",
+  "edited_at": "2026-12-16T08:07:33Z",
   "minutes": 2,
   "tags": [
    "security",
@@ -1271,6 +1322,7 @@
   ],
   "devto_url": "https://dev.to/cdsecuritylab/qr-code-scam-a-sticker-that-steals-your-login-c91",
   "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F0o0d6yun0131ugeysgco.png",
+  "published": "2026-12-07T13:09:22Z",
   "topic": "tips"
  },
  {
@@ -1279,8 +1331,8 @@
   "title": "\"Microsoft Support\" Phone Call: Why Microsoft Never Calls You",
   "description": "The phone rings. A calm voice says: \"Hello, this is Microsoft Support. Your PC is infected.\"...",
   "date": "2026-12-08",
-  "modified": "2026-12-08",
-  "edited_at": "2026-12-08T13:10:19Z",
+  "modified": "2026-12-16",
+  "edited_at": "2026-12-16T08:07:28Z",
   "minutes": 2,
   "tags": [
    "security",
@@ -1290,6 +1342,7 @@
   ],
   "devto_url": "https://dev.to/cdsecuritylab/microsoft-support-phone-call-why-microsoft-never-calls-you-4p8c",
   "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F4l6ejvusmnhjuoae4mky.png",
+  "published": "2026-12-08T13:10:19Z",
   "topic": "tips"
  },
  {
@@ -1298,8 +1351,8 @@
   "title": "Browser Extension Reading Your Email? The Permission to Check",
   "description": "You installed a free browser extension for one small job: a coupon finder, a screenshot tool,...",
   "date": "2026-12-09",
-  "modified": "2026-12-09",
-  "edited_at": "2026-12-09T13:16:37Z",
+  "modified": "2026-12-16",
+  "edited_at": "2026-12-16T08:07:21Z",
   "minutes": 2,
   "tags": [
    "security",
@@ -1309,6 +1362,7 @@
   ],
   "devto_url": "https://dev.to/cdsecuritylab/browser-extension-reading-your-email-the-permission-to-check-4ne7",
   "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvgybq1kkbxk0brufugyv.png",
+  "published": "2026-12-09T13:16:37Z",
   "topic": "tips"
  },
  {
@@ -1317,8 +1371,8 @@
   "title": "SC-500 practice, week 8: 5 questions (other people's front doors)",
   "description": "This week: a partner company whose MFA you want to trust, container images pulled with a shared admin...",
   "date": "2026-12-10",
-  "modified": "2026-12-10",
-  "edited_at": "2026-12-10T01:10:10Z",
+  "modified": "2026-12-16",
+  "edited_at": "2026-12-16T08:07:17Z",
   "minutes": 10,
   "tags": [
    "azure",
@@ -1328,6 +1382,7 @@
   ],
   "devto_url": "https://dev.to/cdsecuritylab/sc-500-practice-week-8-5-questions-other-peoples-front-doors-258",
   "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2Faz-500%2Fweekly-08%2Fimages%2Fdevto-cover.png",
+  "published": "2026-12-10T01:10:10Z",
   "topic": "exam"
  },
  {
@@ -1336,8 +1391,8 @@
   "title": "Lost Phone With Microsoft Authenticator? How to Get Back In",
   "description": "Your phone is gone: left in a taxi, stolen, or dead in a puddle. And every sign-in code you...",
   "date": "2026-12-10",
-  "modified": "2026-12-10",
-  "edited_at": "2026-12-10T13:10:10Z",
+  "modified": "2026-12-16",
+  "edited_at": "2026-12-16T08:07:13Z",
   "minutes": 2,
   "tags": [
    "security",
@@ -1347,6 +1402,7 @@
   ],
   "devto_url": "https://dev.to/cdsecuritylab/lost-phone-with-microsoft-authenticator-how-to-get-back-in-j0b",
   "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fcj5o0cj5rigki7zk8v1c.png",
+  "published": "2026-12-10T13:10:10Z",
   "topic": "tips"
  },
  {
@@ -1355,8 +1411,8 @@
   "title": "Boss Asking for Gift Cards by Email? It Is Not Your Boss",
   "description": "An email arrives from your boss: \"Buy five gift cards, 200 dollars each. Send me the codes....",
   "date": "2026-12-11",
-  "modified": "2026-12-11",
-  "edited_at": "2026-12-11T13:10:21Z",
+  "modified": "2026-12-16",
+  "edited_at": "2026-12-16T08:07:08Z",
   "minutes": 2,
   "tags": [
    "security",
@@ -1366,6 +1422,7 @@
   ],
   "devto_url": "https://dev.to/cdsecuritylab/boss-asking-for-gift-cards-by-email-it-is-not-your-boss-5264",
   "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F20i26ngxgar2h6vyntne.png",
+  "published": "2026-12-11T13:10:21Z",
   "topic": "tips"
  },
  {
@@ -1374,8 +1431,8 @@
   "title": "\"Account Locked in 24 Hours\" Email: Spot the Fake in 10 Seconds",
   "description": "The subject line is in red: \"Your account will be locked in 24 hours.\" There is a countdown...",
   "date": "2026-12-12",
-  "modified": "2026-12-12",
-  "edited_at": "2026-12-12T13:08:26Z",
+  "modified": "2026-12-16",
+  "edited_at": "2026-12-16T08:07:04Z",
   "minutes": 2,
   "tags": [
    "security",
@@ -1385,6 +1442,7 @@
   ],
   "devto_url": "https://dev.to/cdsecuritylab/account-locked-in-24-hours-email-spot-the-fake-in-10-seconds-4935",
   "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fjd2kfesmwoi75903aekx.png",
+  "published": "2026-12-12T13:08:26Z",
   "topic": "tips"
  },
  {
@@ -1393,8 +1451,8 @@
   "title": "Who Is Using Your Microsoft Account? Check in 60 Seconds",
   "description": "Someone may be signed in to your Microsoft account right now. You can find out in about a...",
   "date": "2026-12-13",
-  "modified": "2026-12-13",
-  "edited_at": "2026-12-13T13:08:32Z",
+  "modified": "2026-12-16",
+  "edited_at": "2026-12-16T08:06:59Z",
   "minutes": 2,
   "tags": [
    "security",
@@ -1404,6 +1462,7 @@
   ],
   "devto_url": "https://dev.to/cdsecuritylab/who-is-using-your-microsoft-account-check-in-60-seconds-2o7f",
   "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fcrgfc0bxmnitrk9erh7p.png",
+  "published": "2026-12-13T13:08:32Z",
   "topic": "tips"
  },
  {
@@ -1412,8 +1471,8 @@
   "title": "MDE Client Analyzer: find out why a sensor is unhealthy",
   "description": "My Day 10 notes on Defender for Endpoint, rewritten as a troubleshooting guide and checked against...",
   "date": "2026-12-14",
-  "modified": "2026-12-14",
-  "edited_at": "2026-12-14T01:10:18Z",
+  "modified": "2026-12-16",
+  "edited_at": "2026-12-16T08:06:55Z",
   "minutes": 9,
   "tags": [
    "azure",
@@ -1423,6 +1482,7 @@
   ],
   "devto_url": "https://dev.to/cdsecuritylab/mde-client-analyzer-find-out-why-a-sensor-is-unhealthy-336p",
   "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2Fdefender-for-endpoint%2Fmde-06-client-analyzer-unhealthy-sensor%2Fimages%2Fdevto-cover.png",
+  "published": "2026-12-14T01:10:18Z",
   "topic": "endpoint"
  },
  {
@@ -1431,8 +1491,8 @@
   "title": "\"Remember Me\" on a Shared PC: The Next Person Reads Your Mail",
   "description": "You check your mail on a hotel lobby computer. A box asks \"Stay signed in?\" and you click Yes...",
   "date": "2026-12-14",
-  "modified": "2026-12-14",
-  "edited_at": "2026-12-14T13:09:13Z",
+  "modified": "2026-12-16",
+  "edited_at": "2026-12-16T08:06:51Z",
   "minutes": 2,
   "tags": [
    "security",
@@ -1442,6 +1502,7 @@
   ],
   "devto_url": "https://dev.to/cdsecuritylab/remember-me-on-a-shared-pc-the-next-person-reads-your-mail-298",
   "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F1ewbj8bgw44adkefp7sy.png",
+  "published": "2026-12-14T13:09:13Z",
   "topic": "tips"
  },
  {
@@ -1450,8 +1511,8 @@
   "title": "You fixed it yesterday. Defender for Cloud still says it's broken.",
   "description": "Source: CD's readiness notes MDC-Readiness/Week One/Security Policy.md (policy → initiative →...",
   "date": "2026-12-15",
-  "modified": "2026-12-15",
-  "edited_at": "2026-12-15T01:10:25Z",
+  "modified": "2026-12-16",
+  "edited_at": "2026-12-16T08:06:46Z",
   "minutes": 9,
   "tags": [
    "azure",
@@ -1461,6 +1522,7 @@
   ],
   "devto_url": "https://dev.to/cdsecuritylab/you-fixed-it-yesterday-defender-for-cloud-still-says-its-broken-3n28",
   "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2Fdefender-for-cloud%2Fmdc-17-fixed-it-still-red%2Fimages%2Fdevto-cover.png",
+  "published": "2026-12-15T01:10:25Z",
   "topic": "cloud"
  },
  {
@@ -1469,8 +1531,8 @@
   "title": "Sign-in From Another Country at 3 AM? How to Read the Alert",
   "description": "An email lands: \"Unusual sign-in activity. Country/region: Netherlands. 3:12 AM.\" You were...",
   "date": "2026-12-15",
-  "modified": "2026-12-15",
-  "edited_at": "2026-12-15T13:09:57Z",
+  "modified": "2026-12-16",
+  "edited_at": "2026-12-16T08:06:42Z",
   "minutes": 2,
   "tags": [
    "security",
@@ -1480,6 +1542,67 @@
   ],
   "devto_url": "https://dev.to/cdsecuritylab/sign-in-from-another-country-at-3-am-how-to-read-the-alert-4k8l",
   "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ffz4ttjjgsziui7ruv6wg.png",
+  "published": "2026-12-15T13:09:57Z",
   "topic": "tips"
+ },
+ {
+  "id": 5283304,
+  "slug": "real-or-fake-microsoft-email-3-checks-in-10-seconds",
+  "title": "Real or Fake Microsoft Email? 3 Checks in 10 Seconds",
+  "description": "Real Microsoft email, or fake? You do not need a security background to tell. Three checks,...",
+  "date": "2026-12-16",
+  "modified": "2026-12-16",
+  "edited_at": "2026-12-16T13:09:14Z",
+  "minutes": 3,
+  "tags": [
+   "security",
+   "cybersecurity",
+   "email",
+   "beginners"
+  ],
+  "devto_url": "https://dev.to/cdsecuritylab/real-or-fake-microsoft-email-3-checks-in-10-seconds-51pi",
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F69kjddy72yf05gmw9afm.png",
+  "published": "2026-12-16T13:09:14Z",
+  "topic": "tips"
+ },
+ {
+  "id": 5288213,
+  "slug": "sc-500-practice-week-9-5-questions-who-can-see-the-data",
+  "title": "SC-500 practice, week 9: 5 questions (who can see the data)",
+  "description": "This week is all about the data: a custom role that manages a storage account but must not read it,...",
+  "date": "2026-12-17",
+  "modified": "2026-12-17",
+  "edited_at": "2026-12-17T01:10:57Z",
+  "minutes": 10,
+  "tags": [
+   "azure",
+   "security",
+   "certification",
+   "cloud"
+  ],
+  "devto_url": "https://dev.to/cdsecuritylab/sc-500-practice-week-9-5-questions-who-can-see-the-data-4gb1",
+  "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2Faz-500%2Fweekly-09%2Fimages%2Fdevto-cover.png",
+  "published": "2026-12-17T01:10:57Z",
+  "topic": "exam"
+ },
+ {
+  "id": 5288214,
+  "slug": "you-fixed-it-yesterday-defender-for-cloud-still-says-its-broken-5288214",
+  "title": "You fixed it yesterday. Defender for Cloud still says it's broken.",
+  "description": "Source: CD's readiness notes MDC-Readiness/Week One/Security Policy.md (policy → initiative →...",
+  "date": "2026-12-17",
+  "modified": "2026-12-17",
+  "edited_at": "2026-12-17T01:11:13Z",
+  "minutes": 9,
+  "tags": [
+   "azure",
+   "security",
+   "cloud",
+   "cybersecurity"
+  ],
+  "devto_url": "https://dev.to/cdsecuritylab/you-fixed-it-yesterday-defender-for-cloud-still-says-its-broken-mf1",
+  "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2Fdefender-for-cloud%2Fmdc-17-fixed-it-still-red%2Fimages%2Fdevto-cover.png",
+  "published": "2026-12-17T01:11:13Z",
+  "topic": "cloud"
  }
 ]
