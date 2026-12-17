@@ -1,6 +1,6 @@
 # CD Security Lab
 
-> White-label Microsoft 365 and Azure security services for managed service providers (MSPs), delivered under the MSP's own brand by Cuong Do (Asher), an AZ-500 certified security engineer based in Ho Chi Minh City, Vietnam. Serving MSPs and SMEs internationally.
+> Microsoft 365 and Azure security services for managed service providers (MSPs), delivered under the MSP's own brand by Cuong Do (Asher), an AZ-500 certified security engineer based in Ho Chi Minh City, Vietnam. Serving MSPs and SMEs internationally.
 
 Work starts read-only (Global Reader), reports carry the MSP's name and logo, and the client is never contacted unless the MSP asks.
 
