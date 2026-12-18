@@ -37,6 +37,7 @@ Work starts read-only (Global Reader), reports carry the MSP's name and logo, an
 - ["Remember Me" on a Shared PC: The Next Person Reads Your Mail](https://cdsecuritylab.com/blog/remember-me-on-a-shared-pc-the-next-person-reads-your-mail)
 - [Sign-in From Another Country at 3 AM? How to Read the Alert](https://cdsecuritylab.com/blog/sign-in-from-another-country-at-3-am-how-to-read-the-alert)
 - [Real or Fake Microsoft Email? 3 Checks in 10 Seconds](https://cdsecuritylab.com/blog/real-or-fake-microsoft-email-3-checks-in-10-seconds)
+- [App Asking to "Read Your Mail"? One Click on Accept Gives It Away](https://cdsecuritylab.com/blog/app-asking-to-read-your-mail-one-click-on-accept-gives-it-away)
 
 ## Identity & data protection (https://cdsecuritylab.com/blog/topics/identity-and-data-protection)
 - [Conditional Access rollout: lessons learned, and what breaks on day one](https://cdsecuritylab.com/blog/conditional-access-rollout-lessons-learned-and-what-breaks-on-day-one)
@@ -98,6 +99,7 @@ Work starts read-only (Global Reader), reports carry the MSP's name and logo, an
 - [SC-500 practice, week 7: 5 questions (when the bad day comes)](https://cdsecuritylab.com/blog/sc-500-practice-week-7-5-questions-when-the-bad-day-comes)
 - [SC-500 practice, week 8: 5 questions (other people's front doors)](https://cdsecuritylab.com/blog/sc-500-practice-week-8-5-questions-other-peoples-front-doors)
 - [SC-500 practice, week 9: 5 questions (who can see the data)](https://cdsecuritylab.com/blog/sc-500-practice-week-9-5-questions-who-can-see-the-data)
+- [SC-500 practice, week 9: 5 questions (who can see the data)](https://cdsecuritylab.com/blog/sc-500-practice-week-9-5-questions-who-can-see-the-data-5298048)
 
 ## Licensing & cost (https://cdsecuritylab.com/blog/topics/licensing-and-cost)
 - [That viral Microsoft 365 license chart has mistakes. Here is the fixed version](https://cdsecuritylab.com/blog/that-viral-microsoft-365-license-chart-has-mistakes-here-is-the-fixed-version)

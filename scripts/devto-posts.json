@@ -1551,8 +1551,8 @@
   "title": "Real or Fake Microsoft Email? 3 Checks in 10 Seconds",
   "description": "Real Microsoft email, or fake? You do not need a security background to tell. Three checks,...",
   "date": "2026-12-16",
-  "modified": "2026-12-16",
-  "edited_at": "2026-12-16T13:09:14Z",
+  "modified": "2026-12-17",
+  "edited_at": "2026-12-17T06:56:29Z",
   "minutes": 3,
   "tags": [
    "security",
@@ -1572,7 +1572,7 @@
   "description": "This week is all about the data: a custom role that manages a storage account but must not read it,...",
   "date": "2026-12-17",
   "modified": "2026-12-17",
-  "edited_at": "2026-12-17T01:10:57Z",
+  "edited_at": "2026-12-17T06:56:25Z",
   "minutes": 10,
   "tags": [
    "azure",
@@ -1592,7 +1592,7 @@
   "description": "Source: CD's readiness notes MDC-Readiness/Week One/Security Policy.md (policy → initiative →...",
   "date": "2026-12-17",
   "modified": "2026-12-17",
-  "edited_at": "2026-12-17T01:11:13Z",
+  "edited_at": "2026-12-17T06:56:20Z",
   "minutes": 9,
   "tags": [
    "azure",
@@ -1604,5 +1604,45 @@
   "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2Fdefender-for-cloud%2Fmdc-17-fixed-it-still-red%2Fimages%2Fdevto-cover.png",
   "published": "2026-12-17T01:11:13Z",
   "topic": "cloud"
+ },
+ {
+  "id": 5293700,
+  "slug": "app-asking-to-read-your-mail-one-click-on-accept-gives-it-away",
+  "title": "App Asking to \"Read Your Mail\"? One Click on Accept Gives It Away",
+  "description": "One click on \"Accept\", and an app reads your mail every day. No password needed. This is...",
+  "date": "2026-12-17",
+  "modified": "2026-12-17",
+  "edited_at": "2026-12-17T13:11:20Z",
+  "minutes": 2,
+  "tags": [
+   "security",
+   "azure",
+   "microsoft",
+   "beginners"
+  ],
+  "devto_url": "https://dev.to/cdsecuritylab/app-asking-to-read-your-mail-one-click-on-accept-gives-it-away-2abg",
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fxfhviey8vasbnak6bdv3.png",
+  "published": "2026-12-17T13:11:20Z",
+  "topic": "tips"
+ },
+ {
+  "id": 5298048,
+  "slug": "sc-500-practice-week-9-5-questions-who-can-see-the-data-5298048",
+  "title": "SC-500 practice, week 9: 5 questions (who can see the data)",
+  "description": "This week is all about the data: a custom role that manages a storage account but must not read it,...",
+  "date": "2026-12-18",
+  "modified": "2026-12-18",
+  "edited_at": "2026-12-18T01:10:37Z",
+  "minutes": 10,
+  "tags": [
+   "azure",
+   "security",
+   "certification",
+   "cloud"
+  ],
+  "devto_url": "https://dev.to/cdsecuritylab/sc-500-practice-week-9-5-questions-who-can-see-the-data-48ok",
+  "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2Faz-500%2Fweekly-09%2Fimages%2Fdevto-cover.png",
+  "published": "2026-12-18T01:10:37Z",
+  "topic": "exam"
  }
 ]
