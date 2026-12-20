@@ -119,6 +119,7 @@ Work starts read-only (Global Reader), reports carry the MSP's name and logo, an
 - [The database was wiped and a ransom note left behind. A WebApp + MongoDB on Kubernetes, done so that cannot happen](https://cdsecuritylab.com/blog/the-database-was-wiped-and-a-ransom-note-left-behind-a-webapp-mongodb-on)
 - [Nobody knew the site was down for 4.5 hours. Prometheus + Grafana on Kubernetes with one Helm chart](https://cdsecuritylab.com/blog/nobody-knew-the-site-was-down-for-45-hours-prometheus-grafana-on-kubernetes-with)
 - [One renamed field took down fraud detection at 2 a.m. Avro + schema registry, the cheap insurance.](https://cdsecuritylab.com/blog/one-renamed-field-took-down-fraud-detection-at-2-am-avro-schema-registry-the)
+- [Left the Job 3 Months Ago, Still Reading Company Mail](https://cdsecuritylab.com/blog/left-the-job-3-months-ago-still-reading-company-mail)
 
 ## AI and coding (https://cdsecuritylab.com/blog/topics/ai-and-coding)
 - [AI Coding for Beginners: Why Anyone Can Build an App Now](https://cdsecuritylab.com/blog/ai-coding-for-beginners-why-anyone-can-build-an-app-now)
