@@ -63,7 +63,6 @@ Work starts read-only (Global Reader), reports carry the MSP's name and logo, an
 - [A Defender for Cloud readiness checklist: what to test before you call it done](https://cdsecuritylab.com/blog/a-defender-for-cloud-readiness-checklist-what-to-test-before-you-call-it-done)
 - [You switched on Defender for Cloud. Half the servers never showed up.](https://cdsecuritylab.com/blog/you-switched-on-defender-for-cloud-half-the-servers-never-showed-up)
 - [You fixed it yesterday. Defender for Cloud still says it's broken.](https://cdsecuritylab.com/blog/you-fixed-it-yesterday-defender-for-cloud-still-says-its-broken)
-- [You fixed it yesterday. Defender for Cloud still says it's broken.](https://cdsecuritylab.com/blog/you-fixed-it-yesterday-defender-for-cloud-still-says-its-broken-5288214)
 
 ## Microsoft Sentinel (https://cdsecuritylab.com/blog/topics/microsoft-sentinel)
 - [CEF and Syslog to Sentinel through AMA: connected, but no data](https://cdsecuritylab.com/blog/cef-and-syslog-to-sentinel-through-ama-connected-but-no-data)
@@ -100,8 +99,6 @@ Work starts read-only (Global Reader), reports carry the MSP's name and logo, an
 - [SC-500 practice, week 7: 5 questions (when the bad day comes)](https://cdsecuritylab.com/blog/sc-500-practice-week-7-5-questions-when-the-bad-day-comes)
 - [SC-500 practice, week 8: 5 questions (other people's front doors)](https://cdsecuritylab.com/blog/sc-500-practice-week-8-5-questions-other-peoples-front-doors)
 - [SC-500 practice, week 9: 5 questions (who can see the data)](https://cdsecuritylab.com/blog/sc-500-practice-week-9-5-questions-who-can-see-the-data)
-- [SC-500 practice, week 9: 5 questions (who can see the data)](https://cdsecuritylab.com/blog/sc-500-practice-week-9-5-questions-who-can-see-the-data-5298048)
-- [SC-500 practice, week 9: 5 questions (who can see the data)](https://cdsecuritylab.com/blog/sc-500-practice-week-9-5-questions-who-can-see-the-data-5307692)
 
 ## Licensing & cost (https://cdsecuritylab.com/blog/topics/licensing-and-cost)
 - [That viral Microsoft 365 license chart has mistakes. Here is the fixed version](https://cdsecuritylab.com/blog/that-viral-microsoft-365-license-chart-has-mistakes-here-is-the-fixed-version)

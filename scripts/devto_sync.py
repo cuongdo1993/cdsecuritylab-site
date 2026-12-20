@@ -372,6 +372,7 @@ def slug_for(a, taken):
 
 
 BODY_START, BODY_END = "<!--post-body-->", "<!--/post-body-->"
+DUPLICATE_MARK = "<!--duplicate-post-->"
 
 
 def stored_body(slug):
@@ -381,6 +382,8 @@ def stored_body(slug):
         return None
     with open(path, encoding="utf-8") as f:
         s = f.read()
+    if DUPLICATE_MARK in s:
+        return ""  # redirect page for a duplicate Dev.to post; nothing to rebuild
     if BODY_START in s and BODY_END in s:
         return s[s.index(BODY_START) + len(BODY_START):s.index(BODY_END)]
     start, end = '<div class="wrap prose">', "<hr><p>Need this checked"  # pages from before topics
@@ -489,6 +492,69 @@ def write_topic(t, series, styles, header, tail):
     return write_if_changed(os.path.join(TOPICS_DIR, t["slug"] + ".html"), out)
 
 
+LATEST_COUNT = 3  # cards in "Latest posts" on /blog/
+LATEST_CSS = ('.latest{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}'
+    '.latest a{display:flex;flex-direction:column;gap:10px;padding:20px 22px;background:var(--panel);border:1px solid var(--line);'
+    'border-radius:var(--r);color:var(--text);text-decoration:none;min-width:0;transition:border-color .25s}'
+    '.latest a:hover{border-color:var(--acc)}'
+    '.latest .lmeta{font-family:var(--hfont);font-size:12px;line-height:1.5;color:var(--ok);font-weight:700}'
+    '.latest h3{font:700 17px/1.35 var(--font);margin:0;overflow-wrap:anywhere}'
+    '.latest p{margin:0;font-size:14px;line-height:1.55;color:var(--muted);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}'
+    '.latest .foot{margin-top:auto;display:flex;justify-content:space-between;align-items:baseline;gap:12px}'
+    '.latest .more{font-size:13px;color:var(--acc);font-weight:600}'
+    '.latest time{font-family:var(--hfont);font-size:12px;color:var(--muted);white-space:nowrap}'
+    '@media(max-width:860px){.latest{grid-template-columns:1fr}}')
+
+
+def post_summary(post, limit=160):
+    """One sentence for a post card: the first real paragraph of the post (Dev.to cuts descriptions mid-sentence)."""
+    body = stored_body(post["slug"]) or ""
+    text = ""
+    for para in re.findall(r"<p>(.*?)</p>", body, flags=re.S):
+        t = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", "", para))).strip()
+        if t and not t.lower().startswith("source:"):
+            text = t
+            break
+    if not text:
+        text = re.sub(r"\s*(\.\.\.|…)$", "", post.get("description") or "").strip()
+    m = re.match(r"(.+?[.!?])(\s|$)", text)
+    if m and len(m.group(1)) >= 40:
+        text = m.group(1)
+    if len(text) > limit:
+        text = text[:limit].rsplit(" ", 1)[0].rstrip(",;:") + "…"
+    return text
+
+
+def norm_title(t):
+    return re.sub(r"\s+", " ", t).strip().lower()
+
+
+def split_duplicates(posts):
+    """Dev.to sometimes gets the same article published more than once. Keep the first copy only.
+
+    Returns (unique posts, {duplicate slug: original post})."""
+    first, dups = {}, {}
+    for p in sorted(posts, key=lambda p: (p.get("published") or p["date"], p["id"])):
+        key = norm_title(p["title"])
+        if key in first:
+            dups[p["slug"]] = first[key]
+        else:
+            first[key] = p
+    keep = {id(p) for p in first.values()}
+    return [p for p in posts if id(p) in keep], dups
+
+
+def write_redirect(slug, target):
+    url = f"{SITE}/blog/{target['slug']}"
+    e = html.escape(url, quote=True)
+    out = ('<!doctype html><html lang="en">' + DUPLICATE_MARK + '<head><meta charset="utf-8">'
+           f'<title>{html.escape(target["title"])} | CD Security Lab</title>'
+           f'<link rel="canonical" href="{e}"><meta name="robots" content="noindex">'
+           f'<meta http-equiv="refresh" content="0; url={e}"></head>'
+           f'<body><p>This post moved to <a href="{e}">{html.escape(target["title"])}</a>.</p></body></html>\n')
+    return write_if_changed(os.path.join(BLOG_DIR, slug + ".html"), out)
+
+
 def write_index(posts, styles, header, tail):
     topics = group_by_topic(posts)
     title = "Microsoft 365 Security Guides for MSPs | CD Security Lab"
@@ -502,7 +568,7 @@ def write_index(posts, styles, header, tail):
         {"@type": "Blog", "name": "CD Security Lab blog", "url": SITE + "/blog/", "publisher": {"@id": ORG_ID},
          "blogPost": entries},
         breadcrumb_ld([("Home", "/"), ("Blog", "/blog/")])]}
-    out = head(title, desc, "/blog/", ld, styles) + header
+    out = head(title, desc, "/blog/", ld, styles + f"<style>{LATEST_CSS}</style>") + header
     out += ('<div class="wrap hero"><div class="htext">' + crumbs([("Home", "/"), ("Blog", None)])
             + '<span class="tag">Blog</span><h1>Microsoft 365 security guides <em>for MSPs</em></h1>'
             + '<p class="lead">Guides and lab write-ups from my own test tenant, sorted by topic. '
@@ -518,20 +584,24 @@ def write_index(posts, styles, header, tail):
                 f'<h2 style="font-size:19px">{html.escape(t["name"])}</h2><p>{html.escape(t["blurb"])}</p>'
                 f'<p class="first">Start with: {html.escape(series[0]["title"])}</p></a>')
     out += "</div></div></section>"
-    latest = posts[:8]
-    out += '<section class="tight"><div class="wrap"><h2>Latest posts</h2><ul class="postlist">'
-    out += "".join(f'<li><a href="/blog/{p["slug"]}">{html.escape(p["title"])}'
-                   f'<span>{html.escape(TOPIC[p["topic"]]["name"])} · {short_date(p["date"])}</span></a></li>'
-                   for p in latest)
-    out += "</ul></div></section>"
+    latest = posts[:LATEST_COUNT]
+    out += '<section class="tight"><div class="wrap"><h2>Latest posts</h2><div class="latest">'
+    for p in latest:
+        summary = post_summary(p)
+        out += (f'<a href="/blog/{p["slug"]}"><span class="lmeta">{html.escape(TOPIC[p["topic"]]["name"])}</span>'
+                f'<h3>{html.escape(p["title"])}</h3>'
+                + (f'<p>{html.escape(summary)}</p>' if summary else "")
+                + f'<span class="foot"><span class="more">Read post →</span>'
+                  f'<time datetime="{p["date"]}">{short_date(p["date"])}</time></span></a>')
+    out += "</div></div></section>"
     out += contact() + tail
     return write_if_changed(os.path.join(BLOG_DIR, "index.html"), out)
 
 
-def write_sitemap(posts):
+def write_sitemap(posts, duplicates=()):
     with open(SITEMAP, encoding="utf-8") as f:
         s = f.read()
-    managed = {f"{SITE}/blog/{p['slug']}" for p in posts}
+    managed = {f"{SITE}/blog/{p['slug']}" for p in posts} | {f"{SITE}/blog/{d}" for d in duplicates}
     topic_prefix = f"<loc>{SITE}/blog/topics/"
     lines = [l for l in s.splitlines()
              if not any(f"<loc>{u}</loc>" in l for u in managed) and topic_prefix not in l and "</urlset>" not in l]
@@ -711,6 +781,10 @@ def main():
     # Posts whose page we can't rebuild (removed from Dev.to and no page on disk) drop out of lists.
     posts = sorted((p for k, p in state.items() if k in bodies or stored_body(p["slug"]) is not None),
                    key=lambda p: (p["date"], p["id"]), reverse=True)
+    posts, duplicates = split_duplicates(posts)
+    for slug, original in duplicates.items():
+        if write_redirect(slug, original):
+            print(f"blog/{slug}.html is a duplicate of {original['slug']}; now a redirect")
     written = 0
     for t, series in group_by_topic(posts):
         for post in series:
@@ -723,7 +797,7 @@ def main():
         if write_topic(t, series, styles, header, tail):
             print(f"wrote blog/topics/{t['slug']}.html")
     write_index(posts, styles, header, tail)
-    write_sitemap(posts)
+    write_sitemap(posts, duplicates)
     write_llms(posts)
     write_if_changed(STATE_FILE, json.dumps(sorted(state.values(), key=lambda p: p["id"]),
                                             indent=1, ensure_ascii=False) + "\n")
