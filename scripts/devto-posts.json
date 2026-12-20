@@ -1651,8 +1651,8 @@
   "title": "Pasting Company Data Into Free AI? Here Is Where It Goes",
   "description": "You paste the customer list into a free AI chatbot to \"just summarise it\". That data has now...",
   "date": "2026-12-18",
-  "modified": "2026-12-18",
-  "edited_at": "2026-12-18T13:10:57Z",
+  "modified": "2026-12-19",
+  "edited_at": "2026-12-19T05:56:51Z",
   "minutes": 2,
   "tags": [
    "security",
@@ -1672,7 +1672,7 @@
   "description": "This week is all about the data: a custom role that manages a storage account but must not read it,...",
   "date": "2026-12-19",
   "modified": "2026-12-19",
-  "edited_at": "2026-12-19T01:09:23Z",
+  "edited_at": "2026-12-19T05:56:46Z",
   "minutes": 10,
   "tags": [
    "azure",
@@ -1684,5 +1684,25 @@
   "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2Faz-500%2Fweekly-09%2Fimages%2Fdevto-cover.png",
   "published": "2026-12-19T01:09:23Z",
   "topic": "exam"
+ },
+ {
+  "id": 5312161,
+  "slug": "left-the-job-3-months-ago-still-reading-company-mail",
+  "title": "Left the Job 3 Months Ago, Still Reading Company Mail",
+  "description": "He left the company three months ago. He still reads company mail every morning. No hacking...",
+  "date": "2026-12-19",
+  "modified": "2026-12-19",
+  "edited_at": "2026-12-19T13:09:32Z",
+  "minutes": 2,
+  "tags": [
+   "security",
+   "azure",
+   "microsoft",
+   "devops"
+  ],
+  "devto_url": "https://dev.to/cdsecuritylab/left-the-job-3-months-ago-still-reading-company-mail-l55",
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fjz87w4veib4c7g6ea483.png",
+  "published": "2026-12-19T13:09:32Z",
+  "topic": "devops"
  }
 ]
