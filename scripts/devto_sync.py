@@ -492,44 +492,34 @@ def write_topic(t, series, styles, header, tail):
     return write_if_changed(os.path.join(TOPICS_DIR, t["slug"] + ".html"), out)
 
 
-LATEST_COUNT = 10  # posts in "Latest articles" on /blog/: 1 feature + 9 rows
+LATEST_COUNT = 9  # cards in "Latest articles" on /blog/ (3 x 3)
 LATEST_CSS = (
-    '.quick{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 22px;margin-top:18px}'
-    '.quick a{font-family:var(--hfont);font-size:14px;color:var(--acc);font-weight:600}'
-    '.quick a:hover{color:var(--text)}'
-    '.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;flex-wrap:wrap}'
+    '.bhero{padding-bottom:28px}.bhero .lead{margin-bottom:0}'
+    '.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:22px}'
     '.sec-head h2{margin:0}.sec-head .all{font-family:var(--hfont);font-size:13px;color:var(--muted)}'
-    '.feat{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:24px;align-items:center;padding:16px;background:var(--panel);'
-    'border:1px solid var(--line);border-radius:var(--r);overflow:hidden;color:var(--text);text-decoration:none;'
-    'margin-top:22px;transition:border-color .25s}.feat:hover{border-color:var(--acc)}'
-    '.feat .pic{display:block;aspect-ratio:1000/420;border-radius:10px;overflow:hidden;background:#0f1b33}'
-    '.feat .pic img,.row .pic img{width:100%;height:100%;object-fit:cover;display:block}'
-    '.feat .txt{padding:8px 12px 8px 0;display:flex;flex-direction:column;gap:10px;min-width:0}'
-    '.feat h3{font:800 26px/1.2 var(--font);margin:0;letter-spacing:-.3px;overflow-wrap:anywhere}'
-    '.feat p{margin:0;font-size:15px;line-height:1.6;color:var(--muted);display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}'
-    '.topic{font-family:var(--hfont);font-size:12px;font-weight:700;color:var(--ok);letter-spacing:.04em;text-transform:uppercase}'
-    '.pmeta{font-family:var(--hfont);font-size:12.5px;color:var(--muted);white-space:nowrap}'
-    '.feat .more{margin-top:4px;font-size:14px;color:var(--acc);font-weight:600}'
-    '.rows{display:grid;gap:12px;margin-top:14px}'
-    '.row{display:grid;grid-template-columns:190px minmax(0,1fr);gap:18px;align-items:center;padding:12px;background:var(--panel);'
-    'border:1px solid var(--line);border-radius:var(--r);color:var(--text);text-decoration:none;transition:border-color .25s}'
-    '.row:hover{border-color:var(--acc)}.row .pic{width:190px;aspect-ratio:1000/420;border-radius:8px;overflow:hidden;background:#0f1b33}'
-    '.row .txt{display:flex;flex-direction:column;gap:5px;min-width:0}'
-    '.row h3{font:700 17px/1.35 var(--font);margin:0;overflow-wrap:anywhere}'
-    '.row p{margin:0;font-size:14px;line-height:1.5;color:var(--muted);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}'
-    '.pic.ph{display:flex;align-items:center;justify-content:center;font-family:var(--hfont);font-weight:800;color:var(--acc2);font-size:28px;'
+    '.posts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}'
+    '.post{display:flex;flex-direction:column;background:var(--panel);border:1px solid var(--line);border-radius:var(--r);'
+    'overflow:hidden;color:var(--text);text-decoration:none;transition:border-color .25s,transform .25s}'
+    '.post:hover{border-color:var(--acc);transform:translateY(-2px)}'
+    '.post .pic{display:block;aspect-ratio:1000/420;background:#0f1b33;border-bottom:1px solid var(--line)}'
+    '.post .pic img{width:100%;height:100%;object-fit:cover;display:block}'
+    '.post .pic.ph{display:flex;align-items:center;justify-content:center;font-family:var(--hfont);font-weight:800;color:var(--acc2);font-size:30px;'
     'background:linear-gradient(135deg,#102046,#0b1226)}'
-    '.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}'
-    '.chips a{display:inline-flex;align-items:center;gap:8px;padding:11px 16px;border:1px solid var(--line);border-radius:999px;'
-    'background:var(--panel);color:var(--text);font-size:15px;font-weight:600;text-decoration:none;transition:border-color .25s,background .25s}'
-    '.chips a:hover{border-color:var(--acc)}.chips b{font-family:var(--hfont);font-size:12px;font-weight:700;color:var(--ok)}'
-    '.guide{display:grid;grid-template-columns:auto minmax(0,1fr);gap:18px;align-items:center;margin-top:18px;padding:18px 22px;'
+    '.post .txt{display:flex;flex-direction:column;gap:8px;padding:16px 18px 18px}'
+    '.post .topic{font-family:var(--hfont);font-size:12px;font-weight:700;color:var(--ok);letter-spacing:.04em;text-transform:uppercase}'
+    '.post h3{font:700 17px/1.35 var(--font);margin:0;overflow-wrap:anywhere}'
+    '.post .pmeta{margin-top:auto;padding-top:4px;font-family:var(--hfont);font-size:12.5px;color:var(--muted)}'
+    '.guide{display:grid;grid-template-columns:auto minmax(0,1fr);gap:18px;align-items:center;margin-top:22px;padding:18px 22px;'
     'background:var(--panel);border:1px solid var(--line);border-radius:var(--r);color:var(--text);text-decoration:none;transition:border-color .25s}'
     '.guide:hover{border-color:var(--acc)}.guide .ic{width:52px;height:52px;border-radius:12px;background:var(--acc);'
     'display:flex;align-items:center;justify-content:center;font-family:var(--hfont);font-weight:800;font-size:20px;color:var(--btnt)}'
     '.guide h3{font:700 18px/1.35 var(--font);margin:0 0 4px}.guide p{margin:0;font-size:14px;line-height:1.5;color:var(--muted)}'
-    '@media(max-width:860px){.feat{grid-template-columns:1fr;gap:14px;padding:12px}.feat .txt{padding:4px 6px 8px}.feat h3{font-size:21px}'
-    '.row{grid-template-columns:110px minmax(0,1fr);gap:12px}.row .pic{width:110px}.row p{display:none}}')
+    '.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}'
+    '.chips a{display:inline-flex;align-items:center;gap:8px;padding:11px 16px;border:1px solid var(--line);border-radius:999px;'
+    'background:var(--panel);color:var(--text);font-size:15px;font-weight:600;text-decoration:none;transition:border-color .25s}'
+    '.chips a:hover{border-color:var(--acc)}.chips b{font-family:var(--hfont);font-size:12px;font-weight:700;color:var(--ok)}'
+    '@media(max-width:960px){.posts{grid-template-columns:repeat(2,minmax(0,1fr))}}'
+    '@media(max-width:600px){.posts{grid-template-columns:1fr}}')
 
 
 def post_summary(post, limit=160):
@@ -604,38 +594,26 @@ def write_index(posts, styles, header, tail):
          "blogPost": entries},
         breadcrumb_ld([("Home", "/"), ("Blog", "/blog/")])]}
     out = head(title, desc, "/blog/", ld, styles + f"<style>{LATEST_CSS}</style>") + header
-    out += ('<div class="wrap hero"><div class="htext">' + crumbs([("Home", "/"), ("Blog", None)])
-            + '<span class="tag">Blog</span><h1>Microsoft 365 security guides <em>for MSPs</em></h1>'
-            + '<p class="lead">Guides and lab write-ups from my own test tenant. '
-              'Plain English, no customer data.</p>'
-            + f'<p class="quick"><a href="#latest">Latest articles ↓</a><a href="#topics">{len(posts)} posts by topic ↓</a>'
-              '<a href="https://dev.to/cdsecuritylab" rel="me">Follow on Dev.to ↗</a></p></div></div>')
-    latest = posts[:LATEST_COUNT]
+    out += ('<div class="wrap hero bhero"><div class="htext">' + crumbs([("Home", "/"), ("Blog", None)])
+            + '<h1>Microsoft 365 security guides <em>for MSPs</em></h1>'
+            + '<p class="lead">Guides and lab write-ups from my own test tenant. Plain English, no customer data.</p>'
+            + '</div></div>')
     out += '<section class="tight" id="latest"><div class="wrap"><div class="sec-head"><h2>Latest articles</h2>'
-    out += f'<span class="all">{len(posts)} posts · new ones most mornings</span></div>'
-    for i, p in enumerate(latest):
+    out += f'<a class="all" href="#topics">All {len(posts)} posts by topic ↓</a></div><div class="posts">'
+    for i, p in enumerate(posts[:LATEST_COUNT]):
         topic_name = html.escape(TOPIC[p["topic"]]["name"])
         meta = f'<time datetime="{p["date"]}">{short_date(p["date"])}</time>'
         if p.get("minutes"):
             meta += f' · {p["minutes"]} min read'
-        summary = html.escape(post_summary(p, 220 if i == 0 else 140))
-        pic = post_pic(p, topic_name, eager=(i == 0))
-        if i == 0:
-            out += (f'<a class="feat" href="/blog/{p["slug"]}">{pic}<span class="txt"><span class="topic">{topic_name}</span>'
-                    f'<h3>{html.escape(p["title"])}</h3><span class="pmeta">{meta}</span>'
-                    + (f'<p>{summary}</p>' if summary else '') + '<span class="more">Read post →</span></span></a>'
-                    '<div class="rows">')
-        else:
-            out += (f'<a class="row" href="/blog/{p["slug"]}">{pic}<span class="txt"><span class="topic">{topic_name}</span>'
-                    f'<h3>{html.escape(p["title"])}</h3>' + (f'<p>{summary}</p>' if summary else '')
-                    + f'<span class="pmeta">{meta}</span></span></a>')
+        out += (f'<a class="post" href="/blog/{p["slug"]}">{post_pic(p, topic_name, eager=(i < 3))}<span class="txt">'
+                f'<span class="topic">{topic_name}</span><h3>{html.escape(p["title"])}</h3>'
+                f'<span class="pmeta">{meta}</span></span></a>')
     out += '</div></div></section>'
     out += '<section class="tight"><div class="wrap"><h2>Start here</h2>'
     out += "".join(f'<a class="guide" href="/blog/{g["slug"]}"><span class="ic">01</span><span><h3>{html.escape(g["title"])}</h3>'
                    f'<p>{html.escape(g["description"])}</p></span></a>' for g in GUIDES)
     out += '</div></section>'
-    out += '<section class="tight" id="topics"><div class="wrap"><h2>Topics</h2>'
-    out += '<p class="lead" style="margin-top:8px;text-align:left;margin-left:0">Pick a topic and read it from the first post.</p><div class="chips">'
+    out += '<section class="tight" id="topics"><div class="wrap"><h2>Topics</h2><div class="chips">'
     out += "".join(f'<a href="{topic_path(t)}">{html.escape(t["name"])}<b>{len(series)}</b></a>' for t, series in topics)
     out += '</div></div></section>'
     out += contact() + tail
