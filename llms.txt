@@ -122,8 +122,9 @@ Work starts read-only (Global Reader), reports carry the MSP's name and logo, an
 - [Nobody knew the site was down for 4.5 hours. Prometheus + Grafana on Kubernetes with one Helm chart](https://cdsecuritylab.com/blog/nobody-knew-the-site-was-down-for-45-hours-prometheus-grafana-on-kubernetes-with)
 - [One renamed field took down fraud detection at 2 a.m. Avro + schema registry, the cheap insurance.](https://cdsecuritylab.com/blog/one-renamed-field-took-down-fraud-detection-at-2-am-avro-schema-registry-the)
 - [Left the Job 3 Months Ago, Still Reading Company Mail](https://cdsecuritylab.com/blog/left-the-job-3-months-ago-still-reading-company-mail)
+- [Azure Storage Was Down 18 Hours: How to Claim Your SLA Credit (and Get Alerted First Next Time)](https://cdsecuritylab.com/blog/azure-storage-was-down-18-hours-how-to-claim-your-sla-credit-and-get-alerted)
 
-## AI and coding (https://cdsecuritylab.com/blog/topics/ai-and-coding)
+## AI security & coding (https://cdsecuritylab.com/blog/topics/ai-and-coding)
 - [AI Coding for Beginners: Why Anyone Can Build an App Now](https://cdsecuritylab.com/blog/ai-coding-for-beginners-why-anyone-can-build-an-app-now)
 - [AI-Generated Code: It Runs, But Is It Right?](https://cdsecuritylab.com/blog/ai-generated-code-it-runs-but-is-it-right)
 - [AI Can Write Code: 5 Things You Still Need to Learn](https://cdsecuritylab.com/blog/ai-can-write-code-5-things-you-still-need-to-learn)
