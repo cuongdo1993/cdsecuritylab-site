@@ -68,8 +68,8 @@ TOPICS = [
      "What Ignite announcements mean for your tenant."),
     ("devops", "devops-labs", "DevOps labs",
      "Docker, Kubernetes, Kafka and monitoring, built step by step with real failure stories."),
-    ("ai", "ai-and-coding", "AI and coding",
-     "What AI can and can't do when you build software, and AI tools for security work."),
+    ("ai", "ai-and-coding", "AI security & coding",
+     "How attackers fool AI models and agents and the Microsoft controls that stop them, plus what AI can and can't do when you build software."),
 ]
 TOPIC = {k: {"key": k, "slug": s, "name": n, "blurb": b} for k, s, n, b in TOPICS}
 TOPICS_FILE = os.path.join(ROOT, "scripts", "devto-topics.json")
@@ -96,6 +96,11 @@ def classify(a):
     minutes = a.get("reading_time_minutes") or a.get("minutes") or 0
     if "beginners" in tags and minutes <= 3:
         return "tips"
+    if re.search(r"\b(sc|az)-?500\b|\bignite\b", text):
+        return "exam" if re.search(r"\b(sc|az)-?500\b", text) else "ignite"
+    # AI security series (Dev.to tags ai + security): always the AI topic, even when the title names a Defender product
+    if "ai" in tags and "security" in tags:
+        return "ai"
     for key, rx in TOPIC_RULES:
         if re.search(rx, text):
             return key
