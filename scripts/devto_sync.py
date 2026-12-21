@@ -492,18 +492,44 @@ def write_topic(t, series, styles, header, tail):
     return write_if_changed(os.path.join(TOPICS_DIR, t["slug"] + ".html"), out)
 
 
-LATEST_COUNT = 3  # cards in "Latest posts" on /blog/
-LATEST_CSS = ('.latest{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}'
-    '.latest a{display:flex;flex-direction:column;gap:10px;padding:20px 22px;background:var(--panel);border:1px solid var(--line);'
-    'border-radius:var(--r);color:var(--text);text-decoration:none;min-width:0;transition:border-color .25s}'
-    '.latest a:hover{border-color:var(--acc)}'
-    '.latest .lmeta{font-family:var(--hfont);font-size:12px;line-height:1.5;color:var(--ok);font-weight:700}'
-    '.latest h3{font:700 17px/1.35 var(--font);margin:0;overflow-wrap:anywhere}'
-    '.latest p{margin:0;font-size:14px;line-height:1.55;color:var(--muted);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}'
-    '.latest .foot{margin-top:auto;display:flex;justify-content:space-between;align-items:baseline;gap:12px}'
-    '.latest .more{font-size:13px;color:var(--acc);font-weight:600}'
-    '.latest time{font-family:var(--hfont);font-size:12px;color:var(--muted);white-space:nowrap}'
-    '@media(max-width:860px){.latest{grid-template-columns:1fr}}')
+LATEST_COUNT = 10  # posts in "Latest articles" on /blog/: 1 feature + 9 rows
+LATEST_CSS = (
+    '.quick{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 22px;margin-top:18px}'
+    '.quick a{font-family:var(--hfont);font-size:14px;color:var(--acc);font-weight:600}'
+    '.quick a:hover{color:var(--text)}'
+    '.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;flex-wrap:wrap}'
+    '.sec-head h2{margin:0}.sec-head .all{font-family:var(--hfont);font-size:13px;color:var(--muted)}'
+    '.feat{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:0;background:var(--panel);'
+    'border:1px solid var(--line);border-radius:var(--r);overflow:hidden;color:var(--text);text-decoration:none;'
+    'margin-top:22px;transition:border-color .25s}.feat:hover{border-color:var(--acc)}'
+    '.feat .pic{aspect-ratio:16/9;min-height:100%;background:#0f1b33}'
+    '.feat .pic img,.row .pic img{width:100%;height:100%;object-fit:cover;display:block}'
+    '.feat .txt{padding:28px 30px;display:flex;flex-direction:column;gap:12px;min-width:0}'
+    '.feat h3{font:800 26px/1.2 var(--font);margin:0;letter-spacing:-.3px;overflow-wrap:anywhere}'
+    '.feat p{margin:0;font-size:15px;line-height:1.6;color:var(--muted);display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}'
+    '.topic{font-family:var(--hfont);font-size:12px;font-weight:700;color:var(--ok);letter-spacing:.04em;text-transform:uppercase}'
+    '.pmeta{font-family:var(--hfont);font-size:12.5px;color:var(--muted);white-space:nowrap}'
+    '.feat .more{margin-top:auto;font-size:14px;color:var(--acc);font-weight:600}'
+    '.rows{display:grid;gap:12px;margin-top:14px}'
+    '.row{display:grid;grid-template-columns:132px minmax(0,1fr);gap:18px;align-items:center;padding:12px;background:var(--panel);'
+    'border:1px solid var(--line);border-radius:var(--r);color:var(--text);text-decoration:none;transition:border-color .25s}'
+    '.row:hover{border-color:var(--acc)}.row .pic{width:132px;height:96px;border-radius:8px;overflow:hidden;background:#0f1b33}'
+    '.row .txt{display:flex;flex-direction:column;gap:5px;min-width:0}'
+    '.row h3{font:700 17px/1.35 var(--font);margin:0;overflow-wrap:anywhere}'
+    '.row p{margin:0;font-size:14px;line-height:1.5;color:var(--muted);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}'
+    '.pic.ph{display:flex;align-items:center;justify-content:center;font-family:var(--hfont);font-weight:800;color:var(--acc2);font-size:28px;'
+    'background:linear-gradient(135deg,#102046,#0b1226)}'
+    '.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}'
+    '.chips a{display:inline-flex;align-items:center;gap:8px;padding:11px 16px;border:1px solid var(--line);border-radius:999px;'
+    'background:var(--panel);color:var(--text);font-size:15px;font-weight:600;text-decoration:none;transition:border-color .25s,background .25s}'
+    '.chips a:hover{border-color:var(--acc)}.chips b{font-family:var(--hfont);font-size:12px;font-weight:700;color:var(--ok)}'
+    '.guide{display:grid;grid-template-columns:auto minmax(0,1fr);gap:18px;align-items:center;margin-top:18px;padding:18px 22px;'
+    'background:var(--panel);border:1px solid var(--line);border-radius:var(--r);color:var(--text);text-decoration:none;transition:border-color .25s}'
+    '.guide:hover{border-color:var(--acc)}.guide .ic{width:52px;height:52px;border-radius:12px;background:var(--acc);'
+    'display:flex;align-items:center;justify-content:center;font-family:var(--hfont);font-weight:800;font-size:20px;color:var(--btnt)}'
+    '.guide h3{font:700 18px/1.35 var(--font);margin:0 0 4px}.guide p{margin:0;font-size:14px;line-height:1.5;color:var(--muted)}'
+    '@media(max-width:860px){.feat{grid-template-columns:1fr}.feat .pic{min-height:0}.feat .txt{padding:20px}.feat h3{font-size:21px}'
+    '.row{grid-template-columns:96px minmax(0,1fr);gap:12px}.row .pic{width:96px;height:72px}.row p{display:none}}')
 
 
 def post_summary(post, limit=160):
@@ -512,7 +538,7 @@ def post_summary(post, limit=160):
     text = ""
     for para in re.findall(r"<p>(.*?)</p>", body, flags=re.S):
         t = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", "", para))).strip()
-        if t and not t.lower().startswith("source:"):
+        if t and not t.lower().startswith(("source:", "sources:")):
             text = t
             break
     if not text:
@@ -555,6 +581,15 @@ def write_redirect(slug, target):
     return write_if_changed(os.path.join(BLOG_DIR, slug + ".html"), out)
 
 
+def post_pic(post, topic_name, eager=False):
+    """Cover image of a post, or a placeholder tile with the topic's first letter."""
+    if post.get("image"):
+        load = 'loading="eager" fetchpriority="high"' if eager else 'loading="lazy"'
+        return (f'<span class="pic"><img src="{html.escape(post["image"], quote=True)}" alt="" width="1000" height="420" '
+                f'{load} decoding="async"></span>')
+    return f'<span class="pic ph" aria-hidden="true">{html.escape(topic_name[:1])}</span>'
+
+
 def write_index(posts, styles, header, tail):
     topics = group_by_topic(posts)
     title = "Microsoft 365 Security Guides for MSPs | CD Security Lab"
@@ -571,29 +606,38 @@ def write_index(posts, styles, header, tail):
     out = head(title, desc, "/blog/", ld, styles + f"<style>{LATEST_CSS}</style>") + header
     out += ('<div class="wrap hero"><div class="htext">' + crumbs([("Home", "/"), ("Blog", None)])
             + '<span class="tag">Blog</span><h1>Microsoft 365 security guides <em>for MSPs</em></h1>'
-            + '<p class="lead">Guides and lab write-ups from my own test tenant, sorted by topic. '
-              'Pick a topic and read it from the first post. Plain English, no customer data.</p></div></div>')
-    out += '<section class="tight"><div class="wrap"><h2>Start here</h2><div class="grid two">'
-    out += "".join(f'<a class="card rv" href="/blog/{g["slug"]}"><span class="meta">Guide · {short_date(g["date"])}</span>'
-                   f'<h2 style="font-size:19px">{html.escape(g["title"])}</h2><p>{html.escape(g["description"])}</p></a>'
-                   for g in GUIDES)
-    out += "</div></div></section>"
-    out += '<section class="tight"><div class="wrap"><h2>Topics</h2><div class="grid two">'
-    for t, series in topics:
-        out += (f'<a class="card rv" href="{topic_path(t)}"><span class="meta">{len(series)} posts</span>'
-                f'<h2 style="font-size:19px">{html.escape(t["name"])}</h2><p>{html.escape(t["blurb"])}</p>'
-                f'<p class="first">Start with: {html.escape(series[0]["title"])}</p></a>')
-    out += "</div></div></section>"
+            + '<p class="lead">Guides and lab write-ups from my own test tenant. '
+              'Plain English, no customer data.</p>'
+            + f'<p class="quick"><a href="#latest">Latest articles ↓</a><a href="#topics">{len(posts)} posts by topic ↓</a>'
+              '<a href="https://dev.to/cdsecuritylab" rel="me">Follow on Dev.to ↗</a></p></div></div>')
     latest = posts[:LATEST_COUNT]
-    out += '<section class="tight"><div class="wrap"><h2>Latest posts</h2><div class="latest">'
-    for p in latest:
-        summary = post_summary(p)
-        out += (f'<a href="/blog/{p["slug"]}"><span class="lmeta">{html.escape(TOPIC[p["topic"]]["name"])}</span>'
-                f'<h3>{html.escape(p["title"])}</h3>'
-                + (f'<p>{html.escape(summary)}</p>' if summary else "")
-                + f'<span class="foot"><span class="more">Read post →</span>'
-                  f'<time datetime="{p["date"]}">{short_date(p["date"])}</time></span></a>')
-    out += "</div></div></section>"
+    out += '<section class="tight" id="latest"><div class="wrap"><div class="sec-head"><h2>Latest articles</h2>'
+    out += f'<span class="all">{len(posts)} posts · new ones most mornings</span></div>'
+    for i, p in enumerate(latest):
+        topic_name = html.escape(TOPIC[p["topic"]]["name"])
+        meta = f'<time datetime="{p["date"]}">{short_date(p["date"])}</time>'
+        if p.get("minutes"):
+            meta += f' · {p["minutes"]} min read'
+        summary = html.escape(post_summary(p, 220 if i == 0 else 140))
+        pic = post_pic(p, topic_name, eager=(i == 0))
+        if i == 0:
+            out += (f'<a class="feat" href="/blog/{p["slug"]}">{pic}<span class="txt"><span class="topic">{topic_name}</span>'
+                    f'<h3>{html.escape(p["title"])}</h3><span class="pmeta">{meta}</span>'
+                    + (f'<p>{summary}</p>' if summary else '') + '<span class="more">Read post →</span></span></a>'
+                    '<div class="rows">')
+        else:
+            out += (f'<a class="row" href="/blog/{p["slug"]}">{pic}<span class="txt"><span class="topic">{topic_name}</span>'
+                    f'<h3>{html.escape(p["title"])}</h3>' + (f'<p>{summary}</p>' if summary else '')
+                    + f'<span class="pmeta">{meta}</span></span></a>')
+    out += '</div></div></section>'
+    out += '<section class="tight"><div class="wrap"><h2>Start here</h2>'
+    out += "".join(f'<a class="guide" href="/blog/{g["slug"]}"><span class="ic">01</span><span><h3>{html.escape(g["title"])}</h3>'
+                   f'<p>{html.escape(g["description"])}</p></span></a>' for g in GUIDES)
+    out += '</div></section>'
+    out += '<section class="tight" id="topics"><div class="wrap"><h2>Topics</h2>'
+    out += '<p class="lead" style="margin-top:8px;text-align:left;margin-left:0">Pick a topic and read it from the first post.</p><div class="chips">'
+    out += "".join(f'<a href="{topic_path(t)}">{html.escape(t["name"])}<b>{len(series)}</b></a>' for t, series in topics)
+    out += '</div></div></section>'
     out += contact() + tail
     return write_if_changed(os.path.join(BLOG_DIR, "index.html"), out)
 
