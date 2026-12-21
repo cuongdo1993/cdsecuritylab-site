@@ -648,7 +648,7 @@ def write_index(posts, styles, header, tail):
             + '<h1>Microsoft 365 security, <em>made simple.</em></h1>'
             + '<p class="acts"><a class="btn" href="#latest">Read articles</a><a class="ghost" href="#topics">By topic</a>'
               '<a class="ghost" href="https://dev.to/cdsecuritylab" rel="me">Follow on Dev.to ↗</a></p></div>'
-            + '<div class="who"><img src="cuong-bw.jpg" alt="Cuong (Asher) Do" width="300" height="300">'
+            + '<div class="who"><img src="cuong-asher.jpg" alt="Cuong (Asher) Do" width="300" height="300">'
               '<b>Cuong (Asher) Do</b><span>M365 / Azure security engineer</span></div>'
             + '</div></div>')
     out += '<section class="tight" id="latest"><div class="wrap"><div class="sec-head"><h2>Latest articles</h2>'
