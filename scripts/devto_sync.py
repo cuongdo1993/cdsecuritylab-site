@@ -470,8 +470,17 @@ def group_by_topic(posts):
     return [(TOPIC[k], groups[k]) for k in TOPIC if groups[k]]
 
 
+GUIDE_TOPIC = "tips"  # the hand-written guide is listed first in this topic (CD, 21/12)
+
+
+def topic_items(t, series):
+    """Posts of a topic page, with the guide(s) first for GUIDE_TOPIC."""
+    return (list(GUIDES) if t["key"] == GUIDE_TOPIC else []) + list(series)
+
+
 def write_topic(t, series, styles, header, tail):
     path = topic_path(t)
+    series = topic_items(t, series)
     title = f"{t['name']}: all posts in order | CD Security Lab"
     desc = f"{t['blurb']} {len(series)} posts, in the order to read them."
     ld = {"@context": "https://schema.org", "@graph": [
@@ -521,11 +530,6 @@ LATEST_CSS = (
     '.post .topic{font-family:var(--hfont);font-size:12px;font-weight:700;color:var(--ok);letter-spacing:.04em;text-transform:uppercase}'
     '.post h3{font:700 17px/1.35 var(--font);margin:0;overflow-wrap:anywhere}'
     '.post .pmeta{margin-top:auto;padding-top:4px;font-family:var(--hfont);font-size:12.5px;color:var(--muted)}'
-    '.guide{display:grid;grid-template-columns:auto minmax(0,1fr);gap:18px;align-items:center;margin-top:22px;padding:18px 22px;'
-    'background:var(--panel);border:1px solid var(--line);border-radius:var(--r);color:var(--text);text-decoration:none;transition:border-color .25s}'
-    '.guide:hover{border-color:var(--acc)}.guide .ic{width:52px;height:52px;border-radius:12px;background:var(--acc);'
-    'display:flex;align-items:center;justify-content:center;font-family:var(--hfont);font-weight:800;font-size:20px;color:var(--btnt)}'
-    '.guide h3{font:700 18px/1.35 var(--font);margin:0 0 4px}.guide p{margin:0;font-size:14px;line-height:1.5;color:var(--muted)}'
     '.topics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:22px}'
     '.topics a{display:flex;align-items:center;gap:14px;padding:14px 16px;background:var(--panel);border:1px solid var(--line);'
     'border-radius:var(--r);color:var(--text);text-decoration:none;min-width:0;transition:border-color .25s,transform .25s}'
@@ -663,15 +667,11 @@ def write_index(posts, styles, header, tail):
                 f'<span class="topic">{topic_name}</span><h3>{html.escape(p["title"])}</h3>'
                 f'<span class="pmeta">{meta}</span></span></a>')
     out += '</div></div></section>'
-    out += '<section class="tight"><div class="wrap"><h2>Start here</h2>'
-    out += "".join(f'<a class="guide" href="/blog/{g["slug"]}"><span class="ic">01</span><span><h3>{html.escape(g["title"])}</h3>'
-                   f'<p>{html.escape(g["description"])}</p></span></a>' for g in GUIDES)
-    out += '</div></section>'
     out += '<section class="tight" id="topics"><div class="wrap"><h2>Topics</h2><div class="topics">'
     for i, (t, series) in enumerate(topics):
         out += (f'<a href="{topic_path(t)}" style="--tc:{TOPIC_COLORS[i % len(TOPIC_COLORS)]}">'
                 f'<span class="ic">{topic_icon(t["key"])}</span><span><b>{html.escape(t["name"])}</b>'
-                f'<span>{len(series)} post{"s" if len(series) != 1 else ""}</span></span></a>')
+                f'<span>{len(topic_items(t, series))} post{"s" if len(topic_items(t, series)) != 1 else ""}</span></span></a>')
     out += '</div></div></section>'
     out += tail  # no contact box on the blog index (CD, 21/12)
     return write_if_changed(os.path.join(BLOG_DIR, "index.html"), out)
