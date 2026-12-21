@@ -494,7 +494,10 @@ def write_topic(t, series, styles, header, tail):
 
 LATEST_COUNT = 9  # cards in "Latest articles" on /blog/ (3 x 3)
 LATEST_CSS = (
-    '.bhero{padding-bottom:28px}.bhero .lead{margin-bottom:0}'
+    '.bhero{padding-bottom:24px}'
+    '.author{display:inline-flex;align-items:center;gap:12px;margin-top:6px;text-align:left}'
+    '.author img{width:52px;height:52px;border-radius:50%;object-fit:cover;border:2px solid var(--line2);display:block}'
+    '.author b{display:block;font:700 16px/1.3 var(--font);color:var(--text)}.author span{display:block;font-family:var(--hfont);font-size:12.5px;color:var(--muted)}'
     '.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:22px}'
     '.sec-head h2{margin:0}.sec-head .all{font-family:var(--hfont);font-size:13px;color:var(--muted)}'
     '.posts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}'
@@ -596,7 +599,8 @@ def write_index(posts, styles, header, tail):
     out = head(title, desc, "/blog/", ld, styles + f"<style>{LATEST_CSS}</style>") + header
     out += ('<div class="wrap hero bhero"><div class="htext">' + crumbs([("Home", "/"), ("Blog", None)])
             + '<h1>Microsoft 365 security guides <em>for MSPs</em></h1>'
-            + '<p class="lead">Guides and lab write-ups from my own test tenant. Plain English, no customer data.</p>'
+            + '<a class="author" href="/#about"><img src="/blog/cuong-bw.jpg" alt="Cuong (Asher) Do" width="52" height="52">'
+              '<span><b>Cuong (Asher) Do</b><span>M365 / Azure security engineer</span></span></a>'
             + '</div></div>')
     out += '<section class="tight" id="latest"><div class="wrap"><div class="sec-head"><h2>Latest articles</h2>'
     out += f'<a class="all" href="#topics">All {len(posts)} posts by topic ↓</a></div><div class="posts">'
