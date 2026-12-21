@@ -517,10 +517,16 @@ LATEST_CSS = (
     '.guide:hover{border-color:var(--acc)}.guide .ic{width:52px;height:52px;border-radius:12px;background:var(--acc);'
     'display:flex;align-items:center;justify-content:center;font-family:var(--hfont);font-weight:800;font-size:20px;color:var(--btnt)}'
     '.guide h3{font:700 18px/1.35 var(--font);margin:0 0 4px}.guide p{margin:0;font-size:14px;line-height:1.5;color:var(--muted)}'
-    '.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}'
-    '.chips a{display:inline-flex;align-items:center;gap:8px;padding:11px 16px;border:1px solid var(--line);border-radius:999px;'
-    'background:var(--panel);color:var(--text);font-size:15px;font-weight:600;text-decoration:none;transition:border-color .25s}'
-    '.chips a:hover{border-color:var(--acc)}.chips b{font-family:var(--hfont);font-size:12px;font-weight:700;color:var(--ok)}'
+    '.topics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:22px}'
+    '.topics a{display:flex;align-items:center;gap:14px;padding:14px 16px;background:var(--panel);border:1px solid var(--line);'
+    'border-radius:var(--r);color:var(--text);text-decoration:none;min-width:0;transition:border-color .25s,transform .25s}'
+    '.topics a:hover{border-color:var(--acc);transform:translateY(-2px)}'
+    '.topics .ic{flex:none;width:44px;height:44px;border-radius:11px;display:flex;align-items:center;justify-content:center;'
+    'font-family:var(--hfont);font-weight:800;font-size:15px;color:#fff;background:var(--tc,var(--acc))}'
+    '.topics b{display:block;font:700 16px/1.3 var(--font)}'
+    '.topics span{display:block;font-family:var(--hfont);font-size:12.5px;color:var(--muted);margin-top:3px}'
+    '@media(max-width:960px){.topics{grid-template-columns:repeat(2,minmax(0,1fr))}}'
+    '@media(max-width:600px){.topics{grid-template-columns:1fr}}'
     '@media(max-width:960px){.posts{grid-template-columns:repeat(2,minmax(0,1fr))}}'
     '@media(max-width:600px){.posts{grid-template-columns:1fr}}')
 
@@ -574,6 +580,17 @@ def write_redirect(slug, target):
     return write_if_changed(os.path.join(BLOG_DIR, slug + ".html"), out)
 
 
+TOPIC_COLORS = ["#2372FF", "#7c3aed", "#0ea5a4", "#e0582b", "#0891b2", "#c2410c", "#4f46e5", "#be185d", "#15803d", "#b45309", "#1d4ed8"]
+
+
+def topic_abbr(name):
+    """Two letters for a topic tile: 'Defender for Cloud' -> 'DC', 'SC-500 exam practice' -> 'SC'."""
+    words = [w for w in re.split(r"[\s/&-]+", name) if w and w.lower() not in ("for", "and", "the", "of", "&")]
+    if len(words) >= 2:
+        return (words[0][0] + words[1][0]).upper()
+    return name[:2].upper()
+
+
 def post_pic(post, topic_name, eager=False):
     """Cover image of a post, or a placeholder tile with the topic's first letter."""
     if post.get("image"):
@@ -617,8 +634,11 @@ def write_index(posts, styles, header, tail):
     out += "".join(f'<a class="guide" href="/blog/{g["slug"]}"><span class="ic">01</span><span><h3>{html.escape(g["title"])}</h3>'
                    f'<p>{html.escape(g["description"])}</p></span></a>' for g in GUIDES)
     out += '</div></section>'
-    out += '<section class="tight" id="topics"><div class="wrap"><h2>Topics</h2><div class="chips">'
-    out += "".join(f'<a href="{topic_path(t)}">{html.escape(t["name"])}<b>{len(series)}</b></a>' for t, series in topics)
+    out += '<section class="tight" id="topics"><div class="wrap"><h2>Topics</h2><div class="topics">'
+    for i, (t, series) in enumerate(topics):
+        out += (f'<a href="{topic_path(t)}" style="--tc:{TOPIC_COLORS[i % len(TOPIC_COLORS)]}">'
+                f'<span class="ic">{html.escape(topic_abbr(t["name"]))}</span><span><b>{html.escape(t["name"])}</b>'
+                f'<span>{len(series)} post{"s" if len(series) != 1 else ""}</span></span></a>')
     out += '</div></div></section>'
     out += contact() + tail
     return write_if_changed(os.path.join(BLOG_DIR, "index.html"), out)
