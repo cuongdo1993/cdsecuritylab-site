@@ -590,6 +590,28 @@ def write_redirect(slug, target):
 TOPIC_COLORS = ["#2372FF", "#7c3aed", "#0ea5a4", "#e0582b", "#0891b2", "#c2410c", "#4f46e5", "#be185d", "#15803d", "#b45309", "#1d4ed8"]
 
 
+TOPIC_ICONS = {  # 24px stroke icons, one per topic key
+    "tips": '<path d="M12 3l8 3v6c0 5-3.5 8.5-8 9-4.5-.5-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/>',
+    "identity": '<circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.5-7 8-7s8 3 8 7"/><path d="M16 11l1.5 1.5L21 9"/>',
+    "endpoint": '<rect x="3" y="4" width="18" height="12" rx="2"/><path d="M2 20h20"/><path d="M9 10l2 2 4-4"/>',
+    "cloud": '<path d="M7 18a4 4 0 0 1-.5-8 5.5 5.5 0 0 1 10.6-1.5A4.5 4.5 0 0 1 17.5 18z"/>',
+    "sentinel": '<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><path d="M12 3v4M12 17v4M3 12h4M17 12h4"/>',
+    "networking": '<circle cx="12" cy="5" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="M12 7v5M12 12l-6 5M12 12l6 5"/>',
+    "threats": '<path d="M12 3l9.5 17h-19z"/><path d="M12 10v4M12 17.5v.5"/>',
+    "exam": '<path d="M3 9l9-4 9 4-9 4z"/><path d="M7 11v4c0 1.5 2.5 3 5 3s5-1.5 5-3v-4"/><path d="M21 9v5"/>',
+    "licensing": '<path d="M4 4h16v16l-2-1.5L16 20l-2-1.5L12 20l-2-1.5L8 20l-2-1.5L4 20z"/><path d="M8 9h8M8 13h5"/>',
+    "ignite": '<path d="M12 3c1 3 4 5 4 9a4 4 0 0 1-8 0c0-1.5.5-2.5 1-3.5.5 1 1 1.5 2 1.5 0-3 0-5 1-7z"/>',
+    "devops": '<path d="M4 5l5 4-5 4"/><path d="M11 13h7"/><rect x="2" y="2" width="20" height="20" rx="3"/>',
+    "ai": '<path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 16l.8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8z"/>',
+}
+
+
+def topic_icon(key):
+    body = TOPIC_ICONS.get(key) or TOPIC_ICONS["tips"]
+    return ('<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" '
+            f'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{body}</svg>')
+
+
 def topic_abbr(name):
     """Two letters for a topic tile: 'Defender for Cloud' -> 'DC', 'SC-500 exam practice' -> 'SC'."""
     words = [w for w in re.split(r"[\s/&-]+", name) if w and w.lower() not in ("for", "and", "the", "of", "&")]
@@ -623,7 +645,7 @@ def write_index(posts, styles, header, tail):
     out = head(title, desc, "/blog/", ld, styles + f"<style>{LATEST_CSS}</style>") + header
     out += ('<div class="wrap hero bhero"><div class="htext"><div>' + crumbs([("Home", "/"), ("Blog", None)])
             + '<p class="eyebrow">Microsoft 365 &amp; Azure security</p>'
-            + '<h1>Microsoft 365 security guides <em>for MSPs</em></h1>'
+            + '<h1>Microsoft 365 security, <em>made simple.</em></h1>'
             + '<p class="acts"><a class="btn" href="#latest">Read articles</a><a class="ghost" href="#topics">By topic</a>'
               '<a class="ghost" href="https://dev.to/cdsecuritylab" rel="me">Follow on Dev.to ↗</a></p></div>'
             + '<div class="who"><img src="cuong-bw.jpg" alt="Cuong (Asher) Do" width="300" height="300">'
@@ -647,7 +669,7 @@ def write_index(posts, styles, header, tail):
     out += '<section class="tight" id="topics"><div class="wrap"><h2>Topics</h2><div class="topics">'
     for i, (t, series) in enumerate(topics):
         out += (f'<a href="{topic_path(t)}" style="--tc:{TOPIC_COLORS[i % len(TOPIC_COLORS)]}">'
-                f'<span class="ic">{html.escape(topic_abbr(t["name"]))}</span><span><b>{html.escape(t["name"])}</b>'
+                f'<span class="ic">{topic_icon(t["key"])}</span><span><b>{html.escape(t["name"])}</b>'
                 f'<span>{len(series)} post{"s" if len(series) != 1 else ""}</span></span></a>')
     out += '</div></div></section>'
     out += contact() + tail
