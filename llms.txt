@@ -39,6 +39,7 @@ Work starts read-only (Global Reader), reports carry the MSP's name and logo, an
 - [Real or Fake Microsoft Email? 3 Checks in 10 Seconds](https://cdsecuritylab.com/blog/real-or-fake-microsoft-email-3-checks-in-10-seconds)
 - [App Asking to "Read Your Mail"? One Click on Accept Gives It Away](https://cdsecuritylab.com/blog/app-asking-to-read-your-mail-one-click-on-accept-gives-it-away)
 - [Pasting Company Data Into Free AI? Here Is Where It Goes](https://cdsecuritylab.com/blog/pasting-company-data-into-free-ai-here-is-where-it-goes)
+- ["Parcel Could Not Be Delivered" Text? That 1.99 Fee Costs More](https://cdsecuritylab.com/blog/parcel-could-not-be-delivered-text-that-199-fee-costs-more)
 
 ## Identity & data protection (https://cdsecuritylab.com/blog/topics/identity-and-data-protection)
 - [Conditional Access rollout: lessons learned, and what breaks on day one](https://cdsecuritylab.com/blog/conditional-access-rollout-lessons-learned-and-what-breaks-on-day-one)
@@ -75,6 +76,7 @@ Work starts read-only (Global Reader), reports carry the MSP's name and logo, an
 - [Sentinel says "Connected". Your servers are silent.](https://cdsecuritylab.com/blog/sentinel-says-connected-your-servers-are-silent)
 - [AI is running the password spray now. Here is how it looks in Sentinel.](https://cdsecuritylab.com/blog/ai-is-running-the-password-spray-now-here-is-how-it-looks-in-sentinel)
 - [Azure Monitor Agent on Windows 11 through Intune: installed, but no heartbeat](https://cdsecuritylab.com/blog/azure-monitor-agent-on-windows-11-through-intune-installed-but-no-heartbeat)
+- [You removed Sentinel. The bill didn't notice.](https://cdsecuritylab.com/blog/you-removed-sentinel-the-bill-didnt-notice)
 
 ## Attacks explained (https://cdsecuritylab.com/blog/topics/attacks-explained)
 - [If Binance Ran on Microsoft: 4 Locks That Stop a $6.3B Hack](https://cdsecuritylab.com/blog/if-binance-ran-on-microsoft-4-locks-that-stop-a-63b-hack)
