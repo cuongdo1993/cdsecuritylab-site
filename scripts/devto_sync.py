@@ -494,10 +494,17 @@ def write_topic(t, series, styles, header, tail):
 
 LATEST_COUNT = 9  # cards in "Latest articles" on /blog/ (3 x 3)
 LATEST_CSS = (
-    '.bhero{padding-bottom:24px}'
-    '.author{display:inline-flex;align-items:center;gap:12px;margin-top:6px;text-align:left}'
-    '.author img{width:52px;height:52px;border-radius:50%;object-fit:cover;border:2px solid var(--line2);display:block}'
-    '.author b{display:block;font:700 16px/1.3 var(--font);color:var(--text)}.author span{display:block;font-family:var(--hfont);font-size:12.5px;color:var(--muted)}'
+    '.bhero{text-align:left;padding-bottom:36px}.bhero .htext{max-width:none;display:grid;grid-template-columns:minmax(0,1fr) 340px;'
+    'gap:40px;align-items:center}.bhero h1{margin-bottom:22px}.bhero .crumbs{margin-bottom:18px}'
+    '.bhero .eyebrow{font-family:var(--hfont);font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--acc2);margin:0 0 14px}'
+    '.bhero .acts{display:flex;flex-wrap:wrap;gap:12px;align-items:center}'
+    '.bhero .acts .ghost{display:inline-flex;align-items:center;padding:13px 22px;border-radius:var(--r2);border:1px solid var(--line2);color:var(--text);font-weight:600;text-decoration:none}'
+    '.bhero .acts .ghost:hover{border-color:var(--acc)}'
+    '.who{text-align:center}.who img{width:300px;height:300px;border-radius:50%;object-fit:cover;border:3px solid rgba(234,241,255,.75);'
+    'box-shadow:0 0 0 10px rgba(35,114,255,.12),0 20px 60px rgba(0,0,0,.45);display:block;margin:0 auto 18px}'
+    '.who b{display:block;font:800 22px/1.2 var(--hfont);color:var(--text)}.who span{display:block;font-size:15px;color:var(--muted);margin-top:6px}'
+    '@media(max-width:860px){.bhero .htext{grid-template-columns:1fr;gap:28px}.bhero{text-align:center}.bhero .acts{justify-content:center}'
+    '.who img{width:200px;height:200px}}'
     '.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:22px}'
     '.sec-head h2{margin:0}.sec-head .all{font-family:var(--hfont);font-size:13px;color:var(--muted)}'
     '.posts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}'
@@ -614,10 +621,13 @@ def write_index(posts, styles, header, tail):
          "blogPost": entries},
         breadcrumb_ld([("Home", "/"), ("Blog", "/blog/")])]}
     out = head(title, desc, "/blog/", ld, styles + f"<style>{LATEST_CSS}</style>") + header
-    out += ('<div class="wrap hero bhero"><div class="htext">' + crumbs([("Home", "/"), ("Blog", None)])
+    out += ('<div class="wrap hero bhero"><div class="htext"><div>' + crumbs([("Home", "/"), ("Blog", None)])
+            + '<p class="eyebrow">Microsoft 365 &amp; Azure security</p>'
             + '<h1>Microsoft 365 security guides <em>for MSPs</em></h1>'
-            + '<a class="author" href="/#about"><img src="/blog/cuong-bw.jpg" alt="Cuong (Asher) Do" width="52" height="52">'
-              '<span><b>Cuong (Asher) Do</b><span>M365 / Azure security engineer</span></span></a>'
+            + '<p class="acts"><a class="btn" href="#latest">Read articles</a><a class="ghost" href="#topics">By topic</a>'
+              '<a class="ghost" href="https://dev.to/cdsecuritylab" rel="me">Follow on Dev.to ↗</a></p></div>'
+            + '<div class="who"><img src="/blog/cuong-bw.jpg" alt="Cuong (Asher) Do" width="300" height="300">'
+              '<b>Cuong (Asher) Do</b><span>M365 / Azure security engineer</span></div>'
             + '</div></div>')
     out += '<section class="tight" id="latest"><div class="wrap"><div class="sec-head"><h2>Latest articles</h2>'
     out += f'<a class="all" href="#topics">All {len(posts)} posts by topic ↓</a></div><div class="posts">'
