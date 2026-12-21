@@ -1691,8 +1691,8 @@
   "title": "Left the Job 3 Months Ago, Still Reading Company Mail",
   "description": "He left the company three months ago. He still reads company mail every morning. No hacking...",
   "date": "2026-12-19",
-  "modified": "2026-12-19",
-  "edited_at": "2026-12-19T13:09:32Z",
+  "modified": "2026-12-20",
+  "edited_at": "2026-12-20T05:55:55Z",
   "minutes": 2,
   "tags": [
    "security",
@@ -1704,5 +1704,45 @@
   "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fjz87w4veib4c7g6ea483.png",
   "published": "2026-12-19T13:09:32Z",
   "topic": "devops"
+ },
+ {
+  "id": 5319384,
+  "slug": "parcel-could-not-be-delivered-text-that-199-fee-costs-more",
+  "title": "\"Parcel Could Not Be Delivered\" Text? That 1.99 Fee Costs More",
+  "description": "\"Your parcel could not be delivered. Pay 1.99 to reschedule.\" That text costs far more than...",
+  "date": "2026-12-20",
+  "modified": "2026-12-20",
+  "edited_at": "2026-12-20T13:09:19Z",
+  "minutes": 2,
+  "tags": [
+   "security",
+   "cybersecurity",
+   "beginners",
+   "privacy"
+  ],
+  "devto_url": "https://dev.to/cdsecuritylab/parcel-could-not-be-delivered-text-that-199-fee-costs-more-4aod",
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fhl7xqwopq29ghd8mk03j.png",
+  "published": "2026-12-20T13:09:19Z",
+  "topic": "tips"
+ },
+ {
+  "id": 5322872,
+  "slug": "you-removed-sentinel-the-bill-didnt-notice",
+  "title": "You removed Sentinel. The bill didn't notice.",
+  "description": "Sources: CD's readiness notes Sentinel-Readiness/Onboarding &amp; Offboarding Sentinel.md (lab +...",
+  "date": "2026-12-21",
+  "modified": "2026-12-21",
+  "edited_at": "2026-12-21T01:10:03Z",
+  "minutes": 8,
+  "tags": [
+   "azure",
+   "security",
+   "kql",
+   "cybersecurity"
+  ],
+  "devto_url": "https://dev.to/cdsecuritylab/you-removed-sentinel-the-bill-didnt-notice-1n9k",
+  "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2Fsentinel%2Fsen-03-onboard-offboard-leftovers%2Fimages%2Fdevto-cover.png",
+  "published": "2026-12-21T01:10:03Z",
+  "topic": "sentinel"
  }
 ]
