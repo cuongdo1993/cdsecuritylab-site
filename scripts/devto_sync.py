@@ -672,7 +672,7 @@ def write_index(posts, styles, header, tail):
                 f'<span class="ic">{topic_icon(t["key"])}</span><span><b>{html.escape(t["name"])}</b>'
                 f'<span>{len(series)} post{"s" if len(series) != 1 else ""}</span></span></a>')
     out += '</div></div></section>'
-    out += contact() + tail
+    out += tail  # no contact box on the blog index (CD, 21/12)
     return write_if_changed(os.path.join(BLOG_DIR, "index.html"), out)
 
 
