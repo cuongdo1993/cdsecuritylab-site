@@ -61,7 +61,7 @@ h1 em{background:linear-gradient(90deg,#68BBFF,#3DFF9A);-webkit-background-clip:
 h1{font-size:clamp(30px,4.400vw,50px);letter-spacing:-1.500px;line-height:1.150}h2{letter-spacing:-1px}
 h1 em:after{content:"";display:inline-block;width:.550em;height:.950em;margin-left:6px;vertical-align:-.080em;background:#3DFF9A;animation:bl 1s steps(1) infinite}@keyframes bl{50%{opacity:0}}
 .tag,.eyebrow,.meta,.btn,nav a,.soc a,.fact span{font-family:var(--hfont)}.tag:before{content:"> ";color:#3DFF9A}.eyebrow:before{content:"// ";opacity:.6}
-nav a{font-size:13.500px}.btn{font-size:14.500px}.card h3{font-size:17px;letter-spacing:-.3px}
+nav a{font-size:13.500px}nav a.blog-link{color:#3DFF9A;border:1px solid rgba(61,255,154,.5);border-radius:999px;padding:6px 14px;font-weight:600;background:rgba(61,255,154,.08);margin-left:20px}nav a.blog-link:hover{color:#3DFF9A;background:rgba(61,255,154,.2);box-shadow:0 0 12px rgba(61,255,154,.35)}.btn{font-size:14.500px}.card h3{font-size:17px;letter-spacing:-.3px}
 .bgfx i{position:absolute;inset:0;background-image:linear-gradient(rgba(104,187,255,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(104,187,255,.07) 1px,transparent 1px);background-size:48px 48px;-webkit-mask-image:radial-gradient(ellipse at 50% 0,#000 10%,transparent 65%);mask-image:radial-gradient(ellipse at 50% 0,#000 10%,transparent 65%);height:900px}
 .bgfx b{position:absolute;left:0;right:0;top:0;height:2px;background:linear-gradient(90deg,transparent,#68BBFF,#3DFF9A,transparent);opacity:.7;animation:scan 7s linear infinite}@keyframes scan{from{transform:translateY(60px)}to{transform:translateY(760px);opacity:0}}
 .card:after{content:"";position:absolute;left:0;top:0;height:2px;width:0;background:linear-gradient(90deg,#68BBFF,#3DFF9A);transition:width .45s}.card:hover:after{width:100%}
@@ -70,7 +70,7 @@ nav a{font-size:13.500px}.btn{font-size:14.500px}.card h3{font-size:17px;letter-
 <header><div class="wrap nav"><a class="logo" href="/" aria-label="CD Security Lab">
 <svg viewBox="0 0 40 46" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#68BBFF"/><stop offset="1" stop-color="#2372FF"/></linearGradient></defs>
 <path d="M0 0H40V28.500Q40 46 20 46Q0 46 0 28.500Z" fill="url(#lg)"/><text x="20" y="25" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-weight="800" font-size="19" fill="#fff">CD</text><rect x="8.800" y="31" width="22.400" height="4" fill="#3DFF9A"/></svg>
-<span class="lt"><b>SECURITY</b><i>LAB</i></span></a><nav><a href="#services">Services</a><a href="#how">How it works</a><a href="#samples">Samples</a><a href="/">Home</a><a href="#faq">FAQ</a><a href="/#about">About</a><a class="btn sm" href="#contact">Get in touch</a></nav></div></header>
+<span class="lt"><b>SECURITY</b><i>LAB</i></span></a><nav><a href="#services">Services</a><a href="#how">How it works</a><a href="#samples">Samples</a><a href="/">Home</a><a href="#faq">FAQ</a><a href="/#about">About</a><a class="blog-link" href="/blog/">Blog</a><a class="btn sm" href="#contact">Get in touch</a></nav></div></header>
 <main id="top">
 <div class="bgfx" aria-hidden="true"></div>
 <div class="wrap hero"><div class="htext"><span class="tag">For your technical team</span><h1>How the work is done, <em>tool by tool.</em></h1><p class="lead">The baselines, tools, access and sample reports behind each service.<br>Plain-English version on the <a href="/" style="color:var(--ok)">home page</a>.</p>
