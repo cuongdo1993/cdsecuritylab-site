@@ -41,6 +41,7 @@ Work starts read-only (Global Reader), reports carry the MSP's name and logo, an
 - [Pasting Company Data Into Free AI? Here Is Where It Goes](https://cdsecuritylab.com/blog/pasting-company-data-into-free-ai-here-is-where-it-goes)
 - ["Parcel Could Not Be Delivered" Text? That 1.99 Fee Costs More](https://cdsecuritylab.com/blog/parcel-could-not-be-delivered-text-that-199-fee-costs-more)
 - [Microsoft Account Creation Has Been Blocked? Why + 4 Fixes](https://cdsecuritylab.com/blog/microsoft-account-creation-has-been-blocked-why-4-fixes)
+- [Microsoft Account Hacked and Email Changed? The One Form That Works](https://cdsecuritylab.com/blog/microsoft-account-hacked-and-email-changed-the-one-form-that-works)
 
 ## Identity & data protection (https://cdsecuritylab.com/blog/topics/identity-and-data-protection)
 - [Conditional Access rollout: lessons learned, and what breaks on day one](https://cdsecuritylab.com/blog/conditional-access-rollout-lessons-learned-and-what-breaks-on-day-one)
@@ -102,6 +103,7 @@ Work starts read-only (Global Reader), reports carry the MSP's name and logo, an
 - [SC-500 practice, week 7: 5 questions (when the bad day comes)](https://cdsecuritylab.com/blog/sc-500-practice-week-7-5-questions-when-the-bad-day-comes)
 - [SC-500 practice, week 8: 5 questions (other people's front doors)](https://cdsecuritylab.com/blog/sc-500-practice-week-8-5-questions-other-peoples-front-doors)
 - [SC-500 practice, week 9: 5 questions (who can see the data)](https://cdsecuritylab.com/blog/sc-500-practice-week-9-5-questions-who-can-see-the-data)
+- [SC-500 practice, week 10: 5 questions (the quiet holiday shift)](https://cdsecuritylab.com/blog/sc-500-practice-week-10-5-questions-the-quiet-holiday-shift)
 
 ## Licensing & cost (https://cdsecuritylab.com/blog/topics/licensing-and-cost)
 - [That viral Microsoft 365 license chart has mistakes. Here is the fixed version](https://cdsecuritylab.com/blog/that-viral-microsoft-365-license-chart-has-mistakes-here-is-the-fixed-version)

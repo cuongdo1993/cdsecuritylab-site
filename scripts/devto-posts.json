@@ -1791,8 +1791,8 @@
   "title": "Microsoft Account Creation Has Been Blocked? Why + 4 Fixes",
   "description": "You try to create a Microsoft account (Outlook, Xbox, Microsoft 365) and the page stops you...",
   "date": "2026-12-22",
-  "modified": "2026-12-22",
-  "edited_at": "2026-12-22T13:09:14Z",
+  "modified": "2026-12-23",
+  "edited_at": "2026-12-23T06:55:06Z",
   "minutes": 2,
   "tags": [
    "microsoft",
@@ -1804,5 +1804,45 @@
   "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fnlkmmf4ta0f2h80srux7.png",
   "published": "2026-12-22T13:09:14Z",
   "topic": "tips"
+ },
+ {
+  "id": 5349156,
+  "slug": "microsoft-account-hacked-and-email-changed-the-one-form-that-works",
+  "title": "Microsoft Account Hacked and Email Changed? The One Form That Works",
+  "description": "You type your password. Wrong. You click \"forgot password\" and the recovery email shown is...",
+  "date": "2026-12-23",
+  "modified": "2026-12-23",
+  "edited_at": "2026-12-23T13:09:23Z",
+  "minutes": 2,
+  "tags": [
+   "microsoft",
+   "security",
+   "beginners",
+   "tutorial"
+  ],
+  "devto_url": "https://dev.to/cdsecuritylab/microsoft-account-hacked-and-email-changed-the-one-form-that-works-2g1",
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fpmx6i1vnfp45akjs1j7p.png",
+  "published": "2026-12-23T13:09:23Z",
+  "topic": "tips"
+ },
+ {
+  "id": 5353341,
+  "slug": "sc-500-practice-week-10-5-questions-the-quiet-holiday-shift",
+  "title": "SC-500 practice, week 10: 5 questions (the quiet holiday shift)",
+  "description": "A holiday-week set: the emergency accounts nobody tested, a storage account that only trusted...",
+  "date": "2026-12-24",
+  "modified": "2026-12-24",
+  "edited_at": "2026-12-24T01:10:28Z",
+  "minutes": 10,
+  "tags": [
+   "azure",
+   "security",
+   "certification",
+   "cloud"
+  ],
+  "devto_url": "https://dev.to/cdsecuritylab/sc-500-practice-week-10-5-questions-the-quiet-holiday-shift-40nh",
+  "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2Faz-500%2Fweekly-10%2Fimages%2Fdevto-cover.png",
+  "published": "2026-12-24T01:10:28Z",
+  "topic": "exam"
  }
 ]
