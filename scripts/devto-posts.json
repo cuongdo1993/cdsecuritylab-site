@@ -1811,8 +1811,8 @@
   "title": "Microsoft Account Hacked and Email Changed? The One Form That Works",
   "description": "You type your password. Wrong. You click \"forgot password\" and the recovery email shown is...",
   "date": "2026-12-23",
-  "modified": "2026-12-23",
-  "edited_at": "2026-12-23T13:09:23Z",
+  "modified": "2026-12-24",
+  "edited_at": "2026-12-24T07:06:33Z",
   "minutes": 2,
   "tags": [
    "microsoft",
@@ -1832,7 +1832,7 @@
   "description": "A holiday-week set: the emergency accounts nobody tested, a storage account that only trusted...",
   "date": "2026-12-24",
   "modified": "2026-12-24",
-  "edited_at": "2026-12-24T01:10:28Z",
+  "edited_at": "2026-12-24T07:06:29Z",
   "minutes": 10,
   "tags": [
    "azure",
@@ -1843,6 +1843,46 @@
   "devto_url": "https://dev.to/cdsecuritylab/sc-500-practice-week-10-5-questions-the-quiet-holiday-shift-40nh",
   "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2Faz-500%2Fweekly-10%2Fimages%2Fdevto-cover.png",
   "published": "2026-12-24T01:10:28Z",
+  "topic": "exam"
+ },
+ {
+  "id": 5358845,
+  "slug": "microsoft-authenticator-not-working-on-new-phone-do-this-before-you-wipe-the-old",
+  "title": "Microsoft Authenticator Not Working on New Phone? Do This Before You Wipe the Old One",
+  "description": "New phone. You open Microsoft Authenticator and it is empty. The old phone is already wiped...",
+  "date": "2026-12-24",
+  "modified": "2026-12-24",
+  "edited_at": "2026-12-24T13:09:00Z",
+  "minutes": 2,
+  "tags": [
+   "microsoft",
+   "security",
+   "beginners",
+   "tutorial"
+  ],
+  "devto_url": "https://dev.to/cdsecuritylab/microsoft-authenticator-not-working-on-new-phone-do-this-before-you-wipe-the-old-one-221d",
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fki2tth37p800ohq547hx.png",
+  "published": "2026-12-24T13:09:00Z",
+  "topic": "tips"
+ },
+ {
+  "id": 5362731,
+  "slug": "sc-500-practice-week-10-5-questions-the-quiet-holiday-shift-5362731",
+  "title": "SC-500 practice, week 10: 5 questions (the quiet holiday shift)",
+  "description": "A holiday-week set: the emergency accounts nobody tested, a storage account that only trusted...",
+  "date": "2026-12-25",
+  "modified": "2026-12-25",
+  "edited_at": "2026-12-25T01:10:30Z",
+  "minutes": 10,
+  "tags": [
+   "azure",
+   "security",
+   "certification",
+   "cloud"
+  ],
+  "devto_url": "https://dev.to/cdsecuritylab/sc-500-practice-week-10-5-questions-the-quiet-holiday-shift-35nb",
+  "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2Faz-500%2Fweekly-10%2Fimages%2Fdevto-cover.png",
+  "published": "2026-12-25T01:10:30Z",
   "topic": "exam"
  }
 ]
