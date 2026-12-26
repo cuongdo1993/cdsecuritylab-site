@@ -1851,8 +1851,8 @@
   "title": "Microsoft Authenticator Not Working on New Phone? Do This Before You Wipe the Old One",
   "description": "New phone. You open Microsoft Authenticator and it is empty. The old phone is already wiped...",
   "date": "2026-12-24",
-  "modified": "2026-12-24",
-  "edited_at": "2026-12-24T13:09:00Z",
+  "modified": "2026-12-25",
+  "edited_at": "2026-12-25T07:28:03Z",
   "minutes": 2,
   "tags": [
    "microsoft",
@@ -1884,5 +1884,45 @@
   "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2Faz-500%2Fweekly-10%2Fimages%2Fdevto-cover.png",
   "published": "2026-12-25T01:10:30Z",
   "topic": "exam"
+ },
+ {
+  "id": 5372359,
+  "slug": "the-queue-died-with-the-server-and-40000-orders-went-with-it-rabbitmq-on",
+  "title": "The queue died with the server, and 40,000 orders went with it. RabbitMQ on Kubernetes, done so that cannot happen.",
+  "description": "Source: CD's DevOps knowledge base 02-kafka-rabbitmq/05-lab-rabbitmq-on-kubernetes.md (Cluster...",
+  "date": "2026-12-26",
+  "modified": "2026-12-26",
+  "edited_at": "2026-12-26T01:10:42Z",
+  "minutes": 9,
+  "tags": [
+   "devops",
+   "docker",
+   "linux",
+   "beginners"
+  ],
+  "devto_url": "https://dev.to/cdsecuritylab/the-queue-died-with-the-server-and-40000-orders-went-with-it-rabbitmq-on-kubernetes-done-so-62p",
+  "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2F.devto-only%2Fdevops-05-rabbitmq-kubernetes%2Fimages%2Fdevto-cover.png",
+  "published": "2026-12-26T01:10:42Z",
+  "topic": "devops"
+ },
+ {
+  "id": 5372361,
+  "slug": "a-stolen-app-secret-needs-no-mfa-what-the-ivanti-breach-means-for-your-microsoft",
+  "title": "A stolen app secret needs no MFA: what the Ivanti breach means for your Microsoft 365 tenant",
+  "description": "In plain words: Many companies connect outside tools (a help desk, a ticket system) to Microsoft 365...",
+  "date": "2026-12-26",
+  "modified": "2026-12-26",
+  "edited_at": "2026-12-26T01:11:20Z",
+  "minutes": 6,
+  "tags": [
+   "security",
+   "microsoft",
+   "azure",
+   "cybersecurity"
+  ],
+  "devto_url": "https://dev.to/cdsecuritylab/a-stolen-app-secret-needs-no-mfa-what-the-ivanti-breach-means-for-your-microsoft-365-tenant-5dc4",
+  "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2Fidentity-data-protection%2Fnews-2026-12-ivanti-app-secrets%2Fimages%2Fdevto-cover.png",
+  "published": "2026-12-26T01:11:20Z",
+  "topic": "identity"
  }
 ]

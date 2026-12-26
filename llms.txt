@@ -49,6 +49,7 @@ Work starts read-only (Global Reader), reports carry the MSP's name and logo, an
 - [Copilot Showed Me My Coworker's Files (It Wasn't Hacked)](https://cdsecuritylab.com/blog/copilot-showed-me-my-coworkers-files-it-wasnt-hacked)
 - [Your 2FA isn't safe: how session hijacking (pass-the-cookie) works and how to stop it](https://cdsecuritylab.com/blog/your-2fa-isnt-safe-how-session-hijacking-pass-the-cookie-works-and-how-to-stop)
 - [A brand-new Microsoft 365 tenant failed 35 CISA checks. Here are the 6 fixes I made in 30 minutes.](https://cdsecuritylab.com/blog/a-brand-new-microsoft-365-tenant-failed-35-cisa-checks-here-are-the-6-fixes-i)
+- [A stolen app secret needs no MFA: what the Ivanti breach means for your Microsoft 365 tenant](https://cdsecuritylab.com/blog/a-stolen-app-secret-needs-no-mfa-what-the-ivanti-breach-means-for-your-microsoft)
 
 ## Defender for Endpoint (https://cdsecuritylab.com/blog/topics/defender-for-endpoint)
 - [Defender for Endpoint: licensing and permissions](https://cdsecuritylab.com/blog/defender-for-endpoint-licensing-and-permissions)
@@ -127,6 +128,7 @@ Work starts read-only (Global Reader), reports carry the MSP's name and logo, an
 - [One renamed field took down fraud detection at 2 a.m. Avro + schema registry, the cheap insurance.](https://cdsecuritylab.com/blog/one-renamed-field-took-down-fraud-detection-at-2-am-avro-schema-registry-the)
 - [Left the Job 3 Months Ago, Still Reading Company Mail](https://cdsecuritylab.com/blog/left-the-job-3-months-ago-still-reading-company-mail)
 - [Azure Storage Was Down 18 Hours: How to Claim Your SLA Credit (and Get Alerted First Next Time)](https://cdsecuritylab.com/blog/azure-storage-was-down-18-hours-how-to-claim-your-sla-credit-and-get-alerted)
+- [The queue died with the server, and 40,000 orders went with it. RabbitMQ on Kubernetes, done so that cannot happen.](https://cdsecuritylab.com/blog/the-queue-died-with-the-server-and-40000-orders-went-with-it-rabbitmq-on)
 
 ## AI security & coding (https://cdsecuritylab.com/blog/topics/ai-and-coding)
 - [AI Coding for Beginners: Why Anyone Can Build an App Now](https://cdsecuritylab.com/blog/ai-coding-for-beginners-why-anyone-can-build-an-app-now)
