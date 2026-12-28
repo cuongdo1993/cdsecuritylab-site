@@ -91,6 +91,8 @@ Work starts read-only (Global Reader), reports carry the MSP's name and logo, an
 - [ARTEX AI Hacking Tool: Why Security Stocks Jumped + 3 Microsoft 365 Checks](https://cdsecuritylab.com/blog/artex-ai-hacking-tool-why-security-stocks-jumped-3-microsoft-365-checks)
 - [SOC Analyst Full Course for Beginners (2026): SIEM, EDR, MITRE, Automation](https://cdsecuritylab.com/blog/soc-analyst-full-course-for-beginners-2026-siem-edr-mitre-automation)
 - [ARTEX Explained: How the AI Attack Tool Works and 3 Fingerprints It Leaves in Microsoft 365 Logs](https://cdsecuritylab.com/blog/artex-explained-how-the-ai-attack-tool-works-and-3-fingerprints-it-leaves-in)
+- [Microsoft Account Hacked, Email Changed: Do These 4 Steps](https://cdsecuritylab.com/blog/microsoft-account-hacked-email-changed-do-these-4-steps)
+- [Paying Plan 2 for every laptop? You might not need to](https://cdsecuritylab.com/blog/paying-plan-2-for-every-laptop-you-might-not-need-to)
 
 ## SC-500 exam practice (https://cdsecuritylab.com/blog/topics/sc-500-exam-practice)
 - [AZ-500 practice, week 1: 4 questions](https://cdsecuritylab.com/blog/az-500-practice-week-1-4-questions)

@@ -1924,5 +1924,45 @@
   "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2Fidentity-data-protection%2Fnews-2026-12-ivanti-app-secrets%2Fimages%2Fdevto-cover.png",
   "published": "2026-12-26T01:11:20Z",
   "topic": "identity"
+ },
+ {
+  "id": 5385076,
+  "slug": "microsoft-account-hacked-email-changed-do-these-4-steps",
+  "title": "Microsoft Account Hacked, Email Changed: Do These 4 Steps",
+  "description": "In plain words: a hacker got into your Microsoft account, added their own email and removed...",
+  "date": "2026-12-27",
+  "modified": "2026-12-27",
+  "edited_at": "2026-12-27T13:34:11Z",
+  "minutes": 6,
+  "tags": [
+   "microsoft",
+   "security",
+   "tutorial",
+   "beginners"
+  ],
+  "devto_url": "https://dev.to/cdsecuritylab/microsoft-account-hacked-email-changed-do-these-4-steps-52ki",
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fzdc50oa4gkr3zcg24wxa.png",
+  "published": "2026-12-27T13:34:11Z",
+  "topic": "threats"
+ },
+ {
+  "id": 5388977,
+  "slug": "paying-plan-2-for-every-laptop-you-might-not-need-to",
+  "title": "Paying Plan 2 for every laptop? You might not need to",
+  "description": "",
+  "date": "2026-12-28",
+  "modified": "2026-12-28",
+  "edited_at": "2026-12-28T01:10:37Z",
+  "minutes": 8,
+  "tags": [
+   "azure",
+   "security",
+   "cybersecurity",
+   "microsoft"
+  ],
+  "devto_url": "https://dev.to/cdsecuritylab/paying-plan-2-for-every-laptop-you-might-not-need-to-4bj0",
+  "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2Fdefender-for-endpoint%2Fmde-07-mixed-licensing-p1-p2%2Fimages%2Fdevto-cover.png",
+  "published": "2026-12-28T01:10:37Z",
+  "topic": "threats"
  }
 ]
