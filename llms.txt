@@ -43,6 +43,7 @@ Work starts read-only (Global Reader), reports carry the MSP's name and logo, an
 - [Microsoft Account Creation Has Been Blocked? Why + 4 Fixes](https://cdsecuritylab.com/blog/microsoft-account-creation-has-been-blocked-why-4-fixes)
 - [Microsoft Account Hacked and Email Changed? The One Form That Works](https://cdsecuritylab.com/blog/microsoft-account-hacked-and-email-changed-the-one-form-that-works)
 - [Microsoft Authenticator Not Working on New Phone? Do This Before You Wipe the Old One](https://cdsecuritylab.com/blog/microsoft-authenticator-not-working-on-new-phone-do-this-before-you-wipe-the-old)
+- [Forgot Microsoft Account Password? Reset It Without Losing Anything](https://cdsecuritylab.com/blog/forgot-microsoft-account-password-reset-it-without-losing-anything)
 
 ## Identity & data protection (https://cdsecuritylab.com/blog/topics/identity-and-data-protection)
 - [Conditional Access rollout: lessons learned, and what breaks on day one](https://cdsecuritylab.com/blog/conditional-access-rollout-lessons-learned-and-what-breaks-on-day-one)
@@ -93,6 +94,7 @@ Work starts read-only (Global Reader), reports carry the MSP's name and logo, an
 - [ARTEX Explained: How the AI Attack Tool Works and 3 Fingerprints It Leaves in Microsoft 365 Logs](https://cdsecuritylab.com/blog/artex-explained-how-the-ai-attack-tool-works-and-3-fingerprints-it-leaves-in)
 - [Microsoft Account Hacked, Email Changed: Do These 4 Steps](https://cdsecuritylab.com/blog/microsoft-account-hacked-email-changed-do-these-4-steps)
 - [Paying Plan 2 for every laptop? You might not need to](https://cdsecuritylab.com/blog/paying-plan-2-for-every-laptop-you-might-not-need-to)
+- [A patch does not change the keys: what the HaloPSA exploit means for your Microsoft 365 tenant](https://cdsecuritylab.com/blog/a-patch-does-not-change-the-keys-what-the-halopsa-exploit-means-for-your)
 
 ## SC-500 exam practice (https://cdsecuritylab.com/blog/topics/sc-500-exam-practice)
 - [AZ-500 practice, week 1: 4 questions](https://cdsecuritylab.com/blog/az-500-practice-week-1-4-questions)
