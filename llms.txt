@@ -110,6 +110,7 @@ Work starts read-only (Global Reader), reports carry the MSP's name and logo, an
 - [SC-500 practice, week 8: 5 questions (other people's front doors)](https://cdsecuritylab.com/blog/sc-500-practice-week-8-5-questions-other-peoples-front-doors)
 - [SC-500 practice, week 9: 5 questions (who can see the data)](https://cdsecuritylab.com/blog/sc-500-practice-week-9-5-questions-who-can-see-the-data)
 - [SC-500 practice, week 10: 5 questions (the quiet holiday shift)](https://cdsecuritylab.com/blog/sc-500-practice-week-10-5-questions-the-quiet-holiday-shift)
+- [SC-500 practice, week 11: 5 questions (close the year clean)](https://cdsecuritylab.com/blog/sc-500-practice-week-11-5-questions-close-the-year-clean)
 
 ## Licensing & cost (https://cdsecuritylab.com/blog/topics/licensing-and-cost)
 - [That viral Microsoft 365 license chart has mistakes. Here is the fixed version](https://cdsecuritylab.com/blog/that-viral-microsoft-365-license-chart-has-mistakes-here-is-the-fixed-version)

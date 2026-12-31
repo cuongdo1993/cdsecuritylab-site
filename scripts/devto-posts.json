@@ -2004,5 +2004,25 @@
   "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2Fidentity-data-protection%2Fnews-2026-12-halopsa-m365-keys%2Fimages%2Fdevto-cover.png",
   "published": "2026-12-30T01:10:43Z",
   "topic": "threats"
+ },
+ {
+  "id": 5419414,
+  "slug": "sc-500-practice-week-11-5-questions-close-the-year-clean",
+  "title": "SC-500 practice, week 11: 5 questions (close the year clean)",
+  "description": "The last set of the year: a web app that can be reached around its own front door, a key vault that must survive a bad delete, where to keep keys...",
+  "date": "2026-12-31",
+  "modified": "2026-12-31",
+  "edited_at": "2026-12-31T01:10:16Z",
+  "minutes": 10,
+  "tags": [
+   "azure",
+   "security",
+   "certification",
+   "cloud"
+  ],
+  "devto_url": "https://dev.to/cdsecuritylab/sc-500-practice-week-11-5-questions-close-the-year-clean-3pj9",
+  "image": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgitlab.com%2Fcuongdo.hcm%2Fazure-security-weekly%2F-%2Fraw%2Fmain%2Faz-500%2Fweekly-11%2Fimages%2Fdevto-cover.png",
+  "published": "2026-12-31T01:10:16Z",
+  "topic": "exam"
  }
 ]
